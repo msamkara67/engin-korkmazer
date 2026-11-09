@@ -1,0 +1,44 @@
+/* Measure contact intent without sending link text, phone numbers or messages. */
+(function () {
+    "use strict";
+    if (!["enginkorkmazer.com", "www.enginkorkmazer.com"].includes(window.location.hostname)) return;
+
+    document.addEventListener("click", function (event) {
+        const link = event.target.closest?.("a[href]");
+        if (!link || typeof window.gtag !== "function") return;
+
+        let url;
+        try {
+            url = new URL(link.href, window.location.href);
+        } catch (_) {
+            return;
+        }
+
+        let eventName;
+        if (url.protocol === "tel:") {
+            eventName = "phone_click";
+        } else if (["https:", "http:"].includes(url.protocol)) {
+            if (["wa.me", "api.whatsapp.com", "web.whatsapp.com"].includes(url.hostname)) {
+                eventName = "whatsapp_click";
+            } else if (["doktortakvimi.com", "www.doktortakvimi.com"].includes(url.hostname)) {
+                eventName = "appointment_click";
+            }
+        }
+        if (!eventName) return;
+
+        const placement = link.closest("header") ? "header"
+            : link.closest("footer") ? "footer"
+            : link.closest(".article-sidebar") ? "article_sidebar" : "content";
+
+        // Navigation is never delayed or cancelled by analytics.
+        try {
+            window.gtag("event", eventName, {
+                send_to: "G-SL0BWSPJ2X",
+                link_placement: placement,
+                transport_type: "beacon"
+            });
+        } catch (_) {
+            // A blocked analytics script must not interfere with contact links.
+        }
+    });
+})();
