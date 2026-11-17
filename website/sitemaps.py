@@ -23,6 +23,8 @@ class StaticViewSitemap(Sitemap):
             "website:abortion",
             "website:ectopic_pregnancy",
             "website:isthmocele",
+            "website:hsg",
+            "website:pcos",
             "website:colposcopy",
             "website:hysteroscopy",
             "website:asherman_syndrome",

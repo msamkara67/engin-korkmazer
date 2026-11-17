@@ -170,3 +170,11 @@ def uterine_septum(request):
 
 def genital_warts(request):
     return render(request, "website/genital_warts.html")
+
+
+def pcos(request):
+    return render(request, "website/pcos.html")
+
+
+def hsg(request):
+    return render(request, "website/hsg.html")
