@@ -40,6 +40,7 @@ class StaticViewSitemap(Sitemap):
             "website:ovarian_cysts",
 
             "website:gynecologic_oncology",
+            "website:brca",
             "website:cervical_cancer",
             "website:trachelectomy",
             "website:smear_hpv_test",

@@ -1,4 +1,8 @@
 from django.shortcuts import render
+
+def brca(request):
+    return render(request, "website/brca.html")
+
 from django.http import HttpResponse
 
 

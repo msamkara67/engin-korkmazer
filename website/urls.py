@@ -4,6 +4,7 @@ from . import views
 app_name = "website"
 
 urlpatterns = [
+    path("brca-gen-mutasyonu/", views.brca, name="brca"),
     path("histerosalpingografi-hsg-rahim-filmi/", views.hsg, name="hsg"),
     path("polikistik-over-sendromu/", views.pcos, name="pcos"),
     path("endometrial-hiperplazi-rahim-duvari-kalinlasmasi/", views.endometrial_hyperplasia, name="endometrial_hyperplasia"),
