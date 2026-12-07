@@ -1,5 +1,7 @@
 document.addEventListener("DOMContentLoaded", function () {
 
+    if (!document.getElementById("main-video")) return;
+
     const videos = [
         {
             id: "Wdqhq9UZ5QM",
@@ -75,6 +77,25 @@ document.addEventListener("DOMContentLoaded", function () {
 
     ];
 
+
+    // Rotate once per Turkish calendar day, identically for every visitor.
+    // Each video gets a turn in the main player before the cycle repeats.
+    const dateParts = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Europe/Istanbul",
+        year: "numeric",
+        month: "numeric",
+        day: "numeric"
+    }).formatToParts(new Date());
+    const calendarDate = Object.fromEntries(
+        dateParts.map(part => [part.type, part.value])
+    );
+    const dayNumber = Math.floor(Date.UTC(
+        Number(calendarDate.year),
+        Number(calendarDate.month) - 1,
+        Number(calendarDate.day)
+    ) / 86400000);
+    const dailyOffset = dayNumber % videos.length;
+    videos.push(...videos.splice(0, dailyOffset));
 
     const groupSize = 4;
 
