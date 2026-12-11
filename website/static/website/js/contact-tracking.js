@@ -6,6 +6,9 @@
     document.addEventListener("click", function (event) {
         const link = event.target.closest?.("a[href]");
         if (!link || typeof window.gtag !== "function") return;
+        // Opening the contact chooser is not a phone call click.
+        if (link.hasAttribute("data-appointment-dialog") &&
+            typeof document.getElementById("appointment-dialog")?.showModal === "function") return;
 
         let url;
         try {

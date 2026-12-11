@@ -4555,3 +4555,14 @@ a {
 .article-comparison-table thead { background: #e7f2fa; color: #123f6d; }
 .article-comparison-table tbody th { background: #f6fbff; font-weight: 600; }
 .article-table-scroll:focus-visible { outline: 2px solid #176ec2; outline-offset: 2px; }
+.appointment-dialog { width: min(440px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow-y: auto; border: 1px solid #cfe2f1; border-radius: 18px; padding: 32px 24px 20px; color: #123f6d; background: #fff; box-sizing: border-box; }
+.appointment-dialog::backdrop { background: rgb(12 35 55 / 55%); }
+.appointment-dialog h2 { font-size: 24px; padding-right: 20px; margin: 0 0 12px; }
+.appointment-dialog p { line-height: 1.6; }
+.appointment-dialog-close { position: absolute; right: 8px; top: 8px; width: 40px; height: 40px; border: 0; background: transparent; color: #123f6d; font-size: 28px; cursor: pointer; }
+.appointment-dialog .appointment-dialog-number { font-size: 28px; font-weight: 700; margin: 20px 0; user-select: text; }
+.appointment-dialog-actions { display: grid; gap: 10px; }
+.appointment-dialog-actions .btn { width: 100%; box-sizing: border-box; text-align: center; justify-content: center; font: inherit; cursor: pointer; }
+.appointment-copy { border: 1px solid #176ec2; background: #fff; color: #123f6d; }
+.appointment-copy-status { font-size: 13px; min-height: 21px; margin: 12px 0 0; }
+.appointment-dialog :focus-visible { outline: 3px solid #176ec2; outline-offset: 3px; }
