@@ -1647,6 +1647,12 @@ a {
     color: #5b686e;
 }
 
+.article-hero p.medical-information-note {
+    font-size: 8.5px;
+    line-height: 1.4;
+    margin: 0 0 6px;
+}
+
 .article-page {
     padding: 90px 0 110px;
     background: #fff;
