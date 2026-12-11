@@ -4555,14 +4555,62 @@ a {
 .article-comparison-table thead { background: #e7f2fa; color: #123f6d; }
 .article-comparison-table tbody th { background: #f6fbff; font-weight: 600; }
 .article-table-scroll:focus-visible { outline: 2px solid #176ec2; outline-offset: 2px; }
-.appointment-dialog { width: min(440px, calc(100% - 32px)); max-height: calc(100dvh - 32px); overflow-y: auto; border: 1px solid #cfe2f1; border-radius: 18px; padding: 32px 24px 20px; color: #123f6d; background: #fff; box-sizing: border-box; }
+.appointment-dialog {
+    width: min(480px, calc(100% - 32px));
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
+    border: 1px solid #cfe2f1;
+    border-radius: 24px;
+    padding: 48px 24px 20px;
+    color: #123f6d;
+    background: #eaf5fc;
+    box-shadow: 0 24px 70px rgb(12 35 55 / 25%);
+    box-sizing: border-box;
+    text-align: center;
+    font-weight: 700;
+    isolation: isolate;
+}
+.appointment-dialog::before {
+    content: "";
+    position: absolute;
+    top: 28px;
+    left: 15%;
+    width: 70%;
+    height: 260px;
+    background: url("../images/ek-logo.png") center / contain no-repeat;
+    opacity: .12;
+    pointer-events: none;
+    z-index: -1;
+}
 .appointment-dialog::backdrop { background: rgb(12 35 55 / 55%); }
-.appointment-dialog h2 { font-size: 24px; padding-right: 20px; margin: 0 0 12px; }
-.appointment-dialog p { line-height: 1.6; }
-.appointment-dialog-close { position: absolute; right: 8px; top: 8px; width: 40px; height: 40px; border: 0; background: transparent; color: #123f6d; font-size: 28px; cursor: pointer; }
-.appointment-dialog .appointment-dialog-number { font-size: 28px; font-weight: 700; margin: 20px 0; user-select: text; }
+.appointment-dialog h2 { font-size: clamp(23px, 5vw, 28px); font-weight: 800; line-height: 1.25; margin: 0 0 22px; }
+.appointment-dialog p { line-height: 1.6; font-weight: 700; }
+.appointment-dialog-close { position: absolute; right: 10px; top: 10px; width: 40px; height: 40px; border: 0; background: transparent; color: #123f6d; font-size: 30px; font-weight: 700; cursor: pointer; }
+.appointment-dialog .appointment-dialog-number { font-size: clamp(27px, 7vw, 36px); font-weight: 800; margin: 24px 0; user-select: text; }
 .appointment-dialog-actions { display: grid; gap: 10px; }
-.appointment-dialog-actions .btn { width: 100%; box-sizing: border-box; text-align: center; justify-content: center; font: inherit; cursor: pointer; }
-.appointment-copy { border: 1px solid #176ec2; background: #fff; color: #123f6d; }
+.appointment-dialog-actions .btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: 13px;
+    text-align: center;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    cursor: pointer;
+}
+.appointment-dialog-actions .appointment-call { background: #123f6d; color: #fff; }
+.appointment-dialog-actions .appointment-copy { border: 1px solid #276ca6; background: #f8fcff; color: #123f6d; }
+.appointment-dialog-actions .appointment-whatsapp { background: #357bb5; color: #fff; }
+.appointment-dialog-actions .btn:hover { filter: brightness(.94); }
+.appointment-dialog-actions svg { width: 22px; height: 22px; flex-shrink: 0; }
 .appointment-copy-status { font-size: 13px; min-height: 21px; margin: 12px 0 0; }
 .appointment-dialog :focus-visible { outline: 3px solid #176ec2; outline-offset: 3px; }
