@@ -47,6 +47,7 @@ class StaticViewSitemap(Sitemap):
             "website:cin",
             "website:ovarian_cancer",
             "website:endometrial_hyperplasia",
+            "website:endometrial_biopsy",
             "website:ovarian_fertility_sparing_surgery",
             "website:vulvar_cancer",
 

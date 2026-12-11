@@ -1,5 +1,9 @@
 from django.shortcuts import render
 
+def endometrial_biopsy(request):
+    return render(request, "website/endometrial_biopsy.html")
+
+
 def brca(request):
     return render(request, "website/brca.html")
 
