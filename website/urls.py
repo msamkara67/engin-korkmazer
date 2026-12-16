@@ -16,6 +16,7 @@ urlpatterns = [
     path("dis-gebelik/", views.ectopic_pregnancy, name="ectopic_pregnancy"),
     path("istmosel-sezaryen-skar-defekti/", views.isthmocele, name="isthmocele"),
     path("serklaj-rahim-agzi-dikisi/", views.cerclage, name="cerclage"),
+    path("laparoskopik-abdominal-serklaj/", views.abdominal_cerclage, name="abdominal_cerclage"),
     path("amniyosentez/", views.amniocentesis, name="amniocentesis"),
     path("cvs-plasenta-biyopsisi/", views.cvs, name="cvs"),
     path("sezaryen-skar-gebeligi/", views.cesarean_scar_pregnancy, name="cesarean_scar_pregnancy"),

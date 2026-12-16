@@ -62,6 +62,7 @@ class StaticViewSitemap(Sitemap):
 
             "website:high_risk_pregnancy",
             "website:cerclage",
+            "website:abdominal_cerclage",
             "website:amniocentesis",
             "website:cvs",
             "website:cesarean_scar_pregnancy",

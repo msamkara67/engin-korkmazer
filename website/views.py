@@ -69,6 +69,10 @@ def cerclage(request):
     return render(request, "website/cerclage.html")
 
 
+def abdominal_cerclage(request):
+    return render(request, "website/abdominal_cerclage.html")
+
+
 def amniocentesis(request):
     return render(request, "website/amniocentesis.html")
 
