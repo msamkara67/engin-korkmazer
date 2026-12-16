@@ -65,6 +65,10 @@ def endometrial_hyperplasia(request):
 def high_risk_pregnancy(request):
     return render(request, "website/high_risk_pregnancy.html")
 
+def cerclage(request):
+    return render(request, "website/cerclage.html")
+
+
 def amniocentesis(request):
     return render(request, "website/amniocentesis.html")
 
