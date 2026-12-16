@@ -3,6 +3,9 @@
     "use strict";
     if (!["enginkorkmazer.com", "www.enginkorkmazer.com"].includes(window.location.hostname)) return;
 
+    document.addEventListener("appointment:opened", event => track("appointment_open", event.target));
+    document.addEventListener("appointment:copied", event => track("phone_copy", event.target));
+
     document.addEventListener("click", function (event) {
         const link = event.target.closest?.("a[href]");
         if (!link || typeof window.gtag !== "function") return;
@@ -24,12 +27,16 @@
             if (["wa.me", "api.whatsapp.com", "web.whatsapp.com"].includes(url.hostname)) {
                 eventName = "whatsapp_click";
             } else if (["doktortakvimi.com", "www.doktortakvimi.com"].includes(url.hostname)) {
-                eventName = "appointment_click";
+                eventName = url.hash === "#profile-reviews" ? "reviews_click" : "appointment_click";
             }
         }
-        if (!eventName) return;
+        if (eventName) track(eventName, link);
+    });
 
-        const placement = link.closest("header") ? "header"
+    function track(eventName, link) {
+        if (typeof window.gtag !== "function") return;
+        const placement = link.closest("#appointment-dialog") ? "appointment_dialog"
+            : link.closest("header") ? "header"
             : link.closest("footer") ? "footer"
             : link.closest(".article-sidebar") ? "article_sidebar" : "content";
 
@@ -43,5 +50,5 @@
         } catch (_) {
             // A blocked analytics script must not interfere with contact links.
         }
-    });
+    }
 })();
