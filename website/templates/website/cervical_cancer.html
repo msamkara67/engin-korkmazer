@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Rahim Ağzı Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Rahim Ağzı Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Rahim ağzı kanseri (serviks kanseri), belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "Rahim ağzı kanseri (serviks kanseri), belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span>
 
-        <h1>Serviks (Rahim Ağzı) Kanseri</h1>
+        <h1>{% localize_text "Serviks (Rahim Ağzı) Kanseri" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Rahim Ağzı Kanseri (serviks kanseri), rahim ağzındaki hücrelerin
-            kontrolsüz şekilde çoğalmaya başlamasıyla ortaya çıkan bir durumdur.
+            {% localize_text "Rahim Ağzı Kanseri (serviks kanseri), rahim ağzındaki hücrelerin kontrolsüz şekilde çoğalmaya başlamasıyla ortaya çıkan bir durumdur." %}
         </p>
     </div>
 </section>
@@ -26,100 +26,81 @@
 
         <article class="article-content">
 
-            <h2>Rahim ağzı kanseri nedir?</h2>
+            <h2>{% localize_text "Rahim ağzı kanseri nedir?" %}</h2>
 
             <p>
-                Rahim Ağzı Kanseri (serviks kanseri), dünyada kadınlar arasında
-                4. sıklıkta görülen kanser olmakla birlikte ülkemizde görülme
-                sıklığı olarak 10. sırada yer almaktadır.
+                {% localize_text "Rahim Ağzı Kanseri (serviks kanseri), dünyada kadınlar arasında 4. sıklıkta görülen kanser olmakla birlikte ülkemizde görülme sıklığı olarak 10. sırada yer almaktadır." %}
             </p>
 
             <p>
-                Rahim Ağzı Kanseri (serviks kanseri), özellikle HPV virüsü ile
-                yüksek oranda bağlantısı olan, rahim ağzındaki hücrelerin kontrolsüz
-                şekilde çoğalmaya başlamasıyla ortaya çıkan bir durumdur.
+                {% localize_text "Rahim Ağzı Kanseri (serviks kanseri), özellikle HPV virüsü ile yüksek oranda bağlantısı olan, rahim ağzındaki hücrelerin kontrolsüz şekilde çoğalmaya başlamasıyla ortaya çıkan bir durumdur." %}
             </p>
 
             <p>
-                Rahim ağzı kanseri, dünyada taraması (Smear ve HPV Taraması) olan
-                ve daha kanser halini almadan tespit edilebilen iki kanserden bir
-                tanesidir.
+                {% localize_text "Rahim ağzı kanseri, dünyada taraması (Smear ve HPV Taraması) olan ve daha kanser halini almadan tespit edilebilen iki kanserden bir tanesidir." %}
             </p>
 
 
-            <h2>Risk faktörleri</h2>
+            <h2>{% localize_text "Risk faktörleri" %}</h2>
 
             <p>
-                Rahim Ağzı Kanseri için en önemli risk faktörü sigara içiciliğidir.
-                Bunun dışında çoklu cinsel partner, çok sayıda doğum yapmak ve
-                bağışıklık sistemini baskılayan ilaçların kullanımı diğer ana risk
-                faktörleridir.
+                {% localize_text "Rahim Ağzı Kanseri için en önemli risk faktörü sigara içiciliğidir. Bunun dışında çoklu cinsel partner, çok sayıda doğum yapmak ve bağışıklık sistemini baskılayan ilaçların kullanımı diğer ana risk faktörleridir." %}
             </p>
 
 
-            <h2>Belirtileri nelerdir?</h2>
+            <h2>{% localize_text "Belirtileri nelerdir?" %}</h2>
 
             <p>
-                Rahim Ağzı Kanseri, genelde erken dönemde belirti vermeyen bir
-                kanser türüdür. Bu yüzden tarama programları önemlidir.
+                {% localize_text "Rahim Ağzı Kanseri, genelde erken dönemde belirti vermeyen bir kanser türüdür. Bu yüzden tarama programları önemlidir." %}
             </p>
 
             <p>
-                En sık bulguları, anormal vajinal akıntı, ara kanama ve ilişki
-                sonrası kanamadır.
+                {% localize_text "En sık bulguları, anormal vajinal akıntı, ara kanama ve ilişki sonrası kanamadır." %}
             </p>
 
             <p>
-                Hastalık yayıldıkça kabızlık ya da idrar kaçırma gibi diğer organ
-                tutulumlarına ait bulgular ortaya çıkarlar.
+                {% localize_text "Hastalık yayıldıkça kabızlık ya da idrar kaçırma gibi diğer organ tutulumlarına ait bulgular ortaya çıkarlar." %}
             </p>
 
 
-            <h2>Tanı nasıl konulur?</h2>
+            <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
 
             <p>
-                Rahim Ağzı Kanserinde muayenede rahim ağzında kitle görünümü temel
-                bulgudur. Muayene ve ultrasonda kitle tanımlandıktan sonra nihai
-                tanı biyopsi ile konulur.
+                {% localize_text "Rahim Ağzı Kanserinde muayenede rahim ağzında kitle görünümü temel bulgudur. Muayene ve ultrasonda kitle tanımlandıktan sonra nihai tanı biyopsi ile konulur." %}
             </p>
 
             <p>
-                Biyopsi ile rahim ağzı kanseri tanısı doğrulandıktan sonra hastalığın
-                yaygınlığını tespit etmek için MR, PET gibi görüntüleme yöntemlerine
-                geçilir.
+                {% localize_text "Biyopsi ile rahim ağzı kanseri tanısı doğrulandıktan sonra hastalığın yaygınlığını tespit etmek için MR, PET gibi görüntüleme yöntemlerine geçilir." %}
             </p>
 
 
-            <h2>Tedavi seçenekleri</h2>
+            <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
             <p>
-                Rahim Ağzı Kanserinde tedavi kişiye özgüdür.
+                {% localize_text "Rahim Ağzı Kanserinde tedavi kişiye özgüdür." %}
             </p>
 
             <p>
-                Hastalığın yaygınlığı, kişinin beklentileri, doğurganlık durumu ve
-                ek hastalıklara göre tedavi şekli belirlenir.
+                {% localize_text "Hastalığın yaygınlığı, kişinin beklentileri, doğurganlık durumu ve ek hastalıklara göre tedavi şekli belirlenir." %}
             </p>
 
             <p>
-                Rahim Ağzı Kanseri tedavisinde cerrahi, radyoterapi ve kemoterapi
-                genelde kombinasyon halinde kullanılır.
+                {% localize_text "Rahim Ağzı Kanseri tedavisinde cerrahi, radyoterapi ve kemoterapi genelde kombinasyon halinde kullanılır." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
-                    <li><a href="{% url 'website:trachelectomy' %}">Rahim Ağzı Kanserinde Trakelektomi</a></li>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">{% localize_text "Smear ve HPV Testi" %}</a></li>
+                    <li><a href="{% url 'website:trachelectomy' %}">{% localize_text "Rahim Ağzı Kanserinde Trakelektomi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -128,25 +109,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Rahim ağzı kanseri, tarama sonuçları ve tedavi seçenekleri
-                    hakkında kişisel değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Rahim ağzı kanseri, tarama sonuçları ve tedavi seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

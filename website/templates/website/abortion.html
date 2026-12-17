@@ -1,61 +1,62 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Kürtaj Yöntemleri ve İşlem Sonrası | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Kürtaj işlemi, uygulama yöntemleri, anestezi, olası riskler ve işlem sonrasında dikkat edilmesi gerekenler hakkında bilgilendirme.{% endblock %}
+{% block title %}{% localize_text "Kürtaj Yöntemleri ve İşlem Sonrası | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Kürtaj işlemi, uygulama yöntemleri, anestezi, olası riskler ve işlem sonrasında dikkat edilmesi gerekenler hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span>
-        <h1>Kürtaj</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Kürtaj" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Kürtaj işlemi ve işlem sonrasında dikkat edilmesi gerekenler.</p>
+        <p>{% localize_text "Kürtaj işlemi ve işlem sonrasında dikkat edilmesi gerekenler." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p>Kürtaj, gebeliğin çeşitli nedenlerle tıbbi bir işlemle sonlandırılmasıdır. İstenmeyen gebeliklerde uygulanabildiği gibi, anne sağlığını tehdit eden veya gebeliğin sağlıklı şekilde devam etmesinin mümkün olmadığı bazı durumlarda da gerekli olabilir.</p>
+            <p>{% localize_text "Kürtaj, gebeliğin çeşitli nedenlerle tıbbi bir işlemle sonlandırılmasıdır. İstenmeyen gebeliklerde uygulanabildiği gibi, anne sağlığını tehdit eden veya gebeliğin sağlıklı şekilde devam etmesinin mümkün olmadığı bazı durumlarda da gerekli olabilir." %}</p>
 
-            <h2>Kürtaj nasıl yapılır?</h2>
-            <p>Kürtaj, gebelik haftasına ve kişinin sağlık durumuna göre farklı yöntemlerle uygulanabilir. Erken gebeliklerde en sık kullanılan yöntemlerden biri vakum aspirasyonudur. İşlem, uygun koşullarda lokal anestezi veya sedasyon altında gerçekleştirilebilir.</p>
-            <p>Bazı gebeliklerde ise doktorun değerlendirmesiyle ilaç kullanılarak gebeliğin sonlandırılması mümkün olabilir.</p>
+            <h2>{% localize_text "Kürtaj nasıl yapılır?" %}</h2>
+            <p>{% localize_text "Kürtaj, gebelik haftasına ve kişinin sağlık durumuna göre farklı yöntemlerle uygulanabilir. Erken gebeliklerde en sık kullanılan yöntemlerden biri vakum aspirasyonudur. İşlem, uygun koşullarda lokal anestezi veya sedasyon altında gerçekleştirilebilir." %}</p>
+            <p>{% localize_text "Bazı gebeliklerde ise doktorun değerlendirmesiyle ilaç kullanılarak gebeliğin sonlandırılması mümkün olabilir." %}</p>
 
-            <h2>Kürtaj ağrılı bir işlem midir?</h2>
-            <p>İşlem sırasında kullanılan anestezi yöntemine bağlı olarak ağrı hissi değişebilir. Genellikle sedasyon anestezisi ile gerçekleştirilerek ağrı duymadan işlem sonuçlanır. İşlem sonrasında adet sancısına benzer kasık ağrıları ve hafif kanama görülebilir. Bu şikâyetler çoğunlukla kısa sürede azalır.</p>
+            <h2>{% localize_text "Kürtaj ağrılı bir işlem midir?" %}</h2>
+            <p>{% localize_text "İşlem sırasında kullanılan anestezi yöntemine bağlı olarak ağrı hissi değişebilir. Genellikle sedasyon anestezisi ile gerçekleştirilerek ağrı duymadan işlem sonuçlanır. İşlem sonrasında adet sancısına benzer kasık ağrıları ve hafif kanama görülebilir. Bu şikâyetler çoğunlukla kısa sürede azalır." %}</p>
 
-            <h2>Kürtajın riskleri var mıdır?</h2>
-            <p>Kürtaj, uygun koşullarda ve deneyimli sağlık personeli tarafından yapıldığında genellikle güvenli bir işlemdir. Ancak her tıbbi işlem gibi bazı riskleri vardır. Nadir de olsa enfeksiyon, aşırı kanama, rahim içinde gebelik dokusu kalması veya rahim ağzı ya da rahim duvarında yaralanma meydana gelebilir.</p>
+            <h2>{% localize_text "Kürtajın riskleri var mıdır?" %}</h2>
+            <p>{% localize_text "Kürtaj, uygun koşullarda ve deneyimli sağlık personeli tarafından yapıldığında genellikle güvenli bir işlemdir. Ancak her tıbbi işlem gibi bazı riskleri vardır. Nadir de olsa enfeksiyon, aşırı kanama, rahim içinde gebelik dokusu kalması veya rahim ağzı ya da rahim duvarında yaralanma meydana gelebilir." %}</p>
 
-            <h2>Kürtaj sonrasında nelere dikkat edilmelidir?</h2>
-            <p>İşlemden sonra birkaç gün adet sancısına benzer kasık ağrısı ve bir süre hafif kanama görülebilir. Bu şikâyetler genellikle giderek azalır. Doktorun önerdiği ilaçlar kullanılmalı ve verilen kontrol randevularına uyulmalıdır.</p>
-            <p>Aşağıdaki durumlarda vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır:</p>
+            <h2>{% localize_text "Kürtaj sonrasında nelere dikkat edilmelidir?" %}</h2>
+            <p>{% localize_text "İşlemden sonra birkaç gün adet sancısına benzer kasık ağrısı ve bir süre hafif kanama görülebilir. Bu şikâyetler genellikle giderek azalır. Doktorun önerdiği ilaçlar kullanılmalı ve verilen kontrol randevularına uyulmalıdır." %}</p>
+            <p>{% localize_text "Aşağıdaki durumlarda vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır:" %}</p>
             <ul>
-                <li>Çok yoğun veya giderek artan kanama</li>
-                <li>Şiddetli ya da giderek kötüleşen karın veya kasık ağrısı</li>
-                <li>Ateş, titreme veya kötü kokulu vajinal akıntı</li>
-                <li>Gebelik belirtilerinin devam etmesi veya genel durumda belirgin bozulma</li>
+                <li>{% localize_text "Çok yoğun veya giderek artan kanama" %}</li>
+                <li>{% localize_text "Şiddetli ya da giderek kötüleşen karın veya kasık ağrısı" %}</li>
+                <li>{% localize_text "Ateş, titreme veya kötü kokulu vajinal akıntı" %}</li>
+                <li>{% localize_text "Gebelik belirtilerinin devam etmesi veya genel durumda belirgin bozulma" %}</li>
             </ul>
 
-            <h2>Kürtaj gelecekte çocuk sahibi olmayı etkiler mi?</h2>
-            <p>Uygun koşullarda ve doğru şekilde gerçekleştirilen, komplikasyonsuz bir kürtajın gelecekte gebe kalma şansını genellikle azaltması beklenmez. Doğurganlık çoğunlukla kısa sürede geri döner. Bu nedenle gebelik istenmiyorsa işlem sonrasında uygun bir doğum kontrol yöntemi hakkında doktorla görüşülmelidir.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Kürtaj gelecekte çocuk sahibi olmayı etkiler mi?" %}</h2>
+            <p>{% localize_text "Uygun koşullarda ve doğru şekilde gerçekleştirilen, komplikasyonsuz bir kürtajın gelecekte gebe kalma şansını genellikle azaltması beklenmez. Doğurganlık çoğunlukla kısa sürede geri döner. Bu nedenle gebelik istenmiyorsa işlem sonrasında uygun bir doğum kontrol yöntemi hakkında doktorla görüşülmelidir." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:intrauterine_device' %}">Spiral Çeşitleri ve Kullanımı</a></li>
-                    <li><a href="{% url 'website:nexplanon' %}">Nexplanon Cilt Altı Doğum Kontrol İmplantı</a></li>
+                    <li><a href="{% url 'website:intrauterine_device' %}">{% localize_text "Spiral Çeşitleri ve Kullanımı" %}</a></li>
+                    <li><a href="{% url 'website:nexplanon' %}">{% localize_text "Nexplanon Cilt Altı Doğum Kontrol İmplantı" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:patient_info' %}" class="article-back-link">← Tüm Bilgilendirme Yazıları</a>
+            <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Tüm Bilgilendirme Yazıları" %}</a>
         </aside>
     </div>
 </section>

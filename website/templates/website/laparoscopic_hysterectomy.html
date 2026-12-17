@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Kapalı Rahim Alma Ameliyatı (Histerektomi) | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Kapalı Rahim Alma Ameliyatı (Histerektomi) | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Bursa'da laparoskopik histerektomi hakkında bilgi alın. Kapalı rahim ameliyatının uygulanma durumları, ameliyat süreci ve iyileşme dönemi hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "Bursa'da laparoskopik histerektomi hakkında bilgi alın. Kapalı rahim ameliyatının uygulanma durumları, ameliyat süreci ve iyileşme dönemi hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · LAPAROSKOPİK CERRAHİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · LAPAROSKOPİK CERRAHİ" %}</span>
 
-        <h1>Laparoskopik Histerektomi</h1>
+        <h1>{% localize_text "Laparoskopik Histerektomi" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Laparoskopik histerektomi, rahmin kapalı cerrahi yöntemlerle çıkarıldığı
-            minimal invaziv bir ameliyat yöntemidir.
+            {% localize_text "Laparoskopik histerektomi, rahmin kapalı cerrahi yöntemlerle çıkarıldığı minimal invaziv bir ameliyat yöntemidir." %}
         </p>
     </div>
 </section>
@@ -26,92 +26,78 @@
 
         <article class="article-content">
 
-            <h2>Laparoskopik histerektomi nedir?</h2>
+            <h2>{% localize_text "Laparoskopik histerektomi nedir?" %}</h2>
 
             <p>
-                Histerektomi, rahmin cerrahi olarak çıkarılması işlemidir.
-                Laparoskopik yöntemde ameliyat karında açılan küçük kesilerden
-                yerleştirilen kamera ve cerrahi aletler yardımıyla gerçekleştirilir.
+                {% localize_text "Histerektomi, rahmin cerrahi olarak çıkarılması işlemidir. Laparoskopik yöntemde ameliyat karında açılan küçük kesilerden yerleştirilen kamera ve cerrahi aletler yardımıyla gerçekleştirilir." %}
             </p>
 
             <p>
-                Uygun hastalarda açık cerrahiye kıyasla daha küçük kesiler,
-                daha az ameliyat sonrası ağrı ve günlük yaşama daha hızlı dönüş
-                gibi avantajlar sağlayabilir.
+                {% localize_text "Uygun hastalarda açık cerrahiye kıyasla daha küçük kesiler, daha az ameliyat sonrası ağrı ve günlük yaşama daha hızlı dönüş gibi avantajlar sağlayabilir." %}
             </p>
 
 
-            <h2>Hangi durumlarda uygulanabilir?</h2>
+            <h2>{% localize_text "Hangi durumlarda uygulanabilir?" %}</h2>
 
             <p>
-                Laparoskopik histerektomi farklı jinekolojik hastalıkların
-                tedavisinde değerlendirilebilir.
+                {% localize_text "Laparoskopik histerektomi farklı jinekolojik hastalıkların tedavisinde değerlendirilebilir." %}
             </p>
 
             <ul>
-                <li>Miyomlar</li>
-                <li>Anormal rahim kanamaları</li>
-                <li>Adenomyozis</li>
-                <li>Endometriozis</li>
-                <li>Rahim sarkması</li>
-                <li>Uygun hastalarda bazı jinekolojik kanserler</li>
+                <li>{% localize_text "Miyomlar" %}</li>
+                <li>{% localize_text "Anormal rahim kanamaları" %}</li>
+                <li>{% localize_text "Adenomyozis" %}</li>
+                <li>{% localize_text "Endometriozis" %}</li>
+                <li>{% localize_text "Rahim sarkması" %}</li>
+                <li>{% localize_text "Uygun hastalarda bazı jinekolojik kanserler" %}</li>
             </ul>
 
 
-            <h2>Ameliyat nasıl yapılır?</h2>
+            <h2>{% localize_text "Ameliyat nasıl yapılır?" %}</h2>
 
             <p>
-                Ameliyat genel anestezi altında gerçekleştirilir. Karın bölgesine
-                açılan küçük kesilerden laparoskop ve cerrahi aletler yerleştirilir.
+                {% localize_text "Ameliyat genel anestezi altında gerçekleştirilir. Karın bölgesine açılan küçük kesilerden laparoskop ve cerrahi aletler yerleştirilir." %}
             </p>
 
             <p>
-                Rahim çevre dokulardan kontrollü şekilde ayrılır ve operasyonun
-                özelliklerine göre uygun yöntemle vücut dışına çıkarılır.
+                {% localize_text "Rahim çevre dokulardan kontrollü şekilde ayrılır ve operasyonun özelliklerine göre uygun yöntemle vücut dışına çıkarılır." %}
             </p>
 
 
-            <h2>İyileşme süreci</h2>
+            <h2>{% localize_text "İyileşme süreci" %}</h2>
 
             <p>
-                İyileşme süresi hastanın genel sağlık durumu, yapılan ameliyatın
-                kapsamı ve eşlik eden cerrahi işlemlere göre değişebilir.
+                {% localize_text "İyileşme süresi hastanın genel sağlık durumu, yapılan ameliyatın kapsamı ve eşlik eden cerrahi işlemlere göre değişebilir." %}
             </p>
 
             <p>
-                Hastalar genellikle ameliyat sonrası erken dönemde hareket etmeye
-                başlar. Günlük aktivitelere dönüş süreci kişiden kişiye farklılık
-                gösterebilir.
+                {% localize_text "Hastalar genellikle ameliyat sonrası erken dönemde hareket etmeye başlar. Günlük aktivitelere dönüş süreci kişiden kişiye farklılık gösterebilir." %}
             </p>
 
 
-            <h2>Her hasta için uygun mudur?</h2>
+            <h2>{% localize_text "Her hasta için uygun mudur?" %}</h2>
 
             <p>
-                Cerrahi yöntemin seçimi hastanın mevcut hastalığı, daha önce
-                geçirdiği ameliyatlar, rahmin büyüklüğü ve diğer klinik bulgular
-                değerlendirilerek yapılır.
+                {% localize_text "Cerrahi yöntemin seçimi hastanın mevcut hastalığı, daha önce geçirdiği ameliyatlar, rahmin büyüklüğü ve diğer klinik bulgular değerlendirilerek yapılır." %}
             </p>
 
             <p>
-                Bu nedenle laparoskopik cerrahi kararı kişisel muayene ve
-                değerlendirme sonrasında verilmelidir.
+                {% localize_text "Bu nedenle laparoskopik cerrahi kararı kişisel muayene ve değerlendirme sonrasında verilmelidir." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
-                    <li><a href="{% url 'website:fibroids' %}">Miyom Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">{% localize_text "İleri Laparoskopik Cerrahi" %}</a></li>
+                    <li><a href="{% url 'website:fibroids' %}">{% localize_text "Miyom Belirtileri ve Tedavisi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -120,25 +106,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Cerrahi seçenekleriniz hakkında kişisel değerlendirme için
-                    randevu oluşturabilirsiniz.
+                    {% localize_text "Cerrahi seçenekleriniz hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

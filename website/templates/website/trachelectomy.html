@@ -1,57 +1,58 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Rahim Ağzı Kanserinde Trakelektomi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Trakelektomi ameliyatı, rahim ağzı kanserinde rahmi koruyan cerrahi, hasta seçimi ve ameliyat sonrası gebelik hakkında bilgilendirme.{% endblock %}
+{% block title %}{% localize_text "Rahim Ağzı Kanserinde Trakelektomi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Trakelektomi ameliyatı, rahim ağzı kanserinde rahmi koruyan cerrahi, hasta seçimi ve ameliyat sonrası gebelik hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span>
-        <h1>Trakelektomi Ameliyatı Nedir?</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span>
+        <h1>{% localize_text "Trakelektomi Ameliyatı Nedir?" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Rahim ağzı kanserinde rahmi koruyan cerrahi ve ameliyat sonrası gebelik hakkında bilgilendirme.</p>
+        <p>{% localize_text "Rahim ağzı kanserinde rahmi koruyan cerrahi ve ameliyat sonrası gebelik hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p><strong>Trakelektomi</strong>, özellikle rahim ağzı (serviks) kanserinin erken evrelerinde, rahmi koruyarak kanserli dokunun çıkarılmasını amaçlayan bir ameliyattır. Bu yöntem, gelecekte çocuk sahibi olmak isteyen ve uygun hastalarda rahmin tamamen alınmasına alternatif olabilir.</p>
+            <p><strong>{% localize_text "Trakelektomi" %}</strong>{% localize_text ", özellikle rahim ağzı (serviks) kanserinin erken evrelerinde, rahmi koruyarak kanserli dokunun çıkarılmasını amaçlayan bir ameliyattır. Bu yöntem, gelecekte çocuk sahibi olmak isteyen ve uygun hastalarda rahmin tamamen alınmasına alternatif olabilir." %}</p>
 
-            <h2>Trakelektomi neden yapılır?</h2>
-            <p>Rahim ağzı kanserinin bazı erken evrelerinde kanser yalnızca rahim ağzında sınırlı olabilir. Böyle durumlarda hastanın yaşı, tümörün büyüklüğü, kanserin yayılımı ve çocuk sahibi olma isteği gibi birçok faktör değerlendirilir.</p>
-            <p>Uygun hastalarda rahmin tamamını almak yerine yalnızca <strong>rahim ağzı ve çevresindeki kanserli dokular çıkarılır</strong>, rahmin gövdesi korunur. Böylece rahim içerisinde gebeliğin gelişebilmesi için gerekli yapı mümkün olduğunca korunmuş olur.</p>
+            <h2>{% localize_text "Trakelektomi neden yapılır?" %}</h2>
+            <p>{% localize_text "Rahim ağzı kanserinin bazı erken evrelerinde kanser yalnızca rahim ağzında sınırlı olabilir. Böyle durumlarda hastanın yaşı, tümörün büyüklüğü, kanserin yayılımı ve çocuk sahibi olma isteği gibi birçok faktör değerlendirilir." %}</p>
+            <p>{% localize_text "Uygun hastalarda rahmin tamamını almak yerine yalnızca" %} <strong>{% localize_text "rahim ağzı ve çevresindeki kanserli dokular çıkarılır" %}</strong>{% localize_text ", rahmin gövdesi korunur. Böylece rahim içerisinde gebeliğin gelişebilmesi için gerekli yapı mümkün olduğunca korunmuş olur." %}</p>
 
-            <h2>Ameliyat nasıl yapılır?</h2>
-            <p>Trakelektomi; hastanın durumuna ve tümörün özelliklerine göre <strong>vajinal, laparoskopik veya açık cerrahi</strong> yöntemlerle gerçekleştirilebilir.</p>
-            <p>Ameliyat sırasında rahim ağzı ve kanserin yayılma ihtimali bulunan çevre dokular çıkarılır. Gerekli durumlarda pelviste bulunan lenf bezleri de değerlendirilir veya çıkarılır. Rahmin gövdesi ise korunur.</p>
-            <p>Ameliyat sonrasında rahim ile vajina arasında yeni bir bağlantı oluşturulur. Rahmin alt kısmına, ileride oluşabilecek gebeliği desteklemek amacıyla özel bir dikiş de konulabilir.</p>
+            <h2>{% localize_text "Ameliyat nasıl yapılır?" %}</h2>
+            <p>{% localize_text "Trakelektomi; hastanın durumuna ve tümörün özelliklerine göre" %} <strong>{% localize_text "vajinal, laparoskopik veya açık cerrahi" %}</strong> {% localize_text "yöntemlerle gerçekleştirilebilir." %}</p>
+            <p>{% localize_text "Ameliyat sırasında rahim ağzı ve kanserin yayılma ihtimali bulunan çevre dokular çıkarılır. Gerekli durumlarda pelviste bulunan lenf bezleri de değerlendirilir veya çıkarılır. Rahmin gövdesi ise korunur." %}</p>
+            <p>{% localize_text "Ameliyat sonrasında rahim ile vajina arasında yeni bir bağlantı oluşturulur. Rahmin alt kısmına, ileride oluşabilecek gebeliği desteklemek amacıyla özel bir dikiş de konulabilir." %}</p>
 
-            <h2>Trakelektomi sonrası çocuk sahibi olunabilir mi?</h2>
-            <p>Trakelektominin en önemli avantajlarından biri <strong>rahmin korunmasıdır</strong>. Bu nedenle uygun hastalarda ameliyattan sonra doğal yollarla gebelik mümkün olabilir.</p>
-            <p>Ancak rahim ağzının bir bölümü çıkarıldığı için gebelik normalden daha yakından takip edilmelidir. Özellikle erken doğum ve gebelik kaybı açısından risk artabilir.</p>
-            <p>Doğum şekli de hastaya ve yapılan ameliyatın özelliklerine göre belirlenir. Birçok hastada sezaryen doğum önerilebilir.</p>
+            <h2>{% localize_text "Trakelektomi sonrası çocuk sahibi olunabilir mi?" %}</h2>
+            <p>{% localize_text "Trakelektominin en önemli avantajlarından biri" %} <strong>{% localize_text "rahmin korunmasıdır" %}</strong>{% localize_text ". Bu nedenle uygun hastalarda ameliyattan sonra doğal yollarla gebelik mümkün olabilir." %}</p>
+            <p>{% localize_text "Ancak rahim ağzının bir bölümü çıkarıldığı için gebelik normalden daha yakından takip edilmelidir. Özellikle erken doğum ve gebelik kaybı açısından risk artabilir." %}</p>
+            <p>{% localize_text "Doğum şekli de hastaya ve yapılan ameliyatın özelliklerine göre belirlenir. Birçok hastada sezaryen doğum önerilebilir." %}</p>
 
-            <h2>Her hastaya trakelektomi yapılabilir mi?</h2>
-            <p>Hayır. Trakelektomi her rahim ağzı kanseri hastası için uygun değildir. Özellikle tümörün boyutu, kanserin yayılımı, lenf bezlerinin durumu ve tümörün özellikleri önemlidir.</p>
-            <p>Genellikle <strong>erken evrede, uygun büyüklükte ve rahim dışına yayılım göstermemiş tümörlerde</strong>, çocuk sahibi olma isteği bulunan hastalar için değerlendirilen bir tedavi seçeneğidir.</p>
-            <p>Bu nedenle ameliyat kararı verilmeden önce jinekolojik onkoloji uzmanı tarafından ayrıntılı değerlendirme yapılması gerekir.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Her hastaya trakelektomi yapılabilir mi?" %}</h2>
+            <p>{% localize_text "Hayır. Trakelektomi her rahim ağzı kanseri hastası için uygun değildir. Özellikle tümörün boyutu, kanserin yayılımı, lenf bezlerinin durumu ve tümörün özellikleri önemlidir." %}</p>
+            <p>{% localize_text "Genellikle" %} <strong>{% localize_text "erken evrede, uygun büyüklükte ve rahim dışına yayılım göstermemiş tümörlerde" %}</strong>{% localize_text ", çocuk sahibi olma isteği bulunan hastalar için değerlendirilen bir tedavi seçeneğidir." %}</p>
+            <p>{% localize_text "Bu nedenle ameliyat kararı verilmeden önce jinekolojik onkoloji uzmanı tarafından ayrıntılı değerlendirme yapılması gerekir." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:cervical_cancer' %}">Rahim Ağzı Kanseri Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                    <li><a href="{% url 'website:cervical_cancer' %}">{% localize_text "Rahim Ağzı Kanseri Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">{% localize_text "Jinekolojik Onkoloji ve Kanser Cerrahisi" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:cervical_cancer' %}" class="article-back-link">← Rahim Ağzı Kanseri</a>
+            <a href="{% url 'website:cervical_cancer' %}" class="article-back-link">{% localize_text "← Rahim Ağzı Kanseri" %}</a>
         </aside>
     </div>
 </section>

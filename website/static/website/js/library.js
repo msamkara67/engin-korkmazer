@@ -22,7 +22,9 @@
             });
             group.hidden = before === count;
         });
-        tools.querySelector("[role=status]").textContent = count ? count + " yazı" : "Eşleşen yazı bulunamadı.";
+        tools.querySelector("[role=status]").textContent = document.documentElement.lang === "en"
+            ? (count ? count + (count === 1 ? " article" : " articles") : "No matching articles.")
+            : count ? count + " yazı" : "Eşleşen yazı bulunamadı.";
         reset.hidden = count > 0;
     }
     search.addEventListener("input", update);

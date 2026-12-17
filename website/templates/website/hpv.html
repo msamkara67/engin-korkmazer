@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}HPV (Human Papilloma Virus), yüksek riskli HPV tipleri, rahim ağzı kanseri riski, smear ve HPV tarama testleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "HPV (Human Papilloma Virus), yüksek riskli HPV tipleri, rahim ağzı kanseri riski, smear ve HPV tarama testleri hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · JİNEKOLOJİ" %}</span>
 
-        <h1>HPV (Human Papilloma Virus)</h1>
+        <h1>{% localize_text "HPV (Human Papilloma Virus)" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            HPV, papilloma virüs ailesinden çift sarmal bir DNA virüsüdür.
-            200’den fazla çeşidi bulunmaktadır.
+            {% localize_text "HPV, papilloma virüs ailesinden çift sarmal bir DNA virüsüdür. 200’den fazla çeşidi bulunmaktadır." %}
         </p>
     </div>
 </section>
@@ -26,118 +26,97 @@
 
         <article class="article-content">
 
-            <h2>HPV nedir?</h2>
+            <h2>{% localize_text "HPV nedir?" %}</h2>
 
             <p>
-                HPV, papilloma virüs ailesinden çift sarmal bir DNA virüsüdür.
-                200’den fazla çeşidi bulunmaktadır.
+                {% localize_text "HPV, papilloma virüs ailesinden çift sarmal bir DNA virüsüdür. 200’den fazla çeşidi bulunmaktadır." %}
             </p>
 
             <p>
-                Yayıldığı dokuya göre vücutta farklı hastalıklara yol açabilmektedir.
-                Ciltte, ses tellerinde, anogenital bölgede siğillere, vulva ve vajen
-                kanserine yol açabilmekle birlikte kadınlarda yol açtığı en önemli
-                hastalık rahim ağzı kanseridir.
+                {% localize_text "Yayıldığı dokuya göre vücutta farklı hastalıklara yol açabilmektedir. Ciltte, ses tellerinde, anogenital bölgede siğillere, vulva ve vajen kanserine yol açabilmekle birlikte kadınlarda yol açtığı en önemli hastalık rahim ağzı kanseridir." %}
             </p>
 
 
-            <h2>Yüksek riskli HPV tipleri</h2>
+            <h2>{% localize_text "Yüksek riskli HPV tipleri" %}</h2>
 
             <p>
-                HPV’nin 15 tipi (HPV 16, 18, 31, 33, 35, 39, 45, 51, 52, 56,
-                58, 59, 68, 73 ve 82) rahim ağzı kanseri açısından yüksek risklidir.
-                HPV Tip 6 ve 11 ise genital siğillerin ana sorumlusudur.
+                {% localize_text "HPV’nin 15 tipi (HPV 16, 18, 31, 33, 35, 39, 45, 51, 52, 56, 58, 59, 68, 73 ve 82) rahim ağzı kanseri açısından yüksek risklidir. HPV Tip 6 ve 11 ise genital siğillerin ana sorumlusudur." %}
             </p>
 
             <p>
-                Burada özellikle Tip 16 ve Tip 18, en yüksek kanser riskini içeren
-                tiplerdir.
+                {% localize_text "Burada özellikle Tip 16 ve Tip 18, en yüksek kanser riskini içeren tiplerdir." %}
             </p>
 
 
-            <h2>HPV enfeksiyonu ve vücuttan temizlenmesi</h2>
+            <h2>{% localize_text "HPV enfeksiyonu ve vücuttan temizlenmesi" %}</h2>
 
             <p>
-                HPV bulaşından sonra genellikle 12 ay içinde vücuttan temizlenir.
-                12 aydan uzun süreli devam eden enfeksiyon, rahim ağzı kanseri ve
-                onun öncü lezyonlarının gelişimi açısından risk oluşturur.
+                {% localize_text "HPV bulaşından sonra genellikle 12 ay içinde vücuttan temizlenir. 12 aydan uzun süreli devam eden enfeksiyon, rahim ağzı kanseri ve onun öncü lezyonlarının gelişimi açısından risk oluşturur." %}
             </p>
 
             <p>
-                HPV vücutta aktif enfeksiyon haricinde latent (sessiz) şekilde de
-                kalabilir. Bir kişi HPV ile enfekte olup bu enfeksiyonu atlattıktan
-                sonra hayat boyu kalıcı bağışıklığa sahip olmaz ve bu enfeksiyonu
-                ileride yeniden geçirebilir.
+                {% localize_text "HPV vücutta aktif enfeksiyon haricinde latent (sessiz) şekilde de kalabilir. Bir kişi HPV ile enfekte olup bu enfeksiyonu atlattıktan sonra hayat boyu kalıcı bağışıklığa sahip olmaz ve bu enfeksiyonu ileride yeniden geçirebilir." %}
             </p>
 
 
-            <h2>HPV nasıl bulaşır?</h2>
+            <h2>{% localize_text "HPV nasıl bulaşır?" %}</h2>
 
             <p>
-                HPV cinsel yolla bulaşabildiği gibi, ortak kullanılan alanlar ve
-                eşyalardan da bulaşabilmektedir. Sigara içiciliği, HPV bulaşını
-                kolaylaştıran en önemli risk faktörüdür.
+                {% localize_text "HPV cinsel yolla bulaşabildiği gibi, ortak kullanılan alanlar ve eşyalardan da bulaşabilmektedir. Sigara içiciliği, HPV bulaşını kolaylaştıran en önemli risk faktörüdür." %}
             </p>
 
 
-            <h2>HPV ve rahim ağzı kanseri</h2>
+            <h2>{% localize_text "HPV ve rahim ağzı kanseri" %}</h2>
 
             <p>
-                Yüksek riskli HPV tipleri, rahim ağzı kanseri vakalarının
-                %85-90’ından sorumludur.
+                {% localize_text "Yüksek riskli HPV tipleri, rahim ağzı kanseri vakalarının %85-90’ından sorumludur." %}
             </p>
 
             <p>
-                HPV bulaşından rahim ağzı kanserine kadar geçen ortalama süre
-                8-10 yıl civarındadır. Bu uzun süreden dolayı rahim ağzı kanseri
-                için tarama testleri mevcuttur.
+                {% localize_text "HPV bulaşından rahim ağzı kanserine kadar geçen ortalama süre 8-10 yıl civarındadır. Bu uzun süreden dolayı rahim ağzı kanseri için tarama testleri mevcuttur." %}
             </p>
 
             <p>
-                Bu testlerde (co-test) HPV varlığı, tipi ve rahim ağzında anormal
-                hücre varlığı değerlendirilmektedir.
+                {% localize_text "Bu testlerde (co-test) HPV varlığı, tipi ve rahim ağzında anormal hücre varlığı değerlendirilmektedir." %}
             </p>
 
 
-            <h2>Rahim ağzı kanseri taraması</h2>
+            <h2>{% localize_text "Rahim ağzı kanseri taraması" %}</h2>
 
             <p>
-                Rahim ağzı kanseri taramasında, başka bir bulgu yoksa:
+                {% localize_text "Rahim ağzı kanseri taramasında, başka bir bulgu yoksa:" %}
             </p>
 
             <ul>
-                <li>21-29 yaş aralığında 3 yılda bir smear</li>
-                <li>30-65 yaş arası 5 yılda bir smear + HPV (co-test)</li>
+                <li>{% localize_text "21-29 yaş aralığında 3 yılda bir smear" %}</li>
+                <li>{% localize_text "30-65 yaş arası 5 yılda bir smear + HPV (co-test)" %}</li>
             </ul>
 
             <p>
-                Bu durumlar kişiye ve hastalığa göre farklılıklar gösterebilmektedir.
+                {% localize_text "Bu durumlar kişiye ve hastalığa göre farklılıklar gösterebilmektedir." %}
             </p>
 
 
-            <h2>HPV ve smear testi nasıl yapılır?</h2>
+            <h2>{% localize_text "HPV ve smear testi nasıl yapılır?" %}</h2>
 
             <p>
-                Testler jinekolojik muayene masasında, rahim ağzından sürüntü alınır
-                tarzda yapılmakta ve herhangi bir ağrı ya da acıya sebep olmamaktadır.
+                {% localize_text "Testler jinekolojik muayene masasında, rahim ağzından sürüntü alınır tarzda yapılmakta ve herhangi bir ağrı ya da acıya sebep olmamaktadır." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı, tarama ve takip planının kişisel tıbbi değerlendirme ile
-                    belirlenmesi gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı, tarama ve takip planının kişisel tıbbi değerlendirme ile belirlenmesi gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:hpv_vaccine' %}">HPV Aşısı ve Doz Takvimi</a></li>
-                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
-                    <li><a href="{% url 'website:genital_warts' %}">Genital Siğil ve HPV</a></li>
+                    <li><a href="{% url 'website:hpv_vaccine' %}">{% localize_text "HPV Aşısı ve Doz Takvimi" %}</a></li>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">{% localize_text "Smear ve HPV Testi" %}</a></li>
+                    <li><a href="{% url 'website:genital_warts' %}">{% localize_text "Genital Siğil ve HPV" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -146,25 +125,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    HPV, smear sonuçları ve takip seçenekleri hakkında kişisel
-                    değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "HPV, smear sonuçları ve takip seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

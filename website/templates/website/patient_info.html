@@ -1,26 +1,26 @@
 {% extends "website/base.html" %}
-{% load static %}
-{% block title %}Hasta Bilgilendirme | Kadın Sağlığı Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% load static language %}
+{% block title %}{% localize_text "Hasta Bilgilendirme | Kadın Sağlığı Bursa | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Kadın sağlığı, jinekoloji, jinekolojik onkoloji, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik hakkında bilgilendirici içerikler. Doç. Dr. Engin Korkmazer, Bursa.{% endblock %}
+{% block meta_description %}{% localize_text "Kadın sağlığı, jinekoloji, jinekolojik onkoloji, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik hakkında bilgilendirici içerikler. Doç. Dr. Engin Korkmazer, Bursa." %}{% endblock %}
 
 {% block content %}
 <section class="library">
     <div class="container">
-        <h1>Hasta Bilgilendirme</h1>
-        <p>Kadın sağlığı ve gebelik hakkında bilgi almak için bir konu seçin.</p>
+        <h1>{% localize_text "Hasta Bilgilendirme" %}</h1>
+        <p>{% localize_text "Kadın sağlığı ve gebelik hakkında bilgi almak için bir konu seçin." %}</p>
         <div id="library-tools" hidden>
-            <input type="search" aria-label="Yazılarda konu ara" placeholder="Konu ara (ör. miyom, HPV, gebelik)" autocomplete="off">
-            <div class="library-filters" role="group" aria-label="Kategoriler">
-                <button type="button" aria-pressed="true" data-group="">Tümü</button>
-                {% for category, articles in groups %}
+            <input type="search" aria-label="{% localize_text "Yazılarda konu ara" %}" placeholder="{% localize_text "Konu ara (ör. miyom, HPV, gebelik)" %}" autocomplete="off">
+            <div class="library-filters" role="group" aria-label="{% localize_text "Kategoriler" %}">
+                <button type="button" aria-pressed="true" data-group="">{% localize_text "Tümü" %}</button>
+                {% for category, articles in navigation_groups %}
                 <button type="button" aria-pressed="false" data-group="{{ category }}">{{ category }}</button>
                 {% endfor %}
             </div>
             <p role="status"></p>
-            <button type="button" class="library-reset" hidden>Aramayı ve filtreyi temizle</button>
+            <button type="button" class="library-reset" hidden>{% localize_text "Aramayı ve filtreyi temizle" %}</button>
         </div>
-        {% for category, articles in groups %}
+        {% for category, articles in navigation_groups %}
         <section class="library-group" data-category="{{ category }}">
             <h2>{{ category }}</h2>
             <ul>

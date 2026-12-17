@@ -4,6 +4,8 @@ from django.urls import reverse
 
 
 class StaticViewSitemap(Sitemap):
+    i18n = True
+    alternates = True
     changefreq = "monthly"
     priority = 0.8
 

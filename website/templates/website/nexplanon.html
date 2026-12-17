@@ -1,72 +1,73 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Nexplanon Cilt Altı Doğum Kontrol İmplantı | Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Nexplanon cilt altı implantının uygulanması, koruma süresi, avantajları, olası yan etkileri ve çıkarılması hakkında bilgilendirme.{% endblock %}
+{% block title %}{% localize_text "Nexplanon Cilt Altı Doğum Kontrol İmplantı | Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Nexplanon cilt altı implantının uygulanması, koruma süresi, avantajları, olası yan etkileri ve çıkarılması hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span>
-        <h1>Nexplanon (Cilt Altı İmplantı) Nedir?</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Nexplanon (Cilt Altı İmplantı) Nedir?" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Cilt altı implantının uygulanması ve doğum kontrolünde kullanımı hakkında bilgilendirme.</p>
+        <p>{% localize_text "Cilt altı implantının uygulanması ve doğum kontrolünde kullanımı hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p>Nexplanon, gebeliği önlemek amacıyla kullanılan, kolun üst iç kısmındaki derinin altına yerleştirilen, küçük ve ince, kibrit çöpüne benzeyen esnek bir çubuktur. İçeriğinde bulunan etonogestrel adlı hormon sayesinde gebeliği önler. Uzun süre etkili, güvenilir ve geri dönüşümlü bir doğum kontrol yöntemidir.</p>
+            <p>{% localize_text "Nexplanon, gebeliği önlemek amacıyla kullanılan, kolun üst iç kısmındaki derinin altına yerleştirilen, küçük ve ince, kibrit çöpüne benzeyen esnek bir çubuktur. İçeriğinde bulunan etonogestrel adlı hormon sayesinde gebeliği önler. Uzun süre etkili, güvenilir ve geri dönüşümlü bir doğum kontrol yöntemidir." %}</p>
 
-            <h2>Nasıl etki eder?</h2>
-            <p>Nexplanon, temel olarak yumurtlamayı baskılayarak gebeliği önler. Ayrıca rahim ağzındaki salgıyı koyulaştırarak spermlerin rahme ulaşmasını zorlaştırır.</p>
+            <h2>{% localize_text "Nasıl etki eder?" %}</h2>
+            <p>{% localize_text "Nexplanon, temel olarak yumurtlamayı baskılayarak gebeliği önler. Ayrıca rahim ağzındaki salgıyı koyulaştırarak spermlerin rahme ulaşmasını zorlaştırır." %}</p>
 
-            <h2>Nasıl takılır?</h2>
-            <p>Nexplanon, doktor tarafından lokal anestezi uygulanarak, genellikle kolun üst iç kısmına, derinin hemen altına yerleştirilir. İşlem çoğunlukla birkaç dakika sürer ve cerrahi kesi gerektirmez. Takıldıktan sonra implant, kolun altında hissedilebilir.</p>
+            <h2>{% localize_text "Nasıl takılır?" %}</h2>
+            <p>{% localize_text "Nexplanon, doktor tarafından lokal anestezi uygulanarak, genellikle kolun üst iç kısmına, derinin hemen altına yerleştirilir. İşlem çoğunlukla birkaç dakika sürer ve cerrahi kesi gerektirmez. Takıldıktan sonra implant, kolun altında hissedilebilir." %}</p>
 
-            <h2>Ne kadar süre korur?</h2>
-            <p>Nexplanon, ürünün yerel kullanım talimatına göre genellikle 3 yıla kadar gebelikten koruma sağlar. Süresi dolduğunda çıkarılması veya yenisiyle değiştirilmesi gerekir. İstenirse bu süre beklenmeden de çıkarılabilir.</p>
+            <h2>{% localize_text "Ne kadar süre korur?" %}</h2>
+            <p>{% localize_text "Nexplanon, ürünün yerel kullanım talimatına göre genellikle 3 yıla kadar gebelikten koruma sağlar. Süresi dolduğunda çıkarılması veya yenisiyle değiştirilmesi gerekir. İstenirse bu süre beklenmeden de çıkarılabilir." %}</p>
 
-            <h2>Avantajları nelerdir?</h2>
+            <h2>{% localize_text "Avantajları nelerdir?" %}</h2>
             <ul>
-                <li>Çok etkili bir doğum kontrol yöntemidir.</li>
-                <li>Her gün hap almayı veya ilişki sırasında bir yöntem kullanmayı gerektirmez.</li>
-                <li>Uzun süre koruma sağlar.</li>
-                <li>Çıkarıldığında doğurganlık genellikle kısa sürede geri döner.</li>
-                <li>Östrojen hormonu içermez; bu nedenle östrojen kullanamayan bazı kadınlar için uygun bir seçenek olabilir.</li>
+                <li>{% localize_text "Çok etkili bir doğum kontrol yöntemidir." %}</li>
+                <li>{% localize_text "Her gün hap almayı veya ilişki sırasında bir yöntem kullanmayı gerektirmez." %}</li>
+                <li>{% localize_text "Uzun süre koruma sağlar." %}</li>
+                <li>{% localize_text "Çıkarıldığında doğurganlık genellikle kısa sürede geri döner." %}</li>
+                <li>{% localize_text "Östrojen hormonu içermez; bu nedenle östrojen kullanamayan bazı kadınlar için uygun bir seçenek olabilir." %}</li>
             </ul>
 
-            <h2>Yan etkileri var mıdır?</h2>
-            <p>En sık görülen yan etki, adet düzeninde değişiklik olmasıdır. Nexplanon kullanan kişilerde:</p>
+            <h2>{% localize_text "Yan etkileri var mıdır?" %}</h2>
+            <p>{% localize_text "En sık görülen yan etki, adet düzeninde değişiklik olmasıdır. Nexplanon kullanan kişilerde:" %}</p>
             <ul>
-                <li>Adet kanamaları düzensizleşebilir veya ara kanamalar görülebilir.</li>
-                <li>Adet kanamaları azalabilir ya da tamamen kesilebilir.</li>
-                <li>Baş ağrısı, akne, memelerde hassasiyet veya kilo değişikliği görülebilir.</li>
-                <li>Bazı kişilerde ruh hâli değişiklikleri yaşanabilir.</li>
+                <li>{% localize_text "Adet kanamaları düzensizleşebilir veya ara kanamalar görülebilir." %}</li>
+                <li>{% localize_text "Adet kanamaları azalabilir ya da tamamen kesilebilir." %}</li>
+                <li>{% localize_text "Baş ağrısı, akne, memelerde hassasiyet veya kilo değişikliği görülebilir." %}</li>
+                <li>{% localize_text "Bazı kişilerde ruh hâli değişiklikleri yaşanabilir." %}</li>
             </ul>
-            <p>Adetin kesilmesi tek başına zararlı olduğu anlamına gelmez. Ancak yoğun veya uzun süren kanama, şiddetli karın ağrısı ya da gebelik şüphesi varsa doktora başvurulmalıdır.</p>
+            <p>{% localize_text "Adetin kesilmesi tek başına zararlı olduğu anlamına gelmez. Ancak yoğun veya uzun süren kanama, şiddetli karın ağrısı ya da gebelik şüphesi varsa doktora başvurulmalıdır." %}</p>
 
-            <h2>Herkes kullanabilir mi?</h2>
-            <p>Nexplanon birçok kadın için uygun bir yöntem olsa da herkes için önerilmez. Özellikle meme kanseri öyküsü, ciddi karaciğer hastalığı, nedeni açıklanamayan vajinal kanama veya daha önce pıhtı oluşumu gibi durumlarda doktor değerlendirmesi gerekir. Bazı epilepsi ilaçları ve antibiyotikler de implantın koruyuculuğunu azaltabilir. Bu nedenle kullanılan ilaçlar mutlaka doktora bildirilmelidir.</p>
+            <h2>{% localize_text "Herkes kullanabilir mi?" %}</h2>
+            <p>{% localize_text "Nexplanon birçok kadın için uygun bir yöntem olsa da herkes için önerilmez. Özellikle meme kanseri öyküsü, ciddi karaciğer hastalığı, nedeni açıklanamayan vajinal kanama veya daha önce pıhtı oluşumu gibi durumlarda doktor değerlendirmesi gerekir. Bazı epilepsi ilaçları ve antibiyotikler de implantın koruyuculuğunu azaltabilir. Bu nedenle kullanılan ilaçlar mutlaka doktora bildirilmelidir." %}</p>
 
-            <h2>Çıkarıldığında ne olur?</h2>
-            <p>Gebelik planlandığında veya kişi başka bir doğum kontrol yöntemine geçmek istediğinde Nexplanon, doktor tarafından küçük bir işlemle çıkarılabilir. Çıkarıldıktan sonra doğurganlık genellikle kısa sürede geri döner. İstenmeyen gebelikten korunmaya devam edilecekse başka bir yönteme gecikmeden başlanmalıdır.</p>
-            <p>Nexplanon cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz. Bu enfeksiyonlardan korunmak için prezervatif kullanılmalıdır. Ayrıca implantın takılmasından sonra ne zaman koruma sağlayacağı, takılma zamanına bağlı olduğundan ilk günlerde ek korunma gerekip gerekmediği doktor tarafından açıklanmalıdır.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Çıkarıldığında ne olur?" %}</h2>
+            <p>{% localize_text "Gebelik planlandığında veya kişi başka bir doğum kontrol yöntemine geçmek istediğinde Nexplanon, doktor tarafından küçük bir işlemle çıkarılabilir. Çıkarıldıktan sonra doğurganlık genellikle kısa sürede geri döner. İstenmeyen gebelikten korunmaya devam edilecekse başka bir yönteme gecikmeden başlanmalıdır." %}</p>
+            <p>{% localize_text "Nexplanon cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz. Bu enfeksiyonlardan korunmak için prezervatif kullanılmalıdır. Ayrıca implantın takılmasından sonra ne zaman koruma sağlayacağı, takılma zamanına bağlı olduğundan ilk günlerde ek korunma gerekip gerekmediği doktor tarafından açıklanmalıdır." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:intrauterine_device' %}">Spiral Çeşitleri ve Kullanımı</a></li>
+                    <li><a href="{% url 'website:intrauterine_device' %}">{% localize_text "Spiral Çeşitleri ve Kullanımı" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:patient_info' %}" class="article-back-link">← Tüm Bilgilendirme Yazıları</a>
+            <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Tüm Bilgilendirme Yazıları" %}</a>
         </aside>
     </div>
 </section>

@@ -1,53 +1,54 @@
 {% extends "website/base.html" %}
-{% block title %}Histeroskopi ile Tanı ve Tedavi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Histeroskopi nedir? Rahim içinin değerlendirilmesi, histeroskopi ile yapılan işlemler ve işlem sonrası süreç hakkında bilgilendirme.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "Histeroskopi ile Tanı ve Tedavi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Histeroskopi nedir? Rahim içinin değerlendirilmesi, histeroskopi ile yapılan işlemler ve işlem sonrası süreç hakkında bilgilendirme." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">JİNEKOLOJİ</span>
-        <h1>Histeroskopi</h1>
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Histeroskopi" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Rahim içinin kameralı bir sistemle incelenmesi ve saptanan patolojilerin tedavisi.</p>
+        <p>{% localize_text "Rahim içinin kameralı bir sistemle incelenmesi ve saptanan patolojilerin tedavisi." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <h2>Histeroskopi nedir?</h2>
-                <p>Histeroskopi, rahim içinin kameralı bir sistemle gözlem altında incelenmesi ve varsa saptanan patolojilerin (polip, myom, şekil bozukluğu, duvar düzensizliği, perde vs.) tedavi edilmesini sağlayan bir cerrahi yöntemdir. Histeroskopinin diğer yöntemlere göre en büyük avantajı direkt gözlem altında lezyonun tamamının görülmesi ve aynı esnada tedavi edilebilmesidir.</p>
-                <p>Histeroskopik cerrahi minimal invaziv bir cerrahi yöntem olup genelde hastanede kalış gerektirmez. Hasta işlemden birkaç saat sonra evine gidebilir. Komplikasyon ihtimali oldukça düşüktür.</p>
-                <h2>İşlem sırasında neler değerlendirilir?</h2>
-                <p>Histeroskopi anestezi altında yapılan bir işlem olduğu için işlem esnasında ağrı, acı hissedilmez. Histeroskopi rahmin iç tabakasının direkt olarak görülmesini ve değerlendirilmesini sağlar. Histeroskopi ile tüpleri ve yumurtalıkları değerlendirmek mümkün değildir.</p>
-                <h2>Histeroskopi ile hangi işlemler yapılabilir?</h2>
+                <h2>{% localize_text "Histeroskopi nedir?" %}</h2>
+                <p>{% localize_text "Histeroskopi, rahim içinin kameralı bir sistemle gözlem altında incelenmesi ve varsa saptanan patolojilerin (polip, myom, şekil bozukluğu, duvar düzensizliği, perde vs.) tedavi edilmesini sağlayan bir cerrahi yöntemdir. Histeroskopinin diğer yöntemlere göre en büyük avantajı direkt gözlem altında lezyonun tamamının görülmesi ve aynı esnada tedavi edilebilmesidir." %}</p>
+                <p>{% localize_text "Histeroskopik cerrahi minimal invaziv bir cerrahi yöntem olup genelde hastanede kalış gerektirmez. Hasta işlemden birkaç saat sonra evine gidebilir. Komplikasyon ihtimali oldukça düşüktür." %}</p>
+                <h2>{% localize_text "İşlem sırasında neler değerlendirilir?" %}</h2>
+                <p>{% localize_text "Histeroskopi anestezi altında yapılan bir işlem olduğu için işlem esnasında ağrı, acı hissedilmez. Histeroskopi rahmin iç tabakasının direkt olarak görülmesini ve değerlendirilmesini sağlar. Histeroskopi ile tüpleri ve yumurtalıkları değerlendirmek mümkün değildir." %}</p>
+                <h2>{% localize_text "Histeroskopi ile hangi işlemler yapılabilir?" %}</h2>
                 <ul>
-                    <li>Dirençli kanamalar tedavi edilebilir.</li>
-                    <li>Miyomlar ve polipler alınabilir.</li>
-                    <li>Rahim içindeki yapışıklıklar açılabilir.</li>
-                    <li>Rahim duvarındaki şekil bozuklukları ve perdeler (uterin septum) düzeltilebilir.</li>
-                    <li>Tüp bebek öncesi rahim duvarı değerlendirilip gerekirse çizik atılabilir.</li>
-                    <li>Rahim içine kaçan spiral çıkarılabilir.</li>
+                    <li>{% localize_text "Dirençli kanamalar tedavi edilebilir." %}</li>
+                    <li>{% localize_text "Miyomlar ve polipler alınabilir." %}</li>
+                    <li>{% localize_text "Rahim içindeki yapışıklıklar açılabilir." %}</li>
+                    <li>{% localize_text "Rahim duvarındaki şekil bozuklukları ve perdeler (uterin septum) düzeltilebilir." %}</li>
+                    <li>{% localize_text "Tüp bebek öncesi rahim duvarı değerlendirilip gerekirse çizik atılabilir." %}</li>
+                    <li>{% localize_text "Rahim içine kaçan spiral çıkarılabilir." %}</li>
                 </ul>
-                <h2>İşlem süresi ve iyileşme</h2>
-                <p>Histeroskopik cerrahi, yapılacak işleme göre 10-30 dakika arasında sürebilir. Cerrahi sonrasında hasta anestezinin etkisi geçinceye kadar (1-3 saat) takip edilir. İşlem sonrasında hafif derecede adet sancısına benzer kasık ağrısı olabilir. Kişi sonrasında 1-2 gün içinde günlük hayatına devam edebilir.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <h2>{% localize_text "İşlem süresi ve iyileşme" %}</h2>
+                <p>{% localize_text "Histeroskopik cerrahi, yapılacak işleme göre 10-30 dakika arasında sürebilir. Cerrahi sonrasında hasta anestezinin etkisi geçinceye kadar (1-3 saat) takip edilir. İşlem sonrasında hafif derecede adet sancısına benzer kasık ağrısı olabilir. Kişi sonrasında 1-2 gün içinde günlük hayatına devam edebilir." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:asherman_syndrome' %}">Rahim İçi Yapışıklık (Asherman Sendromu)</a></li>
-                    <li><a href="{% url 'website:uterine_septum' %}">Rahim Perdesi (Uterin Septum)</a></li>
-                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
+                    <li><a href="{% url 'website:asherman_syndrome' %}">{% localize_text "Rahim İçi Yapışıklık (Asherman Sendromu)" %}</a></li>
+                    <li><a href="{% url 'website:uterine_septum' %}">{% localize_text "Rahim Perdesi (Uterin Septum)" %}</a></li>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">{% localize_text "Endometrial Biyopsi (Rahimden Parça Alınması)" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="section-label">İLETİŞİM</span>
-                    <h3>Randevu ve İletişim</h3>
-                    <p>Randevu ve iletişim bilgilerine ulaşın.</p>
-                    <a href="{% url 'website:contact' %}" class="btn">İletişim</a>
+                    <span class="section-label">{% localize_text "İLETİŞİM" %}</span>
+                    <h3>{% localize_text "Randevu ve İletişim" %}</h3>
+                    <p>{% localize_text "Randevu ve iletişim bilgilerine ulaşın." %}</p>
+                    <a href="{% url 'website:contact' %}" class="btn">{% localize_text "İletişim" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:patient_info' %}" class="article-back-link">← Hasta Bilgilendirme</a>
+                <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Hasta Bilgilendirme" %}</a>
             </aside>
         </div>
     </div>

@@ -1,83 +1,84 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi) | Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Endometrial hiperplazinin nedenleri, belirtileri, tanısı, atipili ve atipisiz hiperplazide tedavi seçenekleri ve takip hakkında bilgilendirme.{% endblock %}
+{% block title %}{% localize_text "Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi) | Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Endometrial hiperplazinin nedenleri, belirtileri, tanısı, atipili ve atipisiz hiperplazide tedavi seçenekleri ve takip hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span>
-        <h1>Endometrial Hiperplazi (Rahim Duvarı Kalınlaşması) Nedir?</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span>
+        <h1>{% localize_text "Endometrial Hiperplazi (Rahim Duvarı Kalınlaşması) Nedir?" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Rahim iç tabakasının kalınlaşması, tanı, tedavi ve takip hakkında bilgilendirme.</p>
+        <p>{% localize_text "Rahim iç tabakasının kalınlaşması, tanı, tedavi ve takip hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p><strong>Endometrial hiperplazi (Rahim Duvarı Kalınlaşması)</strong>, rahmin içini döşeyen ve her ay adet kanaması sırasında kalınlaşıp dökülen dokunun (endometrium) normalden fazla kalınlaşmasıdır.</p>
-            <p>Genellikle vücuttaki <strong>östrojen ve progesteron hormonları arasındaki dengenin bozulması</strong> sonucunda ortaya çıkar. Özellikle östrojenin etkisinin uzun süre progesteron tarafından yeterince dengelenememesi, rahim iç tabakasının normalden fazla büyümesine neden olabilir.</p>
+            <p><strong>{% localize_text "Endometrial hiperplazi (Rahim Duvarı Kalınlaşması)" %}</strong>{% localize_text ", rahmin içini döşeyen ve her ay adet kanaması sırasında kalınlaşıp dökülen dokunun (endometrium) normalden fazla kalınlaşmasıdır." %}</p>
+            <p>{% localize_text "Genellikle vücuttaki" %} <strong>{% localize_text "östrojen ve progesteron hormonları arasındaki dengenin bozulması" %}</strong> {% localize_text "sonucunda ortaya çıkar. Özellikle östrojenin etkisinin uzun süre progesteron tarafından yeterince dengelenememesi, rahim iç tabakasının normalden fazla büyümesine neden olabilir." %}</p>
 
-            <h2>Endometrial hiperplazi neden oluşur?</h2>
-            <p>Endometrial hiperplazi farklı nedenlerle ortaya çıkabilir. Özellikle;</p>
+            <h2>{% localize_text "Endometrial hiperplazi neden oluşur?" %}</h2>
+            <p>{% localize_text "Endometrial hiperplazi farklı nedenlerle ortaya çıkabilir. Özellikle;" %}</p>
             <ul>
-                <li>Adetlerin düzensiz olması,</li>
-                <li>Yumurtlamanın düzensiz veya hiç olmaması,</li>
-                <li>Polikistik over sendromu (PCOS),</li>
-                <li>Fazla kilo,</li>
-                <li>Menopoz dönemine yaklaşma,</li>
-                <li>Hormon içeren bazı tedaviler,</li>
-                <li>Östrojenin progesteronla yeterince dengelenememesi</li>
+                <li>{% localize_text "Adetlerin düzensiz olması," %}</li>
+                <li>{% localize_text "Yumurtlamanın düzensiz veya hiç olmaması," %}</li>
+                <li>{% localize_text "Polikistik over sendromu (PCOS)," %}</li>
+                <li>{% localize_text "Fazla kilo," %}</li>
+                <li>{% localize_text "Menopoz dönemine yaklaşma," %}</li>
+                <li>{% localize_text "Hormon içeren bazı tedaviler," %}</li>
+                <li>{% localize_text "Östrojenin progesteronla yeterince dengelenememesi" %}</li>
             </ul>
-            <p>risk oluşturabilir.</p>
+            <p>{% localize_text "risk oluşturabilir." %}</p>
 
-            <h2>Belirtileri nelerdir?</h2>
-            <p>Endometrial hiperplazinin en sık görülen belirtisi <strong>anormal rahim kanamasıdır</strong>.</p>
-            <p>Örneğin;</p>
+            <h2>{% localize_text "Belirtileri nelerdir?" %}</h2>
+            <p>{% localize_text "Endometrial hiperplazinin en sık görülen belirtisi" %} <strong>{% localize_text "anormal rahim kanamasıdır" %}</strong>.</p>
+            <p>{% localize_text "Örneğin;" %}</p>
             <ul>
-                <li>Normalden daha uzun veya yoğun adet görme,</li>
-                <li>Adetler arasında kanama,</li>
-                <li>Sık aralıklarla adet görme,</li>
-                <li>Menopozdan sonra kanama,</li>
-                <li>Nedeni açıklanamayan lekelenmeler</li>
+                <li>{% localize_text "Normalden daha uzun veya yoğun adet görme," %}</li>
+                <li>{% localize_text "Adetler arasında kanama," %}</li>
+                <li>{% localize_text "Sık aralıklarla adet görme," %}</li>
+                <li>{% localize_text "Menopozdan sonra kanama," %}</li>
+                <li>{% localize_text "Nedeni açıklanamayan lekelenmeler" %}</li>
             </ul>
-            <p>görülebilir.</p>
-            <p>Özellikle <strong>menopoz sonrası ortaya çıkan her türlü vajinal kanama mutlaka doktor tarafından değerlendirilmelidir.</strong></p>
+            <p>{% localize_text "görülebilir." %}</p>
+            <p>{% localize_text "Özellikle" %} <strong>{% localize_text "menopoz sonrası ortaya çıkan her türlü vajinal kanama mutlaka doktor tarafından değerlendirilmelidir." %}</strong></p>
 
-            <h2>Endometrial hiperplazi kanser midir?</h2>
-            <p><strong>Hayır. Endometrial hiperplazi tek başına kanser anlamına gelmez.</strong> Ancak bazı hiperplazi türlerinde rahim iç tabakasındaki hücrelerde kanser öncesi değişiklikler bulunabilir.</p>
-            <p>Bu nedenle hiperplazinin türünün belirlenmesi önemlidir. Özellikle <strong>atipili hiperplazi</strong> olarak adlandırılan hücresel değişikliklerin bulunduğu durumlarda rahim kanseri gelişme riski daha yüksektir.</p>
-            <p>Bu nedenle doktorunuz gerekli gördüğünde rahim içinden örnek alınarak (endometrial biyopsi) dokunun patolojik olarak incelenmesini isteyebilir.</p>
+            <h2>{% localize_text "Endometrial hiperplazi kanser midir?" %}</h2>
+            <p><strong>{% localize_text "Hayır. Endometrial hiperplazi tek başına kanser anlamına gelmez." %}</strong> {% localize_text "Ancak bazı hiperplazi türlerinde rahim iç tabakasındaki hücrelerde kanser öncesi değişiklikler bulunabilir." %}</p>
+            <p>{% localize_text "Bu nedenle hiperplazinin türünün belirlenmesi önemlidir. Özellikle" %} <strong>{% localize_text "atipili hiperplazi" %}</strong> {% localize_text "olarak adlandırılan hücresel değişikliklerin bulunduğu durumlarda rahim kanseri gelişme riski daha yüksektir." %}</p>
+            <p>{% localize_text "Bu nedenle doktorunuz gerekli gördüğünde rahim içinden örnek alınarak (endometrial biyopsi) dokunun patolojik olarak incelenmesini isteyebilir." %}</p>
 
-            <h2>Tanı nasıl konulur?</h2>
-            <p>İlk değerlendirmede genellikle <strong>vajinal ultrasonografi</strong> yapılır. Ultrason ile rahim iç tabakasının kalınlığı ve rahim içerisindeki diğer olası problemler değerlendirilebilir.</p>
-            <p>Ancak yalnızca ultrason ile kesin olarak hiperplazi tanısı koymak her zaman mümkün değildir. Kesin tanı için rahim içinden alınan dokunun <strong>patolojik incelemesi</strong> gerekebilir.</p>
-            <p>Bunun için poliklinik şartlarında endometrial biyopsi yapılabileceği gibi, bazı hastalarda histeroskopi ve küretaj gibi işlemler de uygulanabilir.</p>
+            <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
+            <p>{% localize_text "İlk değerlendirmede genellikle" %} <strong>{% localize_text "vajinal ultrasonografi" %}</strong> {% localize_text "yapılır. Ultrason ile rahim iç tabakasının kalınlığı ve rahim içerisindeki diğer olası problemler değerlendirilebilir." %}</p>
+            <p>{% localize_text "Ancak yalnızca ultrason ile kesin olarak hiperplazi tanısı koymak her zaman mümkün değildir. Kesin tanı için rahim içinden alınan dokunun" %} <strong>{% localize_text "patolojik incelemesi" %}</strong> {% localize_text "gerekebilir." %}</p>
+            <p>{% localize_text "Bunun için poliklinik şartlarında endometrial biyopsi yapılabileceği gibi, bazı hastalarda histeroskopi ve küretaj gibi işlemler de uygulanabilir." %}</p>
 
-            <h2>Tedavisi nasıldır?</h2>
-            <p>Tedavi, hiperplazinin türüne, hastanın yaşına, menopoz durumuna, çocuk sahibi olma isteğine ve patoloji sonucuna göre değişir.</p>
-            <p><strong>Atipi bulunmayan hiperplazilerde</strong> çoğu zaman progesteron içeren ilaçlarla tedavi ve düzenli takip yapılabilir. Bazı hastalarda rahim içine yerleştirilen <strong>hormonlu rahim içi araç (spiral)</strong> da etkili bir tedavi seçeneği olabilir.</p>
-            <p><strong>Atipili hiperplazide</strong> ise tedavi daha dikkatli planlanmalıdır. Çocuk sahibi olma isteği olmayan hastalarda rahmin alınması (histerektomi) önerilebilir. Ancak çocuk sahibi olmak isteyen ve uygun olan bazı hastalarda yakın takip altında hormon tedavisiyle rahmi korumaya yönelik tedavi seçenekleri değerlendirilebilir.</p>
+            <h2>{% localize_text "Tedavisi nasıldır?" %}</h2>
+            <p>{% localize_text "Tedavi, hiperplazinin türüne, hastanın yaşına, menopoz durumuna, çocuk sahibi olma isteğine ve patoloji sonucuna göre değişir." %}</p>
+            <p><strong>{% localize_text "Atipi bulunmayan hiperplazilerde" %}</strong> {% localize_text "çoğu zaman progesteron içeren ilaçlarla tedavi ve düzenli takip yapılabilir. Bazı hastalarda rahim içine yerleştirilen" %} <strong>{% localize_text "hormonlu rahim içi araç (spiral)" %}</strong> {% localize_text "da etkili bir tedavi seçeneği olabilir." %}</p>
+            <p><strong>{% localize_text "Atipili hiperplazide" %}</strong> {% localize_text "ise tedavi daha dikkatli planlanmalıdır. Çocuk sahibi olma isteği olmayan hastalarda rahmin alınması (histerektomi) önerilebilir. Ancak çocuk sahibi olmak isteyen ve uygun olan bazı hastalarda yakın takip altında hormon tedavisiyle rahmi korumaya yönelik tedavi seçenekleri değerlendirilebilir." %}</p>
 
-            <h2>Endometrial hiperplazi tekrarlar mı?</h2>
-            <p>Evet. Özellikle hormon dengesizliği devam ediyorsa hiperplazi tekrar ortaya çıkabilir. Bu nedenle tedavi sonrasında doktorun önerdiği kontrollerin düzenli yapılması önemlidir. Tekrarlayan kalınlaşmalarda cerrahi ön planda düşünülmelidir.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Endometrial hiperplazi tekrarlar mı?" %}</h2>
+            <p>{% localize_text "Evet. Özellikle hormon dengesizliği devam ediyorsa hiperplazi tekrar ortaya çıkabilir. Bu nedenle tedavi sonrasında doktorun önerdiği kontrollerin düzenli yapılması önemlidir. Tekrarlayan kalınlaşmalarda cerrahi ön planda düşünülmelidir." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
-                    <li><a href="{% url 'website:endometrium_cancer' %}">Rahim Kanseri (Endometrium Kanseri)</a></li>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">{% localize_text "Endometrial Biyopsi (Rahimden Parça Alınması)" %}</a></li>
+                    <li><a href="{% url 'website:endometrium_cancer' %}">{% localize_text "Rahim Kanseri (Endometrium Kanseri)" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:endometrium_cancer' %}" class="article-back-link">← Rahim (Endometrium) Kanseri</a>
+            <a href="{% url 'website:endometrium_cancer' %}" class="article-back-link">{% localize_text "← Rahim (Endometrium) Kanseri" %}</a>
         </aside>
     </div>
 </section>

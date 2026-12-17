@@ -1,112 +1,113 @@
 {% extends "website/base.html" %}
-{% block title %}HPV Aşısı ve Doz Takvimi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}HPV aşısı kimlere uygulanır? 9’lu HPV aşısının koruyuculuğu ve doz takvimi hakkında sık sorulan soruların yanıtları.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "HPV Aşısı ve Doz Takvimi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "HPV aşısı kimlere uygulanır? 9’lu HPV aşısının koruyuculuğu ve doz takvimi hakkında sık sorulan soruların yanıtları." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">JİNEKOLOJİ</span>
-        <h1>HPV Aşısı</h1>
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "HPV Aşısı" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>HPV (Human Papilloma Virus) Aşısı</p>
+        <p>{% localize_text "HPV (Human Papilloma Virus) Aşısı" %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <h2>HPV nedir?</h2>
-                <p>HPV (Human Papilloma Virus – İnsan Papilloma Virüsü), toplumda oldukça yaygın görülen bir virüstür ve görülme sıklığı giderek artmaktadır. En sık cinsel temas yoluyla bulaşır ve hem kadınlarda hem erkeklerde enfeksiyona neden olabilir. HPV’nin 200’den fazla tipi vardır. Bazı HPV tipleri genital siğillere, bazıları ise başta rahim ağzı kanseri olmak üzere çeşitli kanserlere neden olabilir.</p>
-                <p>HPV enfeksiyonu çoğu kişide bağışıklık sistemi tarafından zaman içinde temizlenir. Ancak bazı HPV tipleri vücutta uzun süre kalırsa hücrelerde değişikliklere ve yıllar içinde kansere yol açabilir.</p>
-                <h2>HPV 9’lu aşı nedir?</h2>
-                <p>HPV 9’lu aşı, HPV’nin kansere ve genital siğillere en sık neden olan 9 farklı tipine karşı koruma sağlayan bir aşıdır.</p>
-                <p>Aşının hedeflediği HPV tipleri:</p>
-                <p>6, 11, 16, 18, 31, 33, 45, 52 ve 58</p>
-                <p>Bu tipler arasında özellikle 16 ve 18, rahim ağzı kanserlerinin önemli bir bölümünden sorumludur. 6 ve 11 numaralı tipler ise genital siğillerin en sık nedenleri arasındadır.</p>
-                <h2>HPV aşısı hangi hastalıklara karşı korur?</h2>
-                <p>HPV aşısı başta:</p>
+                <h2>{% localize_text "HPV nedir?" %}</h2>
+                <p>{% localize_text "HPV (Human Papilloma Virus – İnsan Papilloma Virüsü), toplumda oldukça yaygın görülen bir virüstür ve görülme sıklığı giderek artmaktadır. En sık cinsel temas yoluyla bulaşır ve hem kadınlarda hem erkeklerde enfeksiyona neden olabilir. HPV’nin 200’den fazla tipi vardır. Bazı HPV tipleri genital siğillere, bazıları ise başta rahim ağzı kanseri olmak üzere çeşitli kanserlere neden olabilir." %}</p>
+                <p>{% localize_text "HPV enfeksiyonu çoğu kişide bağışıklık sistemi tarafından zaman içinde temizlenir. Ancak bazı HPV tipleri vücutta uzun süre kalırsa hücrelerde değişikliklere ve yıllar içinde kansere yol açabilir." %}</p>
+                <h2>{% localize_text "HPV 9’lu aşı nedir?" %}</h2>
+                <p>{% localize_text "HPV 9’lu aşı, HPV’nin kansere ve genital siğillere en sık neden olan 9 farklı tipine karşı koruma sağlayan bir aşıdır." %}</p>
+                <p>{% localize_text "Aşının hedeflediği HPV tipleri:" %}</p>
+                <p>{% localize_text "6, 11, 16, 18, 31, 33, 45, 52 ve 58" %}</p>
+                <p>{% localize_text "Bu tipler arasında özellikle 16 ve 18, rahim ağzı kanserlerinin önemli bir bölümünden sorumludur. 6 ve 11 numaralı tipler ise genital siğillerin en sık nedenleri arasındadır." %}</p>
+                <h2>{% localize_text "HPV aşısı hangi hastalıklara karşı korur?" %}</h2>
+                <p>{% localize_text "HPV aşısı başta:" %}</p>
                 <ul>
-                <li>Rahim ağzı kanseri</li>
-                <li>Rahim ağzında kanser öncüsü lezyonlar</li>
-                <li>Vajina ve vulva kanserleri</li>
-                <li>Anal kanser</li>
-                <li>Penis kanseri</li>
-                <li>HPV ile ilişkili bazı ağız ve boğaz kanserleri</li>
-                <li>Genital siğiller</li>
+                <li>{% localize_text "Rahim ağzı kanseri" %}</li>
+                <li>{% localize_text "Rahim ağzında kanser öncüsü lezyonlar" %}</li>
+                <li>{% localize_text "Vajina ve vulva kanserleri" %}</li>
+                <li>{% localize_text "Anal kanser" %}</li>
+                <li>{% localize_text "Penis kanseri" %}</li>
+                <li>{% localize_text "HPV ile ilişkili bazı ağız ve boğaz kanserleri" %}</li>
+                <li>{% localize_text "Genital siğiller" %}</li>
                 </ul>
-                <p>gibi HPV ile ilişkili hastalıklara karşı koruma sağlar.</p>
-                <p>HPV aşısı yalnızca kadınlara yönelik değildir. Erkekler de HPV enfeksiyonu açısından risk altındadır ve aşıdan fayda görürler.</p>
-                <h2>HPV aşısı kanser yapar mı?</h2>
-                <p>Hayır.</p>
-                <p>HPV aşısı canlı HPV virüsü içermez ve HPV enfeksiyonuna neden olmaz. Aşının amacı bağışıklık sistemini HPV’ye karşı önceden hazırlamaktır.</p>
-                <p>Bugüne kadar yapılan çok sayıda bilimsel çalışma, HPV aşılarının genel olarak güvenli olduğunu göstermiştir.</p>
-                <h2>HPV aşısı HPV enfeksiyonunu tedavi eder mi?</h2>
-                <p>Hayır. HPV aşısı mevcut bir HPV enfeksiyonunu veya HPV’ye bağlı oluşmuş lezyonu tedavi etmek amacıyla kullanılmaz.</p>
-                <p>Ancak kişi daha önce HPV ile karşılaşmış olsa bile, aşının kapsadığı diğer HPV tiplerine karşı koruma sağlayabileceği için aşı yine de faydalı olabilir.</p>
-                <h2>HPV aşısı kimlere yapılabilir?</h2>
-                <p>HPV aşısı hem kadınlara hem erkeklere uygulanabilir.</p>
-                <p>En yüksek koruyucu etkinlik, kişinin HPV ile karşılaşmasından önce aşılanmasıyla elde edilir. Bu nedenle aşılamanın genç yaşlarda yapılması özellikle önemlidir.</p>
-                <p>Bununla birlikte daha ileri yaşlarda da aşı yapılması HPV bulaşını engellemekte ve koruyucu olmaktadır. Aşının hangi yaşta ve kaç doz uygulanacağı kişinin yaşına ve sağlık durumuna göre değerlendirilmelidir.</p>
-                <h2>Kaç doz HPV aşısı yapılır?</h2>
-                <p>Aşı programı yaşa ve kişinin bağışıklık sistemi durumuna göre değişebilir.</p>
-                <p>Genel olarak:</p>
+                <p>{% localize_text "gibi HPV ile ilişkili hastalıklara karşı koruma sağlar." %}</p>
+                <p>{% localize_text "HPV aşısı yalnızca kadınlara yönelik değildir. Erkekler de HPV enfeksiyonu açısından risk altındadır ve aşıdan fayda görürler." %}</p>
+                <h2>{% localize_text "HPV aşısı kanser yapar mı?" %}</h2>
+                <p>{% localize_text "Hayır." %}</p>
+                <p>{% localize_text "HPV aşısı canlı HPV virüsü içermez ve HPV enfeksiyonuna neden olmaz. Aşının amacı bağışıklık sistemini HPV’ye karşı önceden hazırlamaktır." %}</p>
+                <p>{% localize_text "Bugüne kadar yapılan çok sayıda bilimsel çalışma, HPV aşılarının genel olarak güvenli olduğunu göstermiştir." %}</p>
+                <h2>{% localize_text "HPV aşısı HPV enfeksiyonunu tedavi eder mi?" %}</h2>
+                <p>{% localize_text "Hayır. HPV aşısı mevcut bir HPV enfeksiyonunu veya HPV’ye bağlı oluşmuş lezyonu tedavi etmek amacıyla kullanılmaz." %}</p>
+                <p>{% localize_text "Ancak kişi daha önce HPV ile karşılaşmış olsa bile, aşının kapsadığı diğer HPV tiplerine karşı koruma sağlayabileceği için aşı yine de faydalı olabilir." %}</p>
+                <h2>{% localize_text "HPV aşısı kimlere yapılabilir?" %}</h2>
+                <p>{% localize_text "HPV aşısı hem kadınlara hem erkeklere uygulanabilir." %}</p>
+                <p>{% localize_text "En yüksek koruyucu etkinlik, kişinin HPV ile karşılaşmasından önce aşılanmasıyla elde edilir. Bu nedenle aşılamanın genç yaşlarda yapılması özellikle önemlidir." %}</p>
+                <p>{% localize_text "Bununla birlikte daha ileri yaşlarda da aşı yapılması HPV bulaşını engellemekte ve koruyucu olmaktadır. Aşının hangi yaşta ve kaç doz uygulanacağı kişinin yaşına ve sağlık durumuna göre değerlendirilmelidir." %}</p>
+                <h2>{% localize_text "Kaç doz HPV aşısı yapılır?" %}</h2>
+                <p>{% localize_text "Aşı programı yaşa ve kişinin bağışıklık sistemi durumuna göre değişebilir." %}</p>
+                <p>{% localize_text "Genel olarak:" %}</p>
                 <ul>
-                <li>9–14 yaş: 2 doz</li>
-                <li>15 yaş ve üzeri: 3 doz</li>
+                <li>{% localize_text "9–14 yaş: 2 doz" %}</li>
+                <li>{% localize_text "15 yaş ve üzeri: 3 doz" %}</li>
                 </ul>
-                <p>uygulama şemaları kullanılmaktadır. Aşı takviminizin sizin için uygun şekilde belirlenmesi için doktorunuza danışmanız gerekir.</p>
-                <h2>Aşıdan önce HPV testi yaptırmak gerekir mi?</h2>
-                <p>Hayır.</p>
-                <p>HPV aşısı yaptırmak için rutin olarak HPV testi yaptırılması gerekli değildir.</p>
-                <p>Daha önce HPV ile karşılaşmış olmak da aşı yapılmasına engel değildir.</p>
-                <h2>HPV aşısı yaptıran kişilerin smear testi yaptırmasına gerek var mı?</h2>
-                <p>Evet. Bu çok önemli bir noktadır.</p>
-                <p>HPV aşısı rahim ağzı kanserine karşı çok güçlü bir koruma sağlasa da HPV ile ilişkili tüm kanserleri ve tüm HPV tiplerini kapsamaz. Ayrıca rahim ağzı kanserinin HPV’den bağımsız türleri de vardır.</p>
-                <p>Bu nedenle aşı olmuş kadınların da yaşlarına ve risk durumlarına uygun şekilde rahim ağzı kanseri taramalarını yaptırmaları gerekir.</p>
-                <p>Aşı ve düzenli tarama birbirinin alternatifi değil, birbirini tamamlayan iki önemli korunma yöntemidir.</p>
-                <h2>HPV aşısının yan etkileri var mı?</h2>
-                <p>HPV aşıları genellikle iyi tolere edilir.</p>
-                <p>En sık görülebilen yan etkiler:</p>
+                <p>{% localize_text "uygulama şemaları kullanılmaktadır. Aşı takviminizin sizin için uygun şekilde belirlenmesi için doktorunuza danışmanız gerekir." %}</p>
+                <h2>{% localize_text "Aşıdan önce HPV testi yaptırmak gerekir mi?" %}</h2>
+                <p>{% localize_text "Hayır." %}</p>
+                <p>{% localize_text "HPV aşısı yaptırmak için rutin olarak HPV testi yaptırılması gerekli değildir." %}</p>
+                <p>{% localize_text "Daha önce HPV ile karşılaşmış olmak da aşı yapılmasına engel değildir." %}</p>
+                <h2>{% localize_text "HPV aşısı yaptıran kişilerin smear testi yaptırmasına gerek var mı?" %}</h2>
+                <p>{% localize_text "Evet. Bu çok önemli bir noktadır." %}</p>
+                <p>{% localize_text "HPV aşısı rahim ağzı kanserine karşı çok güçlü bir koruma sağlasa da HPV ile ilişkili tüm kanserleri ve tüm HPV tiplerini kapsamaz. Ayrıca rahim ağzı kanserinin HPV’den bağımsız türleri de vardır." %}</p>
+                <p>{% localize_text "Bu nedenle aşı olmuş kadınların da yaşlarına ve risk durumlarına uygun şekilde rahim ağzı kanseri taramalarını yaptırmaları gerekir." %}</p>
+                <p>{% localize_text "Aşı ve düzenli tarama birbirinin alternatifi değil, birbirini tamamlayan iki önemli korunma yöntemidir." %}</p>
+                <h2>{% localize_text "HPV aşısının yan etkileri var mı?" %}</h2>
+                <p>{% localize_text "HPV aşıları genellikle iyi tolere edilir." %}</p>
+                <p>{% localize_text "En sık görülebilen yan etkiler:" %}</p>
                 <ul>
-                <li>Aşı yapılan bölgede ağrı</li>
-                <li>Kızarıklık veya şişlik</li>
-                <li>Halsizlik</li>
-                <li>Baş ağrısı</li>
-                <li>Hafif ateş</li>
-                <li>Kas veya eklem ağrısı</li>
+                <li>{% localize_text "Aşı yapılan bölgede ağrı" %}</li>
+                <li>{% localize_text "Kızarıklık veya şişlik" %}</li>
+                <li>{% localize_text "Halsizlik" %}</li>
+                <li>{% localize_text "Baş ağrısı" %}</li>
+                <li>{% localize_text "Hafif ateş" %}</li>
+                <li>{% localize_text "Kas veya eklem ağrısı" %}</li>
                 </ul>
-                <p>gibi genellikle kısa süreli şikâyetlerdir.</p>
-                <p>Diğer aşı ve ilaçlarda olduğu gibi çok nadiren ciddi alerjik reaksiyonlar görülebilir. Aşı sonrasında kısa süre sağlık kuruluşunda beklemek bu nedenle önerilebilir.</p>
-                <h2>HPV aşısı kısırlığa neden olur mu?</h2>
-                <p>HPV aşısının kısırlığa neden olduğunu gösteren güvenilir bilimsel bir kanıt bulunmamaktadır.</p>
-                <p>Aksine, HPV enfeksiyonlarının neden olabileceği kanserler ve bunların tedavileri doğurganlık üzerinde olumsuz etkilere yol açabilir. HPV aşısının amacı bu hastalıkların gelişme riskini azaltmaktır.</p>
-                <h2>Aşı olduktan sonra HPV bulaşabilir mi?</h2>
-                <p>Evet.</p>
-                <p>9’lu HPV aşısı 9 HPV tipine karşı koruma sağlar ancak HPV’nin tüm tiplerini kapsamaz.</p>
-                <p>Ayrıca aşı, mevcut enfeksiyonu ortadan kaldırmaz.</p>
-                <p>Bu nedenle HPV aşısı olan kişilerin de güvenli cinsel ilişki konusunda dikkatli olması ve kadınların önerilen rahim ağzı kanseri taramalarını yaptırması önemlidir.</p>
-                <h2>Sonuç</h2>
-                <p>HPV enfeksiyonu çok yaygındır ve bazı HPV tipleri yıllar içinde kansere neden olabilir.</p>
-                <p>HPV 9’lu aşı, HPV’ye bağlı kanserlerin ve genital siğillerin önlenmesinde önemli bir korunma yöntemidir. Hem kadınlar hem de erkekler için değerlendirilebilir.</p>
-                <p>En yüksek koruma, HPV ile karşılaşmadan önce aşılanmakla elde edilir. Ancak daha önce HPV ile karşılaşmış kişilerde de aşının kapsadığı diğer HPV tiplerine karşı koruma sağlama potansiyeli vardır.</p>
-                <p>Unutmayın: HPV aşısı bir tedavi değil, korunma yöntemidir. Aşı olmak ve uygun yaşlarda düzenli kanser taramalarını yaptırmak, HPV’ye bağlı hastalıkların önlenmesinde birlikte önem taşır.</p>
-                <p>HPV aşısı ve doz programı kişiye göre değişebileceğinden, aşılama öncesinde hekiminizden bilgi almanız önerilir.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <p>{% localize_text "gibi genellikle kısa süreli şikâyetlerdir." %}</p>
+                <p>{% localize_text "Diğer aşı ve ilaçlarda olduğu gibi çok nadiren ciddi alerjik reaksiyonlar görülebilir. Aşı sonrasında kısa süre sağlık kuruluşunda beklemek bu nedenle önerilebilir." %}</p>
+                <h2>{% localize_text "HPV aşısı kısırlığa neden olur mu?" %}</h2>
+                <p>{% localize_text "HPV aşısının kısırlığa neden olduğunu gösteren güvenilir bilimsel bir kanıt bulunmamaktadır." %}</p>
+                <p>{% localize_text "Aksine, HPV enfeksiyonlarının neden olabileceği kanserler ve bunların tedavileri doğurganlık üzerinde olumsuz etkilere yol açabilir. HPV aşısının amacı bu hastalıkların gelişme riskini azaltmaktır." %}</p>
+                <h2>{% localize_text "Aşı olduktan sonra HPV bulaşabilir mi?" %}</h2>
+                <p>{% localize_text "Evet." %}</p>
+                <p>{% localize_text "9’lu HPV aşısı 9 HPV tipine karşı koruma sağlar ancak HPV’nin tüm tiplerini kapsamaz." %}</p>
+                <p>{% localize_text "Ayrıca aşı, mevcut enfeksiyonu ortadan kaldırmaz." %}</p>
+                <p>{% localize_text "Bu nedenle HPV aşısı olan kişilerin de güvenli cinsel ilişki konusunda dikkatli olması ve kadınların önerilen rahim ağzı kanseri taramalarını yaptırması önemlidir." %}</p>
+                <h2>{% localize_text "Sonuç" %}</h2>
+                <p>{% localize_text "HPV enfeksiyonu çok yaygındır ve bazı HPV tipleri yıllar içinde kansere neden olabilir." %}</p>
+                <p>{% localize_text "HPV 9’lu aşı, HPV’ye bağlı kanserlerin ve genital siğillerin önlenmesinde önemli bir korunma yöntemidir. Hem kadınlar hem de erkekler için değerlendirilebilir." %}</p>
+                <p>{% localize_text "En yüksek koruma, HPV ile karşılaşmadan önce aşılanmakla elde edilir. Ancak daha önce HPV ile karşılaşmış kişilerde de aşının kapsadığı diğer HPV tiplerine karşı koruma sağlama potansiyeli vardır." %}</p>
+                <p>{% localize_text "Unutmayın: HPV aşısı bir tedavi değil, korunma yöntemidir. Aşı olmak ve uygun yaşlarda düzenli kanser taramalarını yaptırmak, HPV’ye bağlı hastalıkların önlenmesinde birlikte önem taşır." %}</p>
+                <p>{% localize_text "HPV aşısı ve doz programı kişiye göre değişebileceğinden, aşılama öncesinde hekiminizden bilgi almanız önerilir." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:hpv' %}">HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri</a></li>
-                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
+                    <li><a href="{% url 'website:hpv' %}">{% localize_text "HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri" %}</a></li>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">{% localize_text "Smear ve HPV Testi" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
-                    <h3>HPV aşısı için değerlendirme</h3>
-                    <p>HPV aşısı ve kişiye uygun doz programı hakkında bilgi almak için randevu oluşturabilirsiniz.</p>
-                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                    <h3>{% localize_text "HPV aşısı için değerlendirme" %}</h3>
+                    <p>{% localize_text "HPV aşısı ve kişiye uygun doz programı hakkında bilgi almak için randevu oluşturabilirsiniz." %}</p>
+                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:hpv' %}" class="article-back-link">HPV hakkında bilgi →</a>
+                <a href="{% url 'website:hpv' %}" class="article-back-link">{% localize_text "HPV hakkında bilgi →" %}</a>
             </aside>
         </div>
     </div>

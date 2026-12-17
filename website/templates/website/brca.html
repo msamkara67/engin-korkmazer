@@ -1,88 +1,89 @@
 {% extends "website/base.html" %}
-{% block title %}BRCA1 ve BRCA2 Gen Mutasyonları | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}BRCA1 ve BRCA2 gen mutasyonları, kalıtsal kanser riski, genetik test ve risk azaltıcı cerrahi hakkında bilgilendirme.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "BRCA1 ve BRCA2 Gen Mutasyonları | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "BRCA1 ve BRCA2 gen mutasyonları, kalıtsal kanser riski, genetik test ve risk azaltıcı cerrahi hakkında bilgilendirme." %}{% endblock %}
 {% block content %}
-<section class="article-hero"><div class="container"><span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span><h1>BRCA Gen Mutasyonu</h1>
-        {% include "website/medical_information_note.html" %}<p>Kalıtsal kanser riski, genetik değerlendirme ve risk azaltıcı cerrahi.</p></div></section>
+<section class="article-hero"><div class="container"><span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span><h1>{% localize_text "BRCA Gen Mutasyonu" %}</h1>
+        {% include "website/medical_information_note.html" %}<p>{% localize_text "Kalıtsal kanser riski, genetik değerlendirme ve risk azaltıcı cerrahi." %}</p></div></section>
 <section class="article-page"><div class="container article-layout"><article class="article-content">
-<p>BRCA1 ve BRCA2, vücudumuzda doğal olarak bulunan ve hücrelerimizi kanser gelişimine karşı korumaya yardımcı olan genlerdir. Bu genler, hücrelerde meydana gelen DNA hasarlarının onarılmasında önemli görevler üstlenir.</p>
-<p>Ancak bazı kişilerde bu genlerde doğuştan gelen zararlı değişiklikler, yani mutasyonlar bulunabilir. Bu değişiklikler özellikle meme ve yumurtalık kanseri gelişme riskini artırabilir.</p>
-<p><strong>BRCA gen mutasyonu taşımak, kişinin mutlaka kanser olacağı anlamına gelmez.</strong> Ancak kanser gelişme riskinin normal toplumdan daha yüksek olduğunu gösterir.</p>
-<h2>BRCA Gen Mutasyonu Nasıl Aktarılır?</h2>
-<p>BRCA gen mutasyonları kalıtsal olabilir. Bu mutasyonlar hem anneden hem de babadan çocuklara geçebilir.</p>
-<p>Kalıtsal BRCA mutasyonu taşıyan bir kişinin, kız veya erkek fark etmeksizin her çocuğuna bu mutasyonu aktarma ihtimali yüzde 50'dir.</p>
-<p>Bu nedenle yalnızca anne tarafındaki değil, baba tarafındaki kanser öyküsünün de değerlendirilmesi önemlidir.</p>
-<h2>BRCA Gen Mutasyonu Hangi Kanserlerin Riskini Artırır?</h2>
-<p>BRCA1 ve BRCA2 gen mutasyonları başlıca şu kanserlerle ilişkilidir:</p>
+<p>{% localize_text "BRCA1 ve BRCA2, vücudumuzda doğal olarak bulunan ve hücrelerimizi kanser gelişimine karşı korumaya yardımcı olan genlerdir. Bu genler, hücrelerde meydana gelen DNA hasarlarının onarılmasında önemli görevler üstlenir." %}</p>
+<p>{% localize_text "Ancak bazı kişilerde bu genlerde doğuştan gelen zararlı değişiklikler, yani mutasyonlar bulunabilir. Bu değişiklikler özellikle meme ve yumurtalık kanseri gelişme riskini artırabilir." %}</p>
+<p><strong>{% localize_text "BRCA gen mutasyonu taşımak, kişinin mutlaka kanser olacağı anlamına gelmez." %}</strong> {% localize_text "Ancak kanser gelişme riskinin normal toplumdan daha yüksek olduğunu gösterir." %}</p>
+<h2>{% localize_text "BRCA Gen Mutasyonu Nasıl Aktarılır?" %}</h2>
+<p>{% localize_text "BRCA gen mutasyonları kalıtsal olabilir. Bu mutasyonlar hem anneden hem de babadan çocuklara geçebilir." %}</p>
+<p>{% localize_text "Kalıtsal BRCA mutasyonu taşıyan bir kişinin, kız veya erkek fark etmeksizin her çocuğuna bu mutasyonu aktarma ihtimali yüzde 50'dir." %}</p>
+<p>{% localize_text "Bu nedenle yalnızca anne tarafındaki değil, baba tarafındaki kanser öyküsünün de değerlendirilmesi önemlidir." %}</p>
+<h2>{% localize_text "BRCA Gen Mutasyonu Hangi Kanserlerin Riskini Artırır?" %}</h2>
+<p>{% localize_text "BRCA1 ve BRCA2 gen mutasyonları başlıca şu kanserlerle ilişkilidir:" %}</p>
 <ul>
-<li>Meme kanseri</li>
-<li>Yumurtalık (over) kanseri</li>
-<li>Fallop tüpü kanseri</li>
-<li>Primer periton (karın zarı) kanseri</li>
-<li>Pankreas kanseri</li>
-<li>Erkeklerde prostat ve meme kanseri</li>
+<li>{% localize_text "Meme kanseri" %}</li>
+<li>{% localize_text "Yumurtalık (over) kanseri" %}</li>
+<li>{% localize_text "Fallop tüpü kanseri" %}</li>
+<li>{% localize_text "Primer periton (karın zarı) kanseri" %}</li>
+<li>{% localize_text "Pankreas kanseri" %}</li>
+<li>{% localize_text "Erkeklerde prostat ve meme kanseri" %}</li>
 </ul>
-<p>Kadın hastalıkları ve doğum açısından özellikle yumurtalık, fallop tüpü ve karın zarı kanserleri büyük önem taşımaktadır.</p>
-<h2>BRCA Gen Mutasyonu Kanser Riskini Ne Kadar Artırır?</h2>
-<p>Toplumdaki kadınlarla BRCA geninde zararlı mutasyon taşıyan kadınlar arasında kanser gelişme riski açısından belirgin farklılıklar bulunmaktadır.</p>
-<p>Yaklaşık yaşam boyu kanser gelişme riskleri şöyledir:</p>
-<div class="article-table-scroll" role="region" aria-label="Yaklaşık yaşam boyu kanser riskleri" tabindex="0"><table class="article-comparison-table"><thead><tr><th scope="col">Kanser türü</th><th scope="col">Genel kadın nüfusu</th><th scope="col">BRCA1 mutasyonu</th><th scope="col">BRCA2 mutasyonu</th></tr></thead><tbody><tr><th scope="row">Meme kanseri</th><td>%13</td><td>%60'ın üzerinde</td><td>%60'ın üzerinde</td></tr><tr><th scope="row">Yumurtalık, tüp ve karın zarı kanseri</th><td>%1–2</td><td>%39–58</td><td>%13–29</td></tr></tbody></table></div>
-<p>Bu oranlar yaklaşık değerlerdir. Kişinin aile öyküsü, genetik değişikliğin özellikleri ve diğer risk faktörleri nedeniyle farklılık gösterebilir.</p>
-<h2>Kimler BRCA Gen Testi Yaptırmalıdır?</h2>
-<p>Her kadının BRCA gen testi yaptırması gerekli değildir. Ancak bazı kişilerde genetik değerlendirme özellikle önemlidir.</p>
+<p>{% localize_text "Kadın hastalıkları ve doğum açısından özellikle yumurtalık, fallop tüpü ve karın zarı kanserleri büyük önem taşımaktadır." %}</p>
+<h2>{% localize_text "BRCA Gen Mutasyonu Kanser Riskini Ne Kadar Artırır?" %}</h2>
+<p>{% localize_text "Toplumdaki kadınlarla BRCA geninde zararlı mutasyon taşıyan kadınlar arasında kanser gelişme riski açısından belirgin farklılıklar bulunmaktadır." %}</p>
+<p>{% localize_text "Yaklaşık yaşam boyu kanser gelişme riskleri şöyledir:" %}</p>
+<div class="article-table-scroll" role="region" aria-label="{% localize_text "Yaklaşık yaşam boyu kanser riskleri" %}" tabindex="0"><table class="article-comparison-table"><thead><tr><th scope="col">{% localize_text "Kanser türü" %}</th><th scope="col">{% localize_text "Genel kadın nüfusu" %}</th><th scope="col">{% localize_text "BRCA1 mutasyonu" %}</th><th scope="col">{% localize_text "BRCA2 mutasyonu" %}</th></tr></thead><tbody><tr><th scope="row">{% localize_text "Meme kanseri" %}</th><td>%13</td><td>{% localize_text "%60'ın üzerinde" %}</td><td>{% localize_text "%60'ın üzerinde" %}</td></tr><tr><th scope="row">{% localize_text "Yumurtalık, tüp ve karın zarı kanseri" %}</th><td>%1–2</td><td>%39–58</td><td>%13–29</td></tr></tbody></table></div>
+<p>{% localize_text "Bu oranlar yaklaşık değerlerdir. Kişinin aile öyküsü, genetik değişikliğin özellikleri ve diğer risk faktörleri nedeniyle farklılık gösterebilir." %}</p>
+<h2>{% localize_text "Kimler BRCA Gen Testi Yaptırmalıdır?" %}</h2>
+<p>{% localize_text "Her kadının BRCA gen testi yaptırması gerekli değildir. Ancak bazı kişilerde genetik değerlendirme özellikle önemlidir." %}</p>
 <ul>
-<li>Ailesinde yumurtalık kanseri öyküsü bulunanlar</li>
-<li>Ailesinde genç yaşta meme kanseri tanısı alan kişiler bulunanlar</li>
-<li>Ailesinde birden fazla meme veya yumurtalık kanseri vakası bulunanlar</li>
-<li>Her iki memesinde kanser gelişmiş kişiler</li>
-<li>Erkek meme kanseri öyküsü bulunan aileler</li>
-<li>Ailesinde BRCA gen mutasyonu tespit edilmiş kişiler</li>
-<li>Epitelyal yumurtalık kanseri tanısı almış hastalar</li>
-<li>Kendisinde veya ailesinde belirli pankreas ya da prostat kanseri öyküsü bulunanlar</li>
+<li>{% localize_text "Ailesinde yumurtalık kanseri öyküsü bulunanlar" %}</li>
+<li>{% localize_text "Ailesinde genç yaşta meme kanseri tanısı alan kişiler bulunanlar" %}</li>
+<li>{% localize_text "Ailesinde birden fazla meme veya yumurtalık kanseri vakası bulunanlar" %}</li>
+<li>{% localize_text "Her iki memesinde kanser gelişmiş kişiler" %}</li>
+<li>{% localize_text "Erkek meme kanseri öyküsü bulunan aileler" %}</li>
+<li>{% localize_text "Ailesinde BRCA gen mutasyonu tespit edilmiş kişiler" %}</li>
+<li>{% localize_text "Epitelyal yumurtalık kanseri tanısı almış hastalar" %}</li>
+<li>{% localize_text "Kendisinde veya ailesinde belirli pankreas ya da prostat kanseri öyküsü bulunanlar" %}</li>
 </ul>
-<p>Genetik test gerekliliği kişinin kendi sağlık öyküsü ve aile geçmişi değerlendirilerek belirlenmelidir.</p>
-<h2>BRCA Gen Testi Nasıl Yapılır?</h2>
-<p>Kalıtsal BRCA gen mutasyonlarının araştırılması genellikle kan veya tükürük örneği alınarak gerçekleştirilir.</p>
-<p>Alınan örnek genetik laboratuvarında incelenerek BRCA1 ve BRCA2 genlerinde hastalık riskini artıran değişikliklerin bulunup bulunmadığı araştırılır.</p>
-<p>Test sonucunun pozitif olması kanser tanısı konulduğu anlamına gelmez. Ayrıca genlerde saptanan her değişiklik zararlı değildir. Bazı değişikliklerin kanser riski üzerindeki etkisi henüz bilinmemektedir.</p>
-<p>Bu nedenle test sonuçlarının genetik danışmanlık eşliğinde değerlendirilmesi önemlidir.</p>
-<h2>BRCA Mutasyonu ve Yumurtalık Kanseri</h2>
-<p>Yumurtalık kanseri, erken evrelerde belirgin şikâyetlere neden olmayabilen bir hastalıktır. Bu nedenle bazı hastalarda tanı ileri evrelerde konulabilmektedir.</p>
-<p>BRCA mutasyonu taşıyan kadınlarda yumurtalık kanseri gelişme riski belirgin şekilde artmaktadır.</p>
-<p>Düzenli ultrason muayenesi ve CA-125 adı verilen kan testi, yumurtalık kanserinin erken teşhis edilmesinde her zaman yeterli değildir. Bu yöntemlerin tarama amacıyla kullanılmasının yumurtalık kanserine bağlı ölüm riskini azalttığı gösterilememiştir.</p>
-<p>Bu nedenle BRCA mutasyonu taşıyan kadınlarda kanser riskini azaltmaya yönelik cerrahi seçenekler de gündeme gelebilir.</p>
-<h2>BRCA Mutasyonu Olan Kadınlarda Koruyucu Ameliyat Yapılabilir mi?</h2>
-<p>BRCA mutasyonu taşıyan kadınlarda yumurtalık ve tüp kanseri riskini azaltmak amacıyla her iki yumurtalığın ve tüplerin cerrahi olarak çıkarılması önerilebilir.</p>
-<p>Bu ameliyata <strong>risk azaltıcı bilateral salpingo-ooforektomi</strong> adı verilir.</p>
-<p>Genellikle ameliyatın;</p>
+<p>{% localize_text "Genetik test gerekliliği kişinin kendi sağlık öyküsü ve aile geçmişi değerlendirilerek belirlenmelidir." %}</p>
+<h2>{% localize_text "BRCA Gen Testi Nasıl Yapılır?" %}</h2>
+<p>{% localize_text "Kalıtsal BRCA gen mutasyonlarının araştırılması genellikle kan veya tükürük örneği alınarak gerçekleştirilir." %}</p>
+<p>{% localize_text "Alınan örnek genetik laboratuvarında incelenerek BRCA1 ve BRCA2 genlerinde hastalık riskini artıran değişikliklerin bulunup bulunmadığı araştırılır." %}</p>
+<p>{% localize_text "Test sonucunun pozitif olması kanser tanısı konulduğu anlamına gelmez. Ayrıca genlerde saptanan her değişiklik zararlı değildir. Bazı değişikliklerin kanser riski üzerindeki etkisi henüz bilinmemektedir." %}</p>
+<p>{% localize_text "Bu nedenle test sonuçlarının genetik danışmanlık eşliğinde değerlendirilmesi önemlidir." %}</p>
+<h2>{% localize_text "BRCA Mutasyonu ve Yumurtalık Kanseri" %}</h2>
+<p>{% localize_text "Yumurtalık kanseri, erken evrelerde belirgin şikâyetlere neden olmayabilen bir hastalıktır. Bu nedenle bazı hastalarda tanı ileri evrelerde konulabilmektedir." %}</p>
+<p>{% localize_text "BRCA mutasyonu taşıyan kadınlarda yumurtalık kanseri gelişme riski belirgin şekilde artmaktadır." %}</p>
+<p>{% localize_text "Düzenli ultrason muayenesi ve CA-125 adı verilen kan testi, yumurtalık kanserinin erken teşhis edilmesinde her zaman yeterli değildir. Bu yöntemlerin tarama amacıyla kullanılmasının yumurtalık kanserine bağlı ölüm riskini azalttığı gösterilememiştir." %}</p>
+<p>{% localize_text "Bu nedenle BRCA mutasyonu taşıyan kadınlarda kanser riskini azaltmaya yönelik cerrahi seçenekler de gündeme gelebilir." %}</p>
+<h2>{% localize_text "BRCA Mutasyonu Olan Kadınlarda Koruyucu Ameliyat Yapılabilir mi?" %}</h2>
+<p>{% localize_text "BRCA mutasyonu taşıyan kadınlarda yumurtalık ve tüp kanseri riskini azaltmak amacıyla her iki yumurtalığın ve tüplerin cerrahi olarak çıkarılması önerilebilir." %}</p>
+<p>{% localize_text "Bu ameliyata" %} <strong>{% localize_text "risk azaltıcı bilateral salpingo-ooforektomi" %}</strong> {% localize_text "adı verilir." %}</p>
+<p>{% localize_text "Genellikle ameliyatın;" %}</p>
 <ul>
-<li>BRCA1 mutasyonu taşıyan kadınlarda 35–40 yaş arasında,</li>
-<li>BRCA2 mutasyonu taşıyan kadınlarda 40–45 yaş arasında,</li>
+<li>{% localize_text "BRCA1 mutasyonu taşıyan kadınlarda 35–40 yaş arasında," %}</li>
+<li>{% localize_text "BRCA2 mutasyonu taşıyan kadınlarda 40–45 yaş arasında," %}</li>
 </ul>
-<p>çocuk sahibi olma planları tamamlandıktan sonra yapılması önerilir.</p>
-<p>Ameliyatın zamanlaması kişinin yaşı, ailedeki kanser öyküsü, doğurganlık isteği ve genel sağlık durumu dikkate alınarak belirlenir.</p>
-<p>Bu ameliyat sayesinde yumurtalık ve tüp kanseri gelişme riski önemli ölçüde azaltılabilir. Ancak karın zarı kanseri gelişme riski tamamen ortadan kalkmaz.</p>
-<h2>Koruyucu Ameliyat Kapalı Yöntemle Yapılabilir mi?</h2>
-<p>Risk azaltıcı yumurtalık ve tüp ameliyatları, uygun hastalarda laparoskopik yani kapalı cerrahi yöntemle gerçekleştirilebilir.</p>
-<p>Laparoskopik cerrahi sayesinde karın bölgesinde küçük kesiler kullanılarak yumurtalıklar ve tüpler çıkarılabilir.</p>
-<p>Ameliyat sırasında çıkarılan dokuların ayrıntılı patolojik incelemeden geçirilmesi, henüz belirti vermemiş küçük kanser odaklarının tespit edilebilmesi açısından önemlidir.</p>
-<nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+<p>{% localize_text "çocuk sahibi olma planları tamamlandıktan sonra yapılması önerilir." %}</p>
+<p>{% localize_text "Ameliyatın zamanlaması kişinin yaşı, ailedeki kanser öyküsü, doğurganlık isteği ve genel sağlık durumu dikkate alınarak belirlenir." %}</p>
+<p>{% localize_text "Bu ameliyat sayesinde yumurtalık ve tüp kanseri gelişme riski önemli ölçüde azaltılabilir. Ancak karın zarı kanseri gelişme riski tamamen ortadan kalkmaz." %}</p>
+<h2>{% localize_text "Koruyucu Ameliyat Kapalı Yöntemle Yapılabilir mi?" %}</h2>
+<p>{% localize_text "Risk azaltıcı yumurtalık ve tüp ameliyatları, uygun hastalarda laparoskopik yani kapalı cerrahi yöntemle gerçekleştirilebilir." %}</p>
+<p>{% localize_text "Laparoskopik cerrahi sayesinde karın bölgesinde küçük kesiler kullanılarak yumurtalıklar ve tüpler çıkarılabilir." %}</p>
+<p>{% localize_text "Ameliyat sırasında çıkarılan dokuların ayrıntılı patolojik incelemeden geçirilmesi, henüz belirti vermemiş küçük kanser odaklarının tespit edilebilmesi açısından önemlidir." %}</p>
+<nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:ovarian_cancer' %}">Yumurtalık Kanseri Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                    <li><a href="{% url 'website:ovarian_cancer' %}">{% localize_text "Yumurtalık Kanseri Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">{% localize_text "Jinekolojik Onkoloji ve Kanser Cerrahisi" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:patient_info' %}" class="article-back-link">← Tüm Bilgilendirme Yazıları</a>
+            <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Tüm Bilgilendirme Yazıları" %}</a>
         </aside>
     </div>
 </section>

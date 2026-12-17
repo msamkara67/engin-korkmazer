@@ -1,65 +1,66 @@
 {% extends "website/base.html" %}
-{% block title %}Spiral Çeşitleri ve Kullanımı | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Rahim içi araç (spiral) çeşitleri, takılması ve kullanımı hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "Spiral Çeşitleri ve Kullanımı | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Rahim içi araç (spiral) çeşitleri, takılması ve kullanımı hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">JİNEKOLOJİ</span>
-        <h1>Rahim İçi Araç (Spiral)</h1>
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Rahim İçi Araç (Spiral)" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Spiral çeşitleri, takılması ve kullanımı hakkında bilgilendirme.</p>
+        <p>{% localize_text "Spiral çeşitleri, takılması ve kullanımı hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <h2>Rahim İçi Araç (Spiral) Nedir?</h2>
-                <p>Rahim içi araç, halk arasında <strong>“spiral”</strong> olarak da bilinen, gebelikten korunmak amacıyla rahim içine yerleştirilen küçük ve esnek bir doğum kontrol yöntemidir. Uzun süreli koruma sağlamasına rağmen, istenildiğinde çıkarılabilir ve çıkarıldıktan sonra doğurganlık kısa sürede geri döner.</p>
+                <h2>{% localize_text "Rahim İçi Araç (Spiral) Nedir?" %}</h2>
+                <p>{% localize_text "Rahim içi araç, halk arasında" %} <strong>{% localize_text "“spiral”" %}</strong> {% localize_text "olarak da bilinen, gebelikten korunmak amacıyla rahim içine yerleştirilen küçük ve esnek bir doğum kontrol yöntemidir. Uzun süreli koruma sağlamasına rağmen, istenildiğinde çıkarılabilir ve çıkarıldıktan sonra doğurganlık kısa sürede geri döner." %}</p>
 
-                <h2>Spiral çeşitleri nelerdir?</h2>
-                <p>Temel olarak iki farklı spiral türü vardır:</p>
-                <p><strong>Bakırlı spiral:</strong> Hormon içermez. Rahim içinde yabancı cisim etkisi oluşturarak gebeliği önler. Genellikle 7-10 yıl koruma sağlar.</p>
-                <p><strong>Hormonlu spiral:</strong> Rahim içine düşük miktarda hormon salgılar. Temelde kullanım amacı gebeliği önlemekten ziyade daha çok kanama azaltma ve adet sancılarını azaltma amaçlı kullanılır. Bazı kadınlarda zamanla adet kanamaları çok azalabilir veya tamamen kesilebilir.</p>
+                <h2>{% localize_text "Spiral çeşitleri nelerdir?" %}</h2>
+                <p>{% localize_text "Temel olarak iki farklı spiral türü vardır:" %}</p>
+                <p><strong>{% localize_text "Bakırlı spiral:" %}</strong> {% localize_text "Hormon içermez. Rahim içinde yabancı cisim etkisi oluşturarak gebeliği önler. Genellikle 7-10 yıl koruma sağlar." %}</p>
+                <p><strong>{% localize_text "Hormonlu spiral:" %}</strong> {% localize_text "Rahim içine düşük miktarda hormon salgılar. Temelde kullanım amacı gebeliği önlemekten ziyade daha çok kanama azaltma ve adet sancılarını azaltma amaçlı kullanılır. Bazı kadınlarda zamanla adet kanamaları çok azalabilir veya tamamen kesilebilir." %}</p>
 
-                <h2>Spiral nasıl takılır?</h2>
-                <p>Spiral, kadın hastalıkları ve doğum uzmanı tarafından rahim içine yerleştirilir. İşlem genellikle birkaç dakika sürer. Bazı kadınlarda işlem sırasında kısa süreli adet sancısına benzer ağrı veya kramp hissedilebilir. Genellikle lokal anestezi yeterliyken ağrı eşiği düşük kişilerde sedasyon anestezisi ile de işlem yapılabilir.</p>
-                <p>Spiral takılması için daha çok adet bitimi zamanı tercih edilse de döngünün herhangi bir günü spiral takılabilir.</p>
-                <p>Spiral takılmadan önce kadın doğum uzmanı tarafından muayene yapılması ve kişinin sağlık durumunun değerlendirilmesi önemlidir.</p>
+                <h2>{% localize_text "Spiral nasıl takılır?" %}</h2>
+                <p>{% localize_text "Spiral, kadın hastalıkları ve doğum uzmanı tarafından rahim içine yerleştirilir. İşlem genellikle birkaç dakika sürer. Bazı kadınlarda işlem sırasında kısa süreli adet sancısına benzer ağrı veya kramp hissedilebilir. Genellikle lokal anestezi yeterliyken ağrı eşiği düşük kişilerde sedasyon anestezisi ile de işlem yapılabilir." %}</p>
+                <p>{% localize_text "Spiral takılması için daha çok adet bitimi zamanı tercih edilse de döngünün herhangi bir günü spiral takılabilir." %}</p>
+                <p>{% localize_text "Spiral takılmadan önce kadın doğum uzmanı tarafından muayene yapılması ve kişinin sağlık durumunun değerlendirilmesi önemlidir." %}</p>
 
-                <h2>Spiral ne kadar korur?</h2>
-                <p>Spiraller, gebelikten korunmada <strong>en etkili doğum kontrol yöntemleri arasında yer alır</strong>. Kullanım süresi spiral türüne ve kullanılan ürüne göre değişir. Bu nedenle size takılan spiralin ne kadar süreyle kullanılabileceğini doktorunuzdan öğrenmeniz gerekir.</p>
+                <h2>{% localize_text "Spiral ne kadar korur?" %}</h2>
+                <p>{% localize_text "Spiraller, gebelikten korunmada" %} <strong>{% localize_text "en etkili doğum kontrol yöntemleri arasında yer alır" %}</strong>{% localize_text ". Kullanım süresi spiral türüne ve kullanılan ürüne göre değişir. Bu nedenle size takılan spiralin ne kadar süreyle kullanılabileceğini doktorunuzdan öğrenmeniz gerekir." %}</p>
 
-                <h2>Spiral kullanırken adet düzeni değişir mi?</h2>
-                <p>Bu durum kullanılan spiral türüne göre değişebilir.</p>
-                <p><strong>Bakırlı spiral</strong> adet kanamasının miktarında genellikle %25 civarında artış yapar ve adet sancılarını bazı kadınlarda artırabilir.</p>
-                <p><strong>Hormonlu spiral</strong> ise adet kanamasını ve ağrıyı azaltır. İlk aylarda düzensiz lekelenmeler görülebilir; zamanla genellikle azalır.</p>
+                <h2>{% localize_text "Spiral kullanırken adet düzeni değişir mi?" %}</h2>
+                <p>{% localize_text "Bu durum kullanılan spiral türüne göre değişebilir." %}</p>
+                <p><strong>{% localize_text "Bakırlı spiral" %}</strong> {% localize_text "adet kanamasının miktarında genellikle %25 civarında artış yapar ve adet sancılarını bazı kadınlarda artırabilir." %}</p>
+                <p><strong>{% localize_text "Hormonlu spiral" %}</strong> {% localize_text "ise adet kanamasını ve ağrıyı azaltır. İlk aylarda düzensiz lekelenmeler görülebilir; zamanla genellikle azalır." %}</p>
 
-                <h2>Spiral cinsel yolla bulaşan hastalıklardan korur mu?</h2>
-                <p><strong>Hayır.</strong> Spiral gebeliğe karşı koruma sağlar ancak HIV, HPV, bel soğukluğu ve diğer cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz. Bu enfeksiyonlardan korunmak için gerekli durumlarda prezervatif kullanılması önemlidir.</p>
+                <h2>{% localize_text "Spiral cinsel yolla bulaşan hastalıklardan korur mu?" %}</h2>
+                <p><strong>{% localize_text "Hayır." %}</strong> {% localize_text "Spiral gebeliğe karşı koruma sağlar ancak HIV, HPV, bel soğukluğu ve diğer cinsel yolla bulaşan enfeksiyonlara karşı koruma sağlamaz. Bu enfeksiyonlardan korunmak için gerekli durumlarda prezervatif kullanılması önemlidir." %}</p>
 
-                <h2>Spiral kısırlık yapar mı?</h2>
-                <p><strong>Hayır.</strong> Spiral çıkarıldıktan sonra doğurganlık yeniden normale döner. Ancak spiral kullanırken ortaya çıkabilecek bazı enfeksiyonlar doğurganlığı etkileyebilir. Bu nedenle anormal akıntı, ateş, şiddetli kasık ağrısı gibi şikâyetlerde doktora başvurulmalıdır.</p>
+                <h2>{% localize_text "Spiral kısırlık yapar mı?" %}</h2>
+                <p><strong>{% localize_text "Hayır." %}</strong> {% localize_text "Spiral çıkarıldıktan sonra doğurganlık yeniden normale döner. Ancak spiral kullanırken ortaya çıkabilecek bazı enfeksiyonlar doğurganlığı etkileyebilir. Bu nedenle anormal akıntı, ateş, şiddetli kasık ağrısı gibi şikâyetlerde doktora başvurulmalıdır." %}</p>
 
-                <h2>Kimler spiral kullanabilir?</h2>
-                <p>Birçok kadın için spiral güvenli ve uygun bir doğum kontrol seçeneğidir. Ancak herkes için uygun olmayabilir. Özellikle açıklanamayan vajinal kanaması, aktif pelvik enfeksiyonu veya rahim yapısında spiralin yerleşimini engelleyebilecek bazı problemleri olan kadınlar ve bakır alerjisi olanlar için uygun değildir.</p>
-                <p>Doğum yapmamış olmak spiral takılmasına engel değildir ve doğum yapmamış kişiler de spiral kullanabilirler.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <h2>{% localize_text "Kimler spiral kullanabilir?" %}</h2>
+                <p>{% localize_text "Birçok kadın için spiral güvenli ve uygun bir doğum kontrol seçeneğidir. Ancak herkes için uygun olmayabilir. Özellikle açıklanamayan vajinal kanaması, aktif pelvik enfeksiyonu veya rahim yapısında spiralin yerleşimini engelleyebilecek bazı problemleri olan kadınlar ve bakır alerjisi olanlar için uygun değildir." %}</p>
+                <p>{% localize_text "Doğum yapmamış olmak spiral takılmasına engel değildir ve doğum yapmamış kişiler de spiral kullanabilirler." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:nexplanon' %}">Nexplanon Cilt Altı Doğum Kontrol İmplantı</a></li>
+                    <li><a href="{% url 'website:nexplanon' %}">{% localize_text "Nexplanon Cilt Altı Doğum Kontrol İmplantı" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
-                    <h3>Spiral için değerlendirme</h3>
-                    <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                    <h3>{% localize_text "Spiral için değerlendirme" %}</h3>
+                    <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:patient_info' %}" class="article-back-link">← Hasta Bilgilendirme</a>
+                <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Hasta Bilgilendirme" %}</a>
             </aside>
         </div>
     </div>

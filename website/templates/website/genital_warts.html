@@ -1,74 +1,75 @@
 {% extends "website/base.html" %}
-{% block title %}Genital Siğil ve HPV | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Genital siğillerin nedenleri, belirtileri, tedavisi ve HPV ile ilişkisi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "Genital Siğil ve HPV | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Genital siğillerin nedenleri, belirtileri, tedavisi ve HPV ile ilişkisi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">JİNEKOLOJİ</span>
-        <h1>Genital Siğil</h1>
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Genital Siğil" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Genital siğiller, HPV ve tedavi yöntemleri hakkında bilgilendirme.</p>
+        <p>{% localize_text "Genital siğiller, HPV ve tedavi yöntemleri hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <h2>Genital Siğil Nedir?</h2>
-                <p><strong>Genital siğiller, cinsel yolla bulaşabilen HPV (Human Papillomavirus) enfeksiyonunun neden olduğu, genital bölgede ortaya çıkan küçük deri lezyonlarıdır.</strong> Kadınlarda dış genital bölgede, vajina girişinde veya makat çevresinde; erkeklerde ise penis ve çevresinde görülebilir. Bazen tek bir siğil şeklinde, bazen de birden fazla siğilin bir araya gelmesiyle ortaya çıkabilir.</p>
-                <h2>Genital siğiller neden oluşur?</h2>
-                <p>Genital siğillerin en önemli nedeni <strong>HPV enfeksiyonudur</strong>. HPV oldukça yaygın bir virüstür ve cinsel temas yoluyla bulaşabilir. Virüs, yalnızca tam cinsel ilişkiyle değil, genital bölgenin cilt temasıyla da bulaşabilir.</p>
-                <p>HPV'nin çok sayıda farklı tipi vardır. <strong>Genital siğillere neden olan HPV tipleri genellikle kanser gelişimi açısından yüksek riskli HPV tiplerinden farklıdır.</strong> Ancak bir kişide aynı anda birden fazla HPV tipi bulunabileceğinden, siğil görülmesi durumunda doktor değerlendirmesi önemlidir.</p>
-                <h2>Genital siğil nasıl görünür?</h2>
-                <p>Genital siğiller genellikle:</p>
+                <h2>{% localize_text "Genital Siğil Nedir?" %}</h2>
+                <p><strong>{% localize_text "Genital siğiller, cinsel yolla bulaşabilen HPV (Human Papillomavirus) enfeksiyonunun neden olduğu, genital bölgede ortaya çıkan küçük deri lezyonlarıdır." %}</strong> {% localize_text "Kadınlarda dış genital bölgede, vajina girişinde veya makat çevresinde; erkeklerde ise penis ve çevresinde görülebilir. Bazen tek bir siğil şeklinde, bazen de birden fazla siğilin bir araya gelmesiyle ortaya çıkabilir." %}</p>
+                <h2>{% localize_text "Genital siğiller neden oluşur?" %}</h2>
+                <p>{% localize_text "Genital siğillerin en önemli nedeni" %} <strong>{% localize_text "HPV enfeksiyonudur" %}</strong>{% localize_text ". HPV oldukça yaygın bir virüstür ve cinsel temas yoluyla bulaşabilir. Virüs, yalnızca tam cinsel ilişkiyle değil, genital bölgenin cilt temasıyla da bulaşabilir." %}</p>
+                <p>{% localize_text "HPV'nin çok sayıda farklı tipi vardır." %} <strong>{% localize_text "Genital siğillere neden olan HPV tipleri genellikle kanser gelişimi açısından yüksek riskli HPV tiplerinden farklıdır." %}</strong> {% localize_text "Ancak bir kişide aynı anda birden fazla HPV tipi bulunabileceğinden, siğil görülmesi durumunda doktor değerlendirmesi önemlidir." %}</p>
+                <h2>{% localize_text "Genital siğil nasıl görünür?" %}</h2>
+                <p>{% localize_text "Genital siğiller genellikle:" %}</p>
                 <ul>
-                    <li>Küçük, ten renginde veya pembemsi kabarıklıklar şeklinde,</li>
-                    <li>Tek veya çok sayıda,</li>
-                    <li>Düz veya yüzeyi pürüzlü,</li>
-                    <li>Bazen karnabahar görünümünde</li>
+                    <li>{% localize_text "Küçük, ten renginde veya pembemsi kabarıklıklar şeklinde," %}</li>
+                    <li>{% localize_text "Tek veya çok sayıda," %}</li>
+                    <li>{% localize_text "Düz veya yüzeyi pürüzlü," %}</li>
+                    <li>{% localize_text "Bazen karnabahar görünümünde" %}</li>
                 </ul>
-                <p>olabilir.</p>
-                <p>Bazı kişilerde siğiller gözle görülemeyecek kadar küçük olabilir. Ayrıca <strong>HPV enfeksiyonu bulunan herkesin mutlaka siğili olmak zorunda değildir.</strong></p>
-                <h2>Genital siğil nasıl bulaşır?</h2>
-                <p>HPV özellikle cinsel temas sırasında bulaşır. Vajinal, anal veya oral cinsel temasın yanı sıra genital bölgedeki cilt teması da bulaşmaya neden olabilir.</p>
-                <p>HPV bulaştıktan sonra siğiller hemen ortaya çıkmayabilir. Haftalar, aylar hatta daha uzun bir süre sonra görülebilir. Bu nedenle siğilin ne zaman ve kimden bulaştığını yalnızca siğilin ortaya çıkış zamanına bakarak belirlemek mümkün değildir.</p>
-                <h2>Genital siğil kansere dönüşür mü?</h2>
-                <p><strong>Genital siğile neden olan HPV tipleri çoğunlukla kanser açısından düşük riskli tiplerdir.</strong> Ancak HPV'nin bazı diğer tipleri rahim ağzı kanseri başta olmak üzere bazı kanserlerle ilişkilidir.</p>
-                <p>Bu nedenle genital siğil görülmesi <strong>“kanser var” anlamına gelmez</strong>. Bununla birlikte kadınların yaşına ve kişisel risklerine uygun şekilde HPV testi ve rahim ağzı kanseri taramalarını yaptırmaları önemlidir.</p>
-                <h2>Genital siğil nasıl tedavi edilir?</h2>
-                <p>Tedavi yöntemi siğillerin sayısına, büyüklüğüne ve bulunduğu bölgeye göre değişir. Kullanılabilecek yöntemler arasında:</p>
+                <p>{% localize_text "olabilir." %}</p>
+                <p>{% localize_text "Bazı kişilerde siğiller gözle görülemeyecek kadar küçük olabilir. Ayrıca" %} <strong>{% localize_text "HPV enfeksiyonu bulunan herkesin mutlaka siğili olmak zorunda değildir." %}</strong></p>
+                <h2>{% localize_text "Genital siğil nasıl bulaşır?" %}</h2>
+                <p>{% localize_text "HPV özellikle cinsel temas sırasında bulaşır. Vajinal, anal veya oral cinsel temasın yanı sıra genital bölgedeki cilt teması da bulaşmaya neden olabilir." %}</p>
+                <p>{% localize_text "HPV bulaştıktan sonra siğiller hemen ortaya çıkmayabilir. Haftalar, aylar hatta daha uzun bir süre sonra görülebilir. Bu nedenle siğilin ne zaman ve kimden bulaştığını yalnızca siğilin ortaya çıkış zamanına bakarak belirlemek mümkün değildir." %}</p>
+                <h2>{% localize_text "Genital siğil kansere dönüşür mü?" %}</h2>
+                <p><strong>{% localize_text "Genital siğile neden olan HPV tipleri çoğunlukla kanser açısından düşük riskli tiplerdir." %}</strong> {% localize_text "Ancak HPV'nin bazı diğer tipleri rahim ağzı kanseri başta olmak üzere bazı kanserlerle ilişkilidir." %}</p>
+                <p>{% localize_text "Bu nedenle genital siğil görülmesi" %} <strong>{% localize_text "“kanser var” anlamına gelmez" %}</strong>{% localize_text ". Bununla birlikte kadınların yaşına ve kişisel risklerine uygun şekilde HPV testi ve rahim ağzı kanseri taramalarını yaptırmaları önemlidir." %}</p>
+                <h2>{% localize_text "Genital siğil nasıl tedavi edilir?" %}</h2>
+                <p>{% localize_text "Tedavi yöntemi siğillerin sayısına, büyüklüğüne ve bulunduğu bölgeye göre değişir. Kullanılabilecek yöntemler arasında:" %}</p>
                 <ul>
-                    <li><strong>Kriyoterapi (dondurma)</strong></li>
-                    <li><strong>Elektrokoter (yakma)</strong></li>
-                    <li><strong>Lazer tedavisi</strong></li>
-                    <li><strong>Cerrahi olarak çıkarma</strong></li>
-                    <li>Doktor tarafından reçete edilen bazı <strong>lokal ilaçlar</strong></li>
+                    <li><strong>{% localize_text "Kriyoterapi (dondurma)" %}</strong></li>
+                    <li><strong>{% localize_text "Elektrokoter (yakma)" %}</strong></li>
+                    <li><strong>{% localize_text "Lazer tedavisi" %}</strong></li>
+                    <li><strong>{% localize_text "Cerrahi olarak çıkarma" %}</strong></li>
+                    <li>{% localize_text "Doktor tarafından reçete edilen bazı" %} <strong>{% localize_text "lokal ilaçlar" %}</strong></li>
                 </ul>
-                <p>bulunur.</p>
-                <p>Tedavinin amacı mevcut siğilleri ortadan kaldırmaktır. <strong>Tedavi, virüsün vücuttan tamamen yok edildiği anlamına gelmez.</strong> HPV bağışıklık sistemi tarafından zaman içerisinde kontrol altına alınabilir ve tedavi sonrasında siğiller bazı kişilerde tekrar ortaya çıkabilir.</p>
-                <h2>Genital siğil varsa cinsel ilişkiye girilebilir mi?</h2>
-                <p>Aktif genital siğil varken cinsel temas HPV'nin partnere bulaşma riskini artırabilir. Prezervatif kullanımı riski azaltır ancak genital bölgenin tamamını kaplamadığı için HPV'ye karşı yüzde 100 koruma sağlamaz.</p>
-                <p>Partnerin de doktor tarafından değerlendirilmesi gerekebilir.</p>
-                <h2>Genital siğilden korunmak mümkün mü?</h2>
-                <p><strong>HPV aşısı</strong>, HPV enfeksiyonlarına ve bunlara bağlı hastalıklara karşı korunmada önemli bir yöntemdir. Aşı, daha önce HPV ile karşılaşmış kişilerde de bazı HPV tiplerine karşı koruma sağlayabilir; ancak mevcut siğilleri tedavi etmez.</p>
-                <p>Bunun yanında prezervatif kullanılması HPV bulaşma riskini azaltabilir ancak tamamen ortadan kaldırmaz.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <p>{% localize_text "bulunur." %}</p>
+                <p>{% localize_text "Tedavinin amacı mevcut siğilleri ortadan kaldırmaktır." %} <strong>{% localize_text "Tedavi, virüsün vücuttan tamamen yok edildiği anlamına gelmez." %}</strong> {% localize_text "HPV bağışıklık sistemi tarafından zaman içerisinde kontrol altına alınabilir ve tedavi sonrasında siğiller bazı kişilerde tekrar ortaya çıkabilir." %}</p>
+                <h2>{% localize_text "Genital siğil varsa cinsel ilişkiye girilebilir mi?" %}</h2>
+                <p>{% localize_text "Aktif genital siğil varken cinsel temas HPV'nin partnere bulaşma riskini artırabilir. Prezervatif kullanımı riski azaltır ancak genital bölgenin tamamını kaplamadığı için HPV'ye karşı yüzde 100 koruma sağlamaz." %}</p>
+                <p>{% localize_text "Partnerin de doktor tarafından değerlendirilmesi gerekebilir." %}</p>
+                <h2>{% localize_text "Genital siğilden korunmak mümkün mü?" %}</h2>
+                <p><strong>{% localize_text "HPV aşısı" %}</strong>{% localize_text ", HPV enfeksiyonlarına ve bunlara bağlı hastalıklara karşı korunmada önemli bir yöntemdir. Aşı, daha önce HPV ile karşılaşmış kişilerde de bazı HPV tiplerine karşı koruma sağlayabilir; ancak mevcut siğilleri tedavi etmez." %}</p>
+                <p>{% localize_text "Bunun yanında prezervatif kullanılması HPV bulaşma riskini azaltabilir ancak tamamen ortadan kaldırmaz." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:hpv' %}">HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri</a></li>
-                    <li><a href="{% url 'website:hpv_vaccine' %}">HPV Aşısı ve Doz Takvimi</a></li>
+                    <li><a href="{% url 'website:hpv' %}">{% localize_text "HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri" %}</a></li>
+                    <li><a href="{% url 'website:hpv_vaccine' %}">{% localize_text "HPV Aşısı ve Doz Takvimi" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
-                    <h3>Değerlendirme için randevu</h3>
-                    <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                    <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                    <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:hpv' %}" class="article-back-link">← HPV</a>
+                <a href="{% url 'website:hpv' %}" class="article-back-link">{% localize_text "← HPV" %}</a>
             </aside>
         </div>
     </div>

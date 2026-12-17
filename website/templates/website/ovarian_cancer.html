@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Yumurtalık Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Yumurtalık Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Yumurtalık kanserinin belirtileri nelerdir? Risk faktörleri, tanı sürecinde yapılan değerlendirmeler ve tedavi seçenekleri hakkında bilgi alın.{% endblock %}
+{% block meta_description %}{% localize_text "Yumurtalık kanserinin belirtileri nelerdir? Risk faktörleri, tanı sürecinde yapılan değerlendirmeler ve tedavi seçenekleri hakkında bilgi alın." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span>
 
-        <h1>Yumurtalık (Over) Kanseri</h1>
+        <h1>{% localize_text "Yumurtalık (Over) Kanseri" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Yumurtalık (Over) Kanseri, yumurtalıktaki anormal çoğalan hücrelerden
-            gelişen ve genellikle sessiz ilerleyen bir hastalıktır.
+            {% localize_text "Yumurtalık (Over) Kanseri, yumurtalıktaki anormal çoğalan hücrelerden gelişen ve genellikle sessiz ilerleyen bir hastalıktır." %}
         </p>
     </div>
 </section>
@@ -26,107 +26,88 @@
 
         <article class="article-content">
 
-            <h2>Yumurtalık kanseri nedir?</h2>
+            <h2>{% localize_text "Yumurtalık kanseri nedir?" %}</h2>
 
             <p>
-                Yumurtalık (Over) Kanseri, yumurtalıktaki anormal çoğalan
-                hücrelerden gelişen ve genellikle sessiz ilerleyen bir hastalıktır.
+                {% localize_text "Yumurtalık (Over) Kanseri, yumurtalıktaki anormal çoğalan hücrelerden gelişen ve genellikle sessiz ilerleyen bir hastalıktır." %}
             </p>
 
             <p>
-                Ayrıca yumurtalık kanseri kişiden kişiye çok farklı şekillerde
-                seyredebilen bir kanser türüdür. Bu yüzden tedavi
-                bireyselleştirilmelidir.
+                {% localize_text "Ayrıca yumurtalık kanseri kişiden kişiye çok farklı şekillerde seyredebilen bir kanser türüdür. Bu yüzden tedavi bireyselleştirilmelidir." %}
             </p>
 
 
-            <h2>Risk faktörleri</h2>
+            <h2>{% localize_text "Risk faktörleri" %}</h2>
 
             <p>
-                Yumurtalık kanseri adölesan dönemden (10-19 yaş) itibaren,
-                ileri yaşlara kadar her yaş grubunda görülebilen bir hastalıktır.
+                {% localize_text "Yumurtalık kanseri adölesan dönemden (10-19 yaş) itibaren, ileri yaşlara kadar her yaş grubunda görülebilen bir hastalıktır." %}
             </p>
 
             <p>
-                Obezite, çocuk doğurmamış olmak, ailede yumurtalık kanseri
-                öyküsü olması ve bazı genetik hastalıklar; yumurtalık kanseri
-                görülme riskini arttırmaktadır.
+                {% localize_text "Obezite, çocuk doğurmamış olmak, ailede yumurtalık kanseri öyküsü olması ve bazı genetik hastalıklar; yumurtalık kanseri görülme riskini arttırmaktadır." %}
             </p>
 
 
-            <h2>Belirtileri nelerdir?</h2>
+            <h2>{% localize_text "Belirtileri nelerdir?" %}</h2>
 
             <p>
-                Yumurtalık kanserinde hastalar genellikle karında şişlik,
-                kabızlık (konstipasyon) ve hazımsızlık (dispepsi)
-                şikayetleriyle başvururlar.
+                {% localize_text "Yumurtalık kanserinde hastalar genellikle karında şişlik, kabızlık (konstipasyon) ve hazımsızlık (dispepsi) şikayetleriyle başvururlar." %}
             </p>
 
             <p>
-                Bazen büyük kitlelerde kişi kitleyi karından hissederek de
-                başvurabilir.
+                {% localize_text "Bazen büyük kitlelerde kişi kitleyi karından hissederek de başvurabilir." %}
             </p>
 
 
-            <h2>Tanı ve değerlendirme</h2>
+            <h2>{% localize_text "Tanı ve değerlendirme" %}</h2>
 
             <p>
-                Fizik muayenede karında şişlik ve gerginlik gözlenirken
-                ultrasonda karında kitle tespit edilir.
+                {% localize_text "Fizik muayenede karında şişlik ve gerginlik gözlenirken ultrasonda karında kitle tespit edilir." %}
             </p>
 
             <p>
-                Ca-125, AFP, CEA, CA 19-9 gibi çeşitli tümör markerları
-                hastalığın ön görüsünde ve tedavinin takibinde yardımcıdır.
+                {% localize_text "Ca-125, AFP, CEA, CA 19-9 gibi çeşitli tümör markerları hastalığın ön görüsünde ve tedavinin takibinde yardımcıdır." %}
             </p>
 
             <p>
-                Sonrasında çekilen tomografi ya da MR hastalığın
-                değerlendirilmesinde yardımcı yöntemlerdir.
+                {% localize_text "Sonrasında çekilen tomografi ya da MR hastalığın değerlendirilmesinde yardımcı yöntemlerdir." %}
             </p>
 
             <p>
-                Barsak durumunu değerlendirmek için endoskopi ve kolonoskopi
-                de yapılabilir.
+                {% localize_text "Barsak durumunu değerlendirmek için endoskopi ve kolonoskopi de yapılabilir." %}
             </p>
 
             <p>
-                Biyopsi (parça alınması) yumurtalık kanserinde bazı özel
-                durumlar hariç rutin olarak yapılmamaktadır.
+                {% localize_text "Biyopsi (parça alınması) yumurtalık kanserinde bazı özel durumlar hariç rutin olarak yapılmamaktadır." %}
             </p>
 
 
-            <h2>Tedavi seçenekleri</h2>
+            <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
             <p>
-                Yumurtalık kanserinde de tedavi kişiye özel planlanmaktadır.
-                Tedavide cerrahi ve kemoterapi genelde birlikte kullanılmaktadır.
+                {% localize_text "Yumurtalık kanserinde de tedavi kişiye özel planlanmaktadır. Tedavide cerrahi ve kemoterapi genelde birlikte kullanılmaktadır." %}
             </p>
 
 
-            <h2>Cerrahi tedavi</h2>
+            <h2>{% localize_text "Cerrahi tedavi" %}</h2>
 
             <p>
-                Yumurtalık kanseri cerrahisinde açık cerrahi (laparatomi)
-                yapılabileceği gibi özellikle erken evre, yaygın hastalığı
-                olmayan hastalarda kapalı ameliyat (laparoskopi) de
-                yapılabilmektedir.
+                {% localize_text "Yumurtalık kanseri cerrahisinde açık cerrahi (laparatomi) yapılabileceği gibi özellikle erken evre, yaygın hastalığı olmayan hastalarda kapalı ameliyat (laparoskopi) de yapılabilmektedir." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:brca' %}">BRCA1 ve BRCA2 Gen Mutasyonları</a></li>
-                    <li><a href="{% url 'website:ovarian_fertility_sparing_surgery' %}">Yumurtalık Kanserinde Doğurganlığı Koruma</a></li>
+                    <li><a href="{% url 'website:brca' %}">{% localize_text "BRCA1 ve BRCA2 Gen Mutasyonları" %}</a></li>
+                    <li><a href="{% url 'website:ovarian_fertility_sparing_surgery' %}">{% localize_text "Yumurtalık Kanserinde Doğurganlığı Koruma" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -135,25 +116,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Yumurtalık kanseri tanı ve tedavi seçenekleri hakkında
-                    kişisel değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Yumurtalık kanseri tanı ve tedavi seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

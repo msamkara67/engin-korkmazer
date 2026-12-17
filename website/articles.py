@@ -62,4 +62,11 @@ ARTICLE_GROUPS = (
 
 
 def navigation(request):
-    return {"navigation_groups": ARTICLE_GROUPS}
+    from .language import localize_text
+    groups = [
+        (localize_text(group), [(name, localize_text(title), terms) for name, title, terms in articles])
+        for group, articles in ARTICLE_GROUPS
+    ]
+    english = getattr(request, "LANGUAGE_CODE", "tr") == "en"
+    path = request.path[3:] if english else request.path
+    return {"navigation_groups": groups, "english": english, "tr_path": path, "en_path": "/en" + path}

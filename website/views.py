@@ -1,5 +1,5 @@
 from django.shortcuts import render
-from .articles import ARTICLE_GROUPS
+
 
 def endometrial_biopsy(request):
     return render(request, "website/endometrial_biopsy.html")
@@ -22,7 +22,7 @@ def expertise(request):
     return render(request, "website/expertise.html")
 
 def patient_info(request):
-    return render(request, "website/patient_info.html", {"groups": ARTICLE_GROUPS})
+    return render(request, "website/patient_info.html")
 
 def contact(request):
     return render(request, "website/contact.html")

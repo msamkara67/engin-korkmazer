@@ -1,22 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Plasenta Previa ve Plasenta Perkreata | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Plasenta Previa ve Plasenta Perkreata | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Plasenta previa, plasenta percreta ve yapışık plasenta hakkında bilgi alın. Risk faktörleri, tanı, takip ve cerrahi tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "Plasenta previa, plasenta percreta ve yapışık plasenta hakkında bilgi alın. Risk faktörleri, tanı, takip ve cerrahi tedavi seçenekleri hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · PLASENTAL YAPIŞIKLIKLAR</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · PLASENTAL YAPIŞIKLIKLAR" %}</span>
 
-        <h1>Plasenta Previa – Percreta</h1>
+        <h1>{% localize_text "Plasenta Previa – Percreta" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Plasenta previa, plasentanın rahmin alt tarafına yerleşmesi;
-            plasenta percreta ise plasental dokunun rahim duvarına sıkıca
-            yapışması ile ortaya çıkan ciddi gebelik durumlarıdır.
+            {% localize_text "Plasenta previa, plasentanın rahmin alt tarafına yerleşmesi; plasenta percreta ise plasental dokunun rahim duvarına sıkıca yapışması ile ortaya çıkan ciddi gebelik durumlarıdır." %}
         </p>
     </div>
 </section>
@@ -27,153 +26,124 @@
 
         <article class="article-content">
 
-            <h2>Plasenta nedir?</h2>
+            <h2>{% localize_text "Plasenta nedir?" %}</h2>
 
             <p>
-                Plasenta, halk arasında bebeğin eşi de denilen ve rahim duvarına
-                tutunarak anneden kan ve besin maddelerini alarak göbek kordonu
-                vasıtasıyla bebeğe ileten bir yapıdır.
+                {% localize_text "Plasenta, halk arasında bebeğin eşi de denilen ve rahim duvarına tutunarak anneden kan ve besin maddelerini alarak göbek kordonu vasıtasıyla bebeğe ileten bir yapıdır." %}
             </p>
 
             <p>
-                Bu yapı rahim duvarına belirli bir sıkılıkta tutunmak zorunda olup
-                bunun fazlası olması da az olması da çeşitli problemlere yol
-                açmaktadır.
+                {% localize_text "Bu yapı rahim duvarına belirli bir sıkılıkta tutunmak zorunda olup bunun fazlası olması da az olması da çeşitli problemlere yol açmaktadır." %}
             </p>
 
 
-            <h2>Plasenta previa nedir?</h2>
+            <h2>{% localize_text "Plasenta previa nedir?" %}</h2>
 
             <p>
-                Plasenta Previa (aşağı yerleşimli plasenta), plasentanın rahmin
-                alt tarafına ve rahim ağzını kapatacak şekilde yerleşmesidir.
+                {% localize_text "Plasenta Previa (aşağı yerleşimli plasenta), plasentanın rahmin alt tarafına ve rahim ağzını kapatacak şekilde yerleşmesidir." %}
             </p>
 
 
-            <h2>Plasenta percreta nedir?</h2>
+            <h2>{% localize_text "Plasenta percreta nedir?" %}</h2>
 
             <p>
-                Plasenta percreta (rahim duvarına yapışık plasenta), plasental
-                dokunun rahim duvarına sıkıca yapışarak tıpkı bir tümör gibi
-                rahim duvarını sarması durumudur.
+                {% localize_text "Plasenta percreta (rahim duvarına yapışık plasenta), plasental dokunun rahim duvarına sıkıca yapışarak tıpkı bir tümör gibi rahim duvarını sarması durumudur." %}
             </p>
 
             <p>
-                Plasenta Percreta (Placenta Percreta – Yapışık Plasenta), giderek
-                daha sıklıkla görülmektedir.
+                {% localize_text "Plasenta Percreta (Placenta Percreta – Yapışık Plasenta), giderek daha sıklıkla görülmektedir." %}
             </p>
 
             <p>
-                Burada plasentanın rahim duvarını bir tümör gibi sarmasına bağlı
-                olarak hayatı tehdit edebilecek miktarlarda kanama olabilmektedir.
+                {% localize_text "Burada plasentanın rahim duvarını bir tümör gibi sarmasına bağlı olarak hayatı tehdit edebilecek miktarlarda kanama olabilmektedir." %}
             </p>
 
 
-            <h2>Plasental yapışıklığın dereceleri</h2>
+            <h2>{% localize_text "Plasental yapışıklığın dereceleri" %}</h2>
 
             <p>
-                Plasental yapışıklık bir spektrum olmakla birlikte daha hafif
-                formlarından daha ağır formlara gidebilen bir yelpazede
-                görülebilmektedir.
+                {% localize_text "Plasental yapışıklık bir spektrum olmakla birlikte daha hafif formlarından daha ağır formlara gidebilen bir yelpazede görülebilmektedir." %}
             </p>
 
             <p>
-                Plasentanın aşağı yerleşimli olduğu durumlarla birlikteliği
-                oldukça sıktır.
+                {% localize_text "Plasentanın aşağı yerleşimli olduğu durumlarla birlikteliği oldukça sıktır." %}
             </p>
 
 
-            <h2>Risk faktörleri</h2>
+            <h2>{% localize_text "Risk faktörleri" %}</h2>
 
             <p>
-                Daha önce rahim cerrahisi geçirmiş olmak
-                (sezaryen, myom ameliyatı, küretaj) temel risk faktörüdür.
+                {% localize_text "Daha önce rahim cerrahisi geçirmiş olmak (sezaryen, myom ameliyatı, küretaj) temel risk faktörüdür." %}
             </p>
 
 
-            <h2>Belirtileri nelerdir?</h2>
+            <h2>{% localize_text "Belirtileri nelerdir?" %}</h2>
 
             <p>
-                Çoğu zaman doğuma kadar bulgu vermemekle birlikte, gebelikte ve
-                doğumda hayatı tehdit edecek derecede kanamalara kadar giden bir
-                durumla da ortaya çıkabilir.
+                {% localize_text "Çoğu zaman doğuma kadar bulgu vermemekle birlikte, gebelikte ve doğumda hayatı tehdit edecek derecede kanamalara kadar giden bir durumla da ortaya çıkabilir." %}
             </p>
 
             <p>
-                Bunun dışında karın-kasık ağrısı ve vajinal akıntı gibi
-                semptomlarla da başvurabilir.
+                {% localize_text "Bunun dışında karın-kasık ağrısı ve vajinal akıntı gibi semptomlarla da başvurabilir." %}
             </p>
 
 
-            <h2>Tanı nasıl konulur?</h2>
+            <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
 
             <p>
-                Temel tanı yöntemi ultrason görüntülemesidir.
+                {% localize_text "Temel tanı yöntemi ultrason görüntülemesidir." %}
             </p>
 
             <p>
-                Ultrasonda plasenta-myometrium sınırının kaybolması,
-                plasentada lakünlerin olması, rahim duvarında düzensizliklerin
-                saptanması ve aşırı damarlanmanın görülmesi temel bulgulardır.
+                {% localize_text "Ultrasonda plasenta-myometrium sınırının kaybolması, plasentada lakünlerin olması, rahim duvarında düzensizliklerin saptanması ve aşırı damarlanmanın görülmesi temel bulgulardır." %}
             </p>
 
             <p>
-                Eski zamanlarda şüpheli durumlarda MR, sistoskopi gibi
-                görüntüleme yöntemleri de kullanılsa da günümüzde çok sınırlı
-                durumlar dışında kullanılmamaktadır.
+                {% localize_text "Eski zamanlarda şüpheli durumlarda MR, sistoskopi gibi görüntüleme yöntemleri de kullanılsa da günümüzde çok sınırlı durumlar dışında kullanılmamaktadır." %}
             </p>
 
 
-            <h2>Gebelik takibi ve doğum planlaması</h2>
+            <h2>{% localize_text "Gebelik takibi ve doğum planlaması" %}</h2>
 
             <p>
-                Yapışık plasentada gebelik takibinde özellikle sona doğru daha
-                yoğun takipler yapılmakta ve doğum 34-37 hafta aralığında olacak
-                şekilde öne çekilmektedir.
+                {% localize_text "Yapışık plasentada gebelik takibinde özellikle sona doğru daha yoğun takipler yapılmakta ve doğum 34-37 hafta aralığında olacak şekilde öne çekilmektedir." %}
             </p>
 
 
-            <h2>Cerrahi tedavi</h2>
+            <h2>{% localize_text "Cerrahi tedavi" %}</h2>
 
             <p>
-                Plasenta percreta tedavisinde rutin önerilen doğum yöntemi sezaryen
-                ve eş zamanlı olarak rahmin alınmasıdır.
+                {% localize_text "Plasenta percreta tedavisinde rutin önerilen doğum yöntemi sezaryen ve eş zamanlı olarak rahmin alınmasıdır." %}
             </p>
 
             <p>
-                Bu cerrahi ancak deneyimli merkezlerde, deneyimli ekipler
-                tarafından yapılmaktadır.
+                {% localize_text "Bu cerrahi ancak deneyimli merkezlerde, deneyimli ekipler tarafından yapılmaktadır." %}
             </p>
 
 
-            <h2>Rahim koruyucu cerrahi</h2>
+            <h2>{% localize_text "Rahim koruyucu cerrahi" %}</h2>
 
             <p>
-                Gelişen cerrahi teknik ile birlikte yapışık plasentada rahim
-                koruyucu cerrahi (segmenter rezeksiyon) mümkün hale gelmiştir.
+                {% localize_text "Gelişen cerrahi teknik ile birlikte yapışık plasentada rahim koruyucu cerrahi (segmenter rezeksiyon) mümkün hale gelmiştir." %}
             </p>
 
             <p>
-                Bu sayede rahim korunmakta, doğurganlık korunmakta ve cinsel
-                kimliğin önemli taşlarından biri olan adet döngüsü devam
-                edebilmektedir.
+                {% localize_text "Bu sayede rahim korunmakta, doğurganlık korunmakta ve cinsel kimliğin önemli taşlarından biri olan adet döngüsü devam edebilmektedir." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı, takip ve tedavi planı için kişisel tıbbi değerlendirme
-                    gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı, takip ve tedavi planı için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:placenta_preserving_surgery' %}">Yapışık Plasentada Rahim Koruyucu Cerrahi</a></li>
-                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                    <li><a href="{% url 'website:placenta_preserving_surgery' %}">{% localize_text "Yapışık Plasentada Rahim Koruyucu Cerrahi" %}</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">{% localize_text "Yüksek Riskli Gebelik Takibi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -182,25 +152,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Plasenta previa, plasenta percreta ve gebelik takibi hakkında
-                    kişisel değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Plasenta previa, plasenta percreta ve gebelik takibi hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Kadınlarda İdrar Kaçırma ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Kadınlarda İdrar Kaçırma ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Bursa'da kadınlarda idrar kaçırma, stres inkontinans, aşırı aktif mesane, tanı ve tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "Bursa'da kadınlarda idrar kaçırma, stres inkontinans, aşırı aktif mesane, tanı ve tedavi seçenekleri hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ÜROJİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ÜROJİNEKOLOJİ" %}</span>
 
-        <h1>Üriner İnkontinans (İdrar Kaçırma)</h1>
+        <h1>{% localize_text "Üriner İnkontinans (İdrar Kaçırma)" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            İdrar kaçırma, kadınlarda oldukça yaygın olmasına rağmen bir hastalık
-            olarak algılanmadığı için genellikle ihmal edilen bir durumdur.
+            {% localize_text "İdrar kaçırma, kadınlarda oldukça yaygın olmasına rağmen bir hastalık olarak algılanmadığı için genellikle ihmal edilen bir durumdur." %}
         </p>
     </div>
 </section>
@@ -26,116 +26,95 @@
 
         <article class="article-content">
 
-            <h2>İdrar kaçırma nedir?</h2>
+            <h2>{% localize_text "İdrar kaçırma nedir?" %}</h2>
 
             <p>
-                İdrar kaçırma, kadınlarda oldukça yaygın olmasına rağmen bir hastalık
-                olarak algılanmadığı için genellikle ihmal edilen bir durumdur.
-                Menopoz sonrası her iki kadından birinde idrar kaçırma ortaya
-                çıkmaktadır.
+                {% localize_text "İdrar kaçırma, kadınlarda oldukça yaygın olmasına rağmen bir hastalık olarak algılanmadığı için genellikle ihmal edilen bir durumdur. Menopoz sonrası her iki kadından birinde idrar kaçırma ortaya çıkmaktadır." %}
             </p>
 
             <p>
-                İdrar kaçırma doğal bir süreç değil, tedavi edilebilen bir hastalıktır.
+                {% localize_text "İdrar kaçırma doğal bir süreç değil, tedavi edilebilen bir hastalıktır." %}
             </p>
 
 
-            <h2>Yaşam kalitesine etkileri</h2>
+            <h2>{% localize_text "Yaşam kalitesine etkileri" %}</h2>
 
             <p>
-                İdrar kaçırma, hayat kalitesini düşürmekle birlikte, seksüel
-                disfonksiyon, tekrarlayan dermatit ve sosyal hayattan kopmaya bağlı
-                depresyona da sebep olabilmektedir.
+                {% localize_text "İdrar kaçırma, hayat kalitesini düşürmekle birlikte, seksüel disfonksiyon, tekrarlayan dermatit ve sosyal hayattan kopmaya bağlı depresyona da sebep olabilmektedir." %}
             </p>
 
             <p>
-                İdrar kaçırma bir kez ortaya çıktıktan sonra tedavi edilmezse
-                ilerleyici bir süreçtir.
+                {% localize_text "İdrar kaçırma bir kez ortaya çıktıktan sonra tedavi edilmezse ilerleyici bir süreçtir." %}
             </p>
 
 
-            <h2>İdrar kaçırma türleri</h2>
+            <h2>{% localize_text "İdrar kaçırma türleri" %}</h2>
 
             <p>
-                İdrar kaçırmanın pek çok çeşidi olmakla birlikte en sık görülen iki
-                tipi stres inkontinans ve aşırı aktif mesanedir.
+                {% localize_text "İdrar kaçırmanın pek çok çeşidi olmakla birlikte en sık görülen iki tipi stres inkontinans ve aşırı aktif mesanedir." %}
             </p>
 
 
-            <h2>Stres inkontinans</h2>
+            <h2>{% localize_text "Stres inkontinans" %}</h2>
 
             <p>
-                Stres inkontinansta temelde problem idrar torbasının yeterince güçlü
-                olmamasına bağlı olarak öksürme, hapşırma, hızlı yürüme, ağırlık
-                kaldırma gibi durumlarda ortaya çıkan idrar kaçırmadır.
+                {% localize_text "Stres inkontinansta temelde problem idrar torbasının yeterince güçlü olmamasına bağlı olarak öksürme, hapşırma, hızlı yürüme, ağırlık kaldırma gibi durumlarda ortaya çıkan idrar kaçırmadır." %}
             </p>
 
 
-            <h2>Aşırı aktif mesane</h2>
+            <h2>{% localize_text "Aşırı aktif mesane" %}</h2>
 
             <p>
-                Aşırı aktif mesanede ise temel problem mesane kas tabakasının normale
-                göre fazla çalışmasıdır.
+                {% localize_text "Aşırı aktif mesanede ise temel problem mesane kas tabakasının normale göre fazla çalışmasıdır." %}
             </p>
 
             <p>
-                Bu yüzden idrar torbasında çok az bir miktar idrar olmasına rağmen
-                kişi idrara sıkışır ve genelde tuvalete yetişememe durumu söz
-                konusudur.
+                {% localize_text "Bu yüzden idrar torbasında çok az bir miktar idrar olmasına rağmen kişi idrara sıkışır ve genelde tuvalete yetişememe durumu söz konusudur." %}
             </p>
 
 
-            <h2>Tanı ve değerlendirme</h2>
+            <h2>{% localize_text "Tanı ve değerlendirme" %}</h2>
 
             <p>
-                Değerlendirmede muayeneyle idrar torbasında sarkma ve anatomik
-                bozukluklar saptanabilir.
+                {% localize_text "Değerlendirmede muayeneyle idrar torbasında sarkma ve anatomik bozukluklar saptanabilir." %}
             </p>
 
             <p>
-                İdrar tetkiki ile idrar yolu enfeksiyonu varlığı değerlendirilir.
-                Ultrasonla, idrar torbası boynunun durumu, idrar torbası kaslarının
-                durumu ve idrar torbasına baskı yapan durumlar değerlendirilebilir.
+                {% localize_text "İdrar tetkiki ile idrar yolu enfeksiyonu varlığı değerlendirilir. Ultrasonla, idrar torbası boynunun durumu, idrar torbası kaslarının durumu ve idrar torbasına baskı yapan durumlar değerlendirilebilir." %}
             </p>
 
             <p>
-                İşeme testi, seçilmiş vakalarda gereklidir.
+                {% localize_text "İşeme testi, seçilmiş vakalarda gereklidir." %}
             </p>
 
 
-            <h2>Tedavi seçenekleri</h2>
+            <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
             <p>
-                Tedavide bireysel değerlendirme önemlidir. Öncelikli olarak idrar
-                kaçırmanın tipi tespit edilmeli, daha sonra beklentiler ve yaşam
-                kalitesine etkisi göz önünde bulundurularak tedavi yöntemi
-                seçilmelidir.
+                {% localize_text "Tedavide bireysel değerlendirme önemlidir. Öncelikli olarak idrar kaçırmanın tipi tespit edilmeli, daha sonra beklentiler ve yaşam kalitesine etkisi göz önünde bulundurularak tedavi yöntemi seçilmelidir." %}
             </p>
 
             <p>
-                Tedavide Kegel egzersizleri, lazer tedavileri, medikal tedavi ve
-                cerrahi yöntemler kullanılabilmektedir.
+                {% localize_text "Tedavide Kegel egzersizleri, lazer tedavileri, medikal tedavi ve cerrahi yöntemler kullanılabilmektedir." %}
             </p>
 
             <p>
-                Aşırı aktif mesanede medikal tedaviler öne çıkarken, stres
-                inkontinansta cerrahi bir adım daha öne çıkmaktadır.
+                {% localize_text "Aşırı aktif mesanede medikal tedaviler öne çıkarken, stres inkontinansta cerrahi bir adım daha öne çıkmaktadır." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:overactive_bladder' %}">Aşırı Aktif Mesane Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                    <li><a href="{% url 'website:overactive_bladder' %}">{% localize_text "Aşırı Aktif Mesane Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">{% localize_text "Ürojinekoloji ve Pelvik Taban Sorunları" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -144,25 +123,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    İdrar kaçırma tipi ve tedavi seçenekleri hakkında kişisel
-                    değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "İdrar kaçırma tipi ve tedavi seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

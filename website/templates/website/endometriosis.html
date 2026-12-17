@@ -1,22 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Endometriozis ve Çikolata Kisti Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Endometriozis ve Çikolata Kisti Tedavisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Endometriozis ve çikolata kisti hangi belirtilere neden olabilir? Tanı, tedavi seçenekleri ve laparoskopik cerrahi hakkında bilgi alın.{% endblock %}
+{% block meta_description %}{% localize_text "Endometriozis ve çikolata kisti hangi belirtilere neden olabilir? Tanı, tedavi seçenekleri ve laparoskopik cerrahi hakkında bilgi alın." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · JİNEKOLOJİ" %}</span>
 
-        <h1>Endometriosis (Çikolata Kisti)</h1>
+        <h1>{% localize_text "Endometriosis (Çikolata Kisti)" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Endometriosis, temelde rahim içinde bulunması gereken dokuların
-            (Endometrium) karın içine ve diğer organlara yayılarak burada yaptığı
-            lezyonlara verilen isimdir.
+            {% localize_text "Endometriosis, temelde rahim içinde bulunması gereken dokuların (Endometrium) karın içine ve diğer organlara yayılarak burada yaptığı lezyonlara verilen isimdir." %}
         </p>
     </div>
 </section>
@@ -27,117 +26,88 @@
 
         <article class="article-content">
 
-            <h2>Endometriosis nedir?</h2>
+            <h2>{% localize_text "Endometriosis nedir?" %}</h2>
 
             <p>
-                Endometriosis, temelde rahim içinde bulunması gereken dokuların
-                (Endometrium) karın içine ve diğer organlara yayılarak burada yaptığı
-                lezyonlara verilen isimdir.
+                {% localize_text "Endometriosis, temelde rahim içinde bulunması gereken dokuların (Endometrium) karın içine ve diğer organlara yayılarak burada yaptığı lezyonlara verilen isimdir." %}
             </p>
 
             <p>
-                Bu dokuların yumurtalığa yayılarak yumurtalıkta yaptığı kistik yapıya
-                ise Çikolata Kisti (Endometrioma) denilmektedir.
+                {% localize_text "Bu dokuların yumurtalığa yayılarak yumurtalıkta yaptığı kistik yapıya ise Çikolata Kisti (Endometrioma) denilmektedir." %}
             </p>
 
 
-            <h2>Risk faktörleri</h2>
+            <h2>{% localize_text "Risk faktörleri" %}</h2>
 
             <p>
-                Doğum çağındaki kadınların %10’unda Endometriosis mevcuttur.
-                Aile hikayesi, hiç doğum yapmamış olmak, erken yaşta adet görmeye
-                başlamak ve rahim şekil bozuklukları; Endometriosis riskini arttıran
-                faktörlerdir.
+                {% localize_text "Doğum çağındaki kadınların %10’unda Endometriosis mevcuttur. Aile hikayesi, hiç doğum yapmamış olmak, erken yaşta adet görmeye başlamak ve rahim şekil bozuklukları; Endometriosis riskini arttıran faktörlerdir." %}
             </p>
 
 
-            <h2>Hangi organları etkileyebilir?</h2>
+            <h2>{% localize_text "Hangi organları etkileyebilir?" %}</h2>
 
             <p>
-                Endometriozis, yayılım olarak vücudun herhangi bir bölgesine
-                yayılabilir. Bununla birlikte karın zarı, barsaklar ve idrar yolları
-                en sık yayıldığı alanlardandır.
+                {% localize_text "Endometriozis, yayılım olarak vücudun herhangi bir bölgesine yayılabilir. Bununla birlikte karın zarı, barsaklar ve idrar yolları en sık yayıldığı alanlardandır." %}
             </p>
 
             <p>
-                Yayılımla birlikte Endometriozis pek çok farklı semptomla karşımıza
-                çıkabilir. Barsak tutulumuna bağlı ağrılı dışkılama, idrar yolları
-                tutulumuna bağlı ağrılı idrar yapma ve idrardan kan gelmesi, karın
-                zarı tutulumuna bağlı uzun süreli kasık ağrısı, adet dönemlerinde
-                ağrı gibi semptomlara sebep olabilmekle birlikte en sık olarak
-                infertilite (çocuk sahibi olamama) ve kronik pelvik ağrı ile ortaya
-                çıkmaktadır.
+                {% localize_text "Yayılımla birlikte Endometriozis pek çok farklı semptomla karşımıza çıkabilir. Barsak tutulumuna bağlı ağrılı dışkılama, idrar yolları tutulumuna bağlı ağrılı idrar yapma ve idrardan kan gelmesi, karın zarı tutulumuna bağlı uzun süreli kasık ağrısı, adet dönemlerinde ağrı gibi semptomlara sebep olabilmekle birlikte en sık olarak infertilite (çocuk sahibi olamama) ve kronik pelvik ağrı ile ortaya çıkmaktadır." %}
             </p>
 
 
-            <h2>Tanı nasıl konulur?</h2>
+            <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
 
             <p>
-                Tanıda aile öyküsü ile birlikte yirmili yaşlarda ortaya çıkan ağrılı
-                adet görme uyarıcıdır. Pelvik muayenede özellikle nodülarite
-                hissedilmesi tanıyı destekler.
+                {% localize_text "Tanıda aile öyküsü ile birlikte yirmili yaşlarda ortaya çıkan ağrılı adet görme uyarıcıdır. Pelvik muayenede özellikle nodülarite hissedilmesi tanıyı destekler." %}
             </p>
 
             <p>
-                Ultrasonda özellikle yumurtalıklarda çikolata kisti görünümü tipiktir.
-                Bununla birlikte karın zarındaki ve barsak üzerindeki lezyonlar da
-                ultrasonla görülebilir.
+                {% localize_text "Ultrasonda özellikle yumurtalıklarda çikolata kisti görünümü tipiktir. Bununla birlikte karın zarındaki ve barsak üzerindeki lezyonlar da ultrasonla görülebilir." %}
             </p>
 
             <p>
-                MR değerlendirme ile karın içindeki lezyonlar ve dağılımları daha iyi
-                değerlendirilebilir.
+                {% localize_text "MR değerlendirme ile karın içindeki lezyonlar ve dağılımları daha iyi değerlendirilebilir." %}
             </p>
 
 
-            <h2>Tedavi seçenekleri</h2>
+            <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
             <p>
-                Endometriosiste tedavi seçenekleri bekleme, medikal tedavi ve
-                cerrahidir. Hastanın şikayetleri, hastalığın yaygınlığı ve hastanın
-                beklentilerine göre tedavi yöntemi belirlenir.
+                {% localize_text "Endometriosiste tedavi seçenekleri bekleme, medikal tedavi ve cerrahidir. Hastanın şikayetleri, hastalığın yaygınlığı ve hastanın beklentilerine göre tedavi yöntemi belirlenir." %}
             </p>
 
             <p>
-                Endometriosiste hastalığı ortadan kaldıran bir medikal tedavi yoktur.
-                Medikal tedavi hastalığı geçirmekten ziyade ağrı ve aşırı kanama gibi
-                semptomları baskılamak için kullanılır.
+                {% localize_text "Endometriosiste hastalığı ortadan kaldıran bir medikal tedavi yoktur. Medikal tedavi hastalığı geçirmekten ziyade ağrı ve aşırı kanama gibi semptomları baskılamak için kullanılır." %}
             </p>
 
             <p>
-                Yaygın hastalıkta, medikal tedaviye dirençli hastalıkta ya da belirli
-                boyutların üstündeki çikolata kistlerinde cerrahi tedavi ön plana
-                çıkmaktadır.
+                {% localize_text "Yaygın hastalıkta, medikal tedaviye dirençli hastalıkta ya da belirli boyutların üstündeki çikolata kistlerinde cerrahi tedavi ön plana çıkmaktadır." %}
             </p>
 
 
-            <h2>Laparoskopik cerrahi</h2>
+            <h2>{% localize_text "Laparoskopik cerrahi" %}</h2>
 
             <p>
-                Cerrahi tedavide özellikle laparoskopik (kapalı) yöntem sayesinde
-                iyileşme daha hızlı ve konforlu olmaktadır.
+                {% localize_text "Cerrahi tedavide özellikle laparoskopik (kapalı) yöntem sayesinde iyileşme daha hızlı ve konforlu olmaktadır." %}
             </p>
 
             <p>
-                Cerrahide temel amaç rahim ve yumurtalıkları koruyarak tüm lezyonların
-                çıkarılmasıdır. Cerrahide çoğunlukla karın zarı, barsaklar ve idrar
-                torbasına da müdahale gerekmektedir.
+                {% localize_text "Cerrahide temel amaç rahim ve yumurtalıkları koruyarak tüm lezyonların çıkarılmasıdır. Cerrahide çoğunlukla karın zarı, barsaklar ve idrar torbasına da müdahale gerekmektedir." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:ovarian_cysts' %}">Yumurtalık Kistleri ve Tedavi Seçenekleri</a></li>
-                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                    <li><a href="{% url 'website:ovarian_cysts' %}">{% localize_text "Yumurtalık Kistleri ve Tedavi Seçenekleri" %}</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">{% localize_text "İleri Laparoskopik Cerrahi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -146,25 +116,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Şikâyetleriniz ve tedavi seçenekleriniz hakkında kişisel
-                    değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Şikâyetleriniz ve tedavi seçenekleriniz hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

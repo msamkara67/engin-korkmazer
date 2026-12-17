@@ -1,13 +1,13 @@
 {% extends "website/base.html" %}
-{% load static %}
+{% load static language %}
 
 
 {% block title %}
-Bursa Nilüfer Kadın Doğum Uzmanı | Doç. Dr. Engin Korkmazer
+{% localize_text "Bursa Nilüfer Kadın Doğum Uzmanı | Doç. Dr. Engin Korkmazer" %}
 {% endblock %}
 
 {% block meta_description %}
-Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu bilgileri. Gebelik takibi, miyom ve jinekolojik cerrahi hakkında hasta bilgilendirme yazıları.
+{% localize_text "Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu bilgileri. Gebelik takibi, miyom ve jinekolojik cerrahi hakkında hasta bilgilendirme yazıları." %}
 {% endblock %}
 
 
@@ -19,82 +19,77 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
 
         <div class="medical-hero__content">
 
-            <h1 class="medical-hero__eyebrow">Bursa Nilüfer’de Kadın Hastalıkları ve Doğum Uzmanı</h1>
+            <h1 class="medical-hero__eyebrow">{% localize_text "Bursa Nilüfer’de Kadın Hastalıkları ve Doğum Uzmanı" %}</h1>
 
             <div class="hero-slider">
 
                 <div class="hero-slide active">
                     <h2>
-                        Kadın sağlığında
-                        <span>bilimsel ve kişiye özel</span>
-                        yaklaşım
+                        {% localize_text "Kadın sağlığında" %}
+                        <span>{% localize_text "bilimsel ve kişiye özel" %}</span>
+                        {% localize_text "yaklaşım" %}
                     </h2>
 
                     <p>
-                        Doç. Dr. Engin Korkmazer’in Nilüfer’deki muayenehanesinde gebelik takibi ve jinekolojik değerlendirme hakkında bilgi almak için
-                        <a href="{% url 'website:contact' %}">iletişim ve ulaşım bilgilerine</a> göz atabilirsiniz.
+                        {% localize_text "Doç. Dr. Engin Korkmazer’in Nilüfer’deki muayenehanesinde gebelik takibi ve jinekolojik değerlendirme hakkında bilgi almak için" %}
+                        <a href="{% url 'website:contact' %}">{% localize_text "iletişim ve ulaşım bilgilerine" %}</a> {% localize_text "göz atabilirsiniz." %}
                     </p>
                 </div>
 
                 <div class="hero-slide">
                     <h2>
-                        Kanser cerrahisinde
-                        <span>bilimsel değerlendirme</span>
-                        ve tedavi planlaması
+                        {% localize_text "Kanser cerrahisinde" %}
+                        <span>{% localize_text "bilimsel değerlendirme" %}</span>
+                        {% localize_text "ve tedavi planlaması" %}
                     </h2>
                     <p>
-                        Jinekolojik kanserlerde tanıdan cerrahiye ve tedavi sonrası
-                        takibe uzanan bütüncül bakım.
+                        {% localize_text "Jinekolojik kanserlerde tanıdan cerrahiye ve tedavi sonrası takibe uzanan bütüncül bakım." %}
                     </p>
                 </div>
 
                 <div class="hero-slide">
                     <h2>
-                        Laparoskopik
-                        <span>cerrahi ile</span>
-                        modern yaklaşım
+                        {% localize_text "Laparoskopik" %}
+                        <span>{% localize_text "cerrahi ile" %}</span>
+                        {% localize_text "modern yaklaşım" %}
                     </h2>
                     <p>
-                        Jinekolojik hastalıklarda kapalı ameliyat seçenekleri
-                        ve kişiye özel cerrahi değerlendirme.
+                        {% localize_text "Jinekolojik hastalıklarda kapalı ameliyat seçenekleri ve kişiye özel cerrahi değerlendirme." %}
                     </p>
                 </div>
 
                 <div class="hero-slide">
                     <h2>
-                        Yapışık plasenta
-                        <span>özel değerlendirme</span>
-                        ve takip
+                        {% localize_text "Yapışık plasenta" %}
+                        <span>{% localize_text "özel değerlendirme" %}</span>
+                        {% localize_text "ve takip" %}
                     </h2>
                     <p>
-                        Plasenta accreta–percreta olgularında gebelik takibi,
-                        doğum ve cerrahi tedavi planlaması.
+                        {% localize_text "Plasenta accreta–percreta olgularında gebelik takibi, doğum ve cerrahi tedavi planlaması." %}
                     </p>
                 </div>
 
                 <div class="hero-slide">
                     <h2>
-                        Jinekolojide
-                        <span>modern tanı ve tedavi</span>
-                        çözümleri
+                        {% localize_text "Jinekolojide" %}
+                        <span>{% localize_text "modern tanı ve tedavi" %}</span>
+                        {% localize_text "çözümleri" %}
                     </h2>
 
                     <p>
-                        Güncel tıbbi yaklaşımlar, ileri cerrahi yöntemler ve kişiye özel değerlendirme
-                        ile kadın sağlığının her döneminde kapsamlı bakım.
+                        {% localize_text "Güncel tıbbi yaklaşımlar, ileri cerrahi yöntemler ve kişiye özel değerlendirme ile kadın sağlığının her döneminde kapsamlı bakım." %}
                     </p>
                 </div>
 
                 <div class="hero-slide">
                     <h2>
-                        Gebelikten cerrahiye
-                        <span>güvenli ve bütüncül</span>
-                        takip
+                        {% localize_text "Gebelikten cerrahiye" %}
+                        <span>{% localize_text "güvenli ve bütüncül" %}</span>
+                        {% localize_text "takip" %}
                     </h2>
 
                     <p>
-                        Gebelik takibinden jinekolojik cerrahiye kadar her aşamada bilimsel,
-                        dikkatli ve kişiye özel bir yaklaşım.
+                        {% localize_text "Gebelik takibinden jinekolojik cerrahiye kadar her aşamada bilimsel, dikkatli ve kişiye özel bir yaklaşım." %}
                     </p>
                 </div>
 
@@ -103,12 +98,12 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
             </div>
 
             <div class="hero-slider-dots">
-                <button type="button" class="hero-dot active" data-slide="0" aria-label="Kadın sağlığı"></button>
-                <button type="button" class="hero-dot" data-slide="1" aria-label="Kanser cerrahisi"></button>
-                <button type="button" class="hero-dot" data-slide="2" aria-label="Laparoskopik cerrahi"></button>
-                <button type="button" class="hero-dot" data-slide="3" aria-label="Yapışık plasenta"></button>
-                <button type="button" class="hero-dot" data-slide="4" aria-label="Jinekolojide tanı ve tedavi"></button>
-                <button type="button" class="hero-dot" data-slide="5" aria-label="Gebelikten cerrahiye"></button>
+                <button type="button" class="hero-dot active" data-slide="0" aria-label="{% localize_text "Kadın sağlığı" %}"></button>
+                <button type="button" class="hero-dot" data-slide="1" aria-label="{% localize_text "Kanser cerrahisi" %}"></button>
+                <button type="button" class="hero-dot" data-slide="2" aria-label="{% localize_text "Laparoskopik cerrahi" %}"></button>
+                <button type="button" class="hero-dot" data-slide="3" aria-label="{% localize_text "Yapışık plasenta" %}"></button>
+                <button type="button" class="hero-dot" data-slide="4" aria-label="{% localize_text "Jinekolojide tanı ve tedavi" %}"></button>
+                <button type="button" class="hero-dot" data-slide="5" aria-label="{% localize_text "Gebelikten cerrahiye" %}"></button>
             </div>
 
             <div class="medical-hero__actions">
@@ -119,7 +114,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     href="tel:+905449128662"
                     class="medical-btn medical-btn--blue"
                  data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
 
                 <a
@@ -128,7 +123,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     rel="noopener noreferrer"
                     class="medical-btn medical-btn--whatsapp"
                 >
-                    WhatsApp ile Randevu
+                    {% localize_text "WhatsApp ile Randevu" %}
                 </a>
 
                 <a
@@ -138,7 +133,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     class="medical-btn medical-btn--reviews"
                 >
                     <i class="fa-solid fa-star"></i>
-                    Hasta Yorumları
+                    {% localize_text "Hasta Yorumları" %}
                 </a>
 
             </div>
@@ -150,7 +145,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
             <div class="medical-hero__photo">
                 <img
                     src="{% static 'website/images/engin-korkmazer.jpg' %}"
-                    alt="Doç. Dr. Engin Korkmazer"
+                    alt="{% localize_text "Doç. Dr. Engin Korkmazer" %}"
                 >
             </div>
 
@@ -175,8 +170,8 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 </div>
 
                 <div class="service-strip__content">
-                    <h3>Kanser Cerrahisi</h3>
-                    <p>Jinekolojik kanserlerde (rahim, yumurtalık, rahim ağzı, vulva) ileri cerrahi yaklaşım</p>
+                    <h3>{% localize_text "Kanser Cerrahisi" %}</h3>
+                    <p>{% localize_text "Jinekolojik kanserlerde (rahim, yumurtalık, rahim ağzı, vulva) ileri cerrahi yaklaşım" %}</p>
                 </div>
 
             </a>
@@ -190,8 +185,8 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 </div>
 
                 <div class="service-strip__content">
-                    <h3>Laparoskopik Cerrahi</h3>
-                    <p>Kapalı cerrahide modern ve ileri yöntemler</p>
+                    <h3>{% localize_text "Laparoskopik Cerrahi" %}</h3>
+                    <p>{% localize_text "Kapalı cerrahide modern ve ileri yöntemler" %}</p>
                 </div>
 
             </a>
@@ -205,8 +200,8 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 </div>
 
                 <div class="service-strip__content">
-                    <h3>Plasenta Yapışıklığı</h3>
-                    <p>Plasenta accreta–percreta için özel takip ve cerrahi planlama (rahim koruyucu cerrahi)</p>
+                    <h3>{% localize_text "Plasenta Yapışıklığı" %}</h3>
+                    <p>{% localize_text "Plasenta accreta–percreta için özel takip ve cerrahi planlama (rahim koruyucu cerrahi)" %}</p>
                 </div>
 
             </a>
@@ -220,8 +215,8 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 </div>
 
                 <div class="service-strip__content">
-                    <h3>Miyom</h3>
-                    <p>Miyomlarda tanı ve kişiye özel tedavi seçenekleri</p>
+                    <h3>{% localize_text "Miyom" %}</h3>
+                    <p>{% localize_text "Miyomlarda tanı ve kişiye özel tedavi seçenekleri" %}</p>
                 </div>
 
             </a>
@@ -235,8 +230,8 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 </div>
 
                 <div class="service-strip__content">
-                    <h3>Çikolata Kisti</h3>
-                    <p>Endometriozis ve çikolata kistinde güncel tedavi yaklaşımları</p>
+                    <h3>{% localize_text "Çikolata Kisti" %}</h3>
+                    <p>{% localize_text "Endometriozis ve çikolata kistinde güncel tedavi yaklaşımları" %}</p>
                 </div>
 
             </a>
@@ -252,11 +247,10 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
     <div class="container">
 
         <div class="section-heading">
-            <span>Doktor Anlatıyor</span>
-            <h2>Kısa videolarla sağlık konuları</h2>
+            <span>{% localize_text "Doktor Anlatıyor" %}</span>
+            <h2>{% localize_text "Kısa videolarla sağlık konuları" %}</h2>
             <p>
-                Doç. Dr. Engin Korkmazer'in kadın sağlığı,
-                cerrahi ve gebelik konularındaki kısa anlatımları.
+                {% localize_text "Doç. Dr. Engin Korkmazer'in kadın sağlığı, cerrahi ve gebelik konularındaki kısa anlatımları." %}
             </p>
         </div>
 
@@ -280,7 +274,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                         <img
                             id="main-video-image"
                             src="https://img.youtube.com/vi/Wdqhq9UZ5QM/hqdefault.jpg"
-                            alt="Doç. Dr. Engin Korkmazer video"
+                            alt="{% localize_text "Doç. Dr. Engin Korkmazer video" %}"
                         >
 
                         <span class="video-play-button">
@@ -290,11 +284,11 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                         <div class="video-overlay">
 
                             <span id="main-video-category">
-                                JİNEKOLOJİK ONKOLOJİ
+                                {% localize_text "JİNEKOLOJİK ONKOLOJİ" %}
                             </span>
 
                             <strong id="main-video-title">
-                                Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı
+                                {% localize_text "Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı" %}
                             </strong>
 
                         </div>
@@ -311,33 +305,33 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                 <button class="side-video-card active" type="button"
                     data-video-id="Wdqhq9UZ5QM"
                     data-category="JİNEKOLOJİK ONKOLOJİ"
-                    data-title="Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı">
+                    data-title="{% localize_text "Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı" %}">
                     <img src="https://img.youtube.com/vi/Wdqhq9UZ5QM/hqdefault.jpg" alt="" loading="lazy">
                     <div class="side-video-content">
-                        <span>JİNEKOLOJİK ONKOLOJİ</span>
-                        <strong>Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı</strong>
+                        <span>{% localize_text "JİNEKOLOJİK ONKOLOJİ" %}</span>
+                        <strong>{% localize_text "Eylül 2026 — Jinekolojik Kanserler Farkındalık Ayı" %}</strong>
                     </div>
                 </button>
 
                 <button class="side-video-card" type="button"
                     data-video-id="cbzwvtSGDRo"
                     data-category="VİDEOLAR"
-                    data-title="Kadın Kanserleri Hakkında">
+                    data-title="{% localize_text "Kadın Kanserleri Hakkında" %}">
                     <img src="https://img.youtube.com/vi/cbzwvtSGDRo/hqdefault.jpg" alt="" loading="lazy">
                     <div class="side-video-content">
-                        <span>VİDEOLAR</span>
-                        <strong>Kadın Kanserleri Hakkında</strong>
+                        <span>{% localize_text "VİDEOLAR" %}</span>
+                        <strong>{% localize_text "Kadın Kanserleri Hakkında" %}</strong>
                     </div>
                 </button>
 
                 <button class="side-video-card" type="button"
                     data-video-id="ActFl2yGE38"
                     data-category="JİNEKOLOJİ"
-                    data-title="Çikolata Kisti ve Kapalı Ameliyat">
+                    data-title="{% localize_text "Çikolata Kisti ve Kapalı Ameliyat" %}">
                     <img src="https://img.youtube.com/vi/ActFl2yGE38/hqdefault.jpg" alt="" loading="lazy">
                     <div class="side-video-content">
-                        <span>JİNEKOLOJİ</span>
-                        <strong>Çikolata Kisti ve Kapalı Ameliyat</strong>
+                        <span>{% localize_text "JİNEKOLOJİ" %}</span>
+                        <strong>{% localize_text "Çikolata Kisti ve Kapalı Ameliyat" %}</strong>
                     </div>
                 </button>
 
@@ -346,7 +340,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     type="button"
                     data-video-id="AS64zxLgn40"
                     data-category="LAPAROSKOPİK CERRAHİ"
-                    data-title="Laparoskopik cerrahi uygulamaları"
+                    data-title="{% localize_text "Laparoskopik cerrahi uygulamaları" %}"
                 >
 
                     <img
@@ -357,11 +351,11 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     <div class="side-video-content">
 
                         <span>
-                            LAPAROSKOPİK CERRAHİ
+                            {% localize_text "LAPAROSKOPİK CERRAHİ" %}
                         </span>
 
                         <strong>
-                            Laparoskopik cerrahi uygulamaları
+                            {% localize_text "Laparoskopik cerrahi uygulamaları" %}
                         </strong>
 
                     </div>
@@ -374,7 +368,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     type="button"
                     data-video-id="b0lQO8aWqHU"
                     data-category="KADIN SAĞLIĞI"
-                    data-title="Kadın sağlığında güncel yaklaşımlar"
+                    data-title="{% localize_text "Kadın sağlığında güncel yaklaşımlar" %}"
                 >
 
                     <img
@@ -385,11 +379,11 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     <div class="side-video-content">
 
                         <span>
-                            KADIN SAĞLIĞI
+                            {% localize_text "KADIN SAĞLIĞI" %}
                         </span>
 
                         <strong>
-                            Kadın sağlığında güncel yaklaşımlar
+                            {% localize_text "Kadın sağlığında güncel yaklaşımlar" %}
                         </strong>
 
                     </div>
@@ -402,7 +396,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     type="button"
                     data-video-id="7Yti_V0w7M4"
                     data-category="JİNEKOLOJİ"
-                    data-title="Jinekolojik hastalıklarda değerlendirme"
+                    data-title="{% localize_text "Jinekolojik hastalıklarda değerlendirme" %}"
                 >
 
                     <img
@@ -413,11 +407,11 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     <div class="side-video-content">
 
                         <span>
-                            JİNEKOLOJİ
+                            {% localize_text "JİNEKOLOJİ" %}
                         </span>
 
                         <strong>
-                            Jinekolojik hastalıklarda değerlendirme
+                            {% localize_text "Jinekolojik hastalıklarda değerlendirme" %}
                         </strong>
 
                     </div>
@@ -430,7 +424,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     type="button"
                     data-video-id="1kChxDgmKq8"
                     data-category="GEBELİK"
-                    data-title="Gebelik sürecinde dikkat edilmesi gerekenler"
+                    data-title="{% localize_text "Gebelik sürecinde dikkat edilmesi gerekenler" %}"
                 >
 
                     <img
@@ -441,11 +435,11 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
                     <div class="side-video-content">
 
                         <span>
-                            GEBELİK
+                            {% localize_text "GEBELİK" %}
                         </span>
 
                         <strong>
-                            Gebelik sürecinde dikkat edilmesi gerekenler
+                            {% localize_text "Gebelik sürecinde dikkat edilmesi gerekenler" %}
                         </strong>
 
                     </div>
@@ -464,7 +458,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
             <button
                 type="button"
                 id="video-prev-group"
-                aria-label="Önceki videolar"
+                aria-label="{% localize_text "Önceki videolar" %}"
             >
                 ←
             </button>
@@ -476,7 +470,7 @@ Bursa Nilüfer’de Doç. Dr. Engin Korkmazer’in muayenehane adresi ve randevu
             <button
                 type="button"
                 id="video-next-group"
-                aria-label="Sonraki videolar"
+                aria-label="{% localize_text "Sonraki videolar" %}"
             >
                 →
             </button>

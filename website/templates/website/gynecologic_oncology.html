@@ -1,22 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Jinekolojik Onkoloji ve Kanser Cerrahisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Jinekolojik Onkoloji ve Kanser Cerrahisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Jinekolojik onkoloji hangi hastalıklarla ilgilenir? Rahim, rahim ağzı, yumurtalık ve vulva kanserlerinde değerlendirme ve tedavi seçenekleri.{% endblock %}
+{% block meta_description %}{% localize_text "Jinekolojik onkoloji hangi hastalıklarla ilgilenir? Rahim, rahim ağzı, yumurtalık ve vulva kanserlerinde değerlendirme ve tedavi seçenekleri." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">UZMANLIK ALANI · JİNEKOLOJİK ONKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "UZMANLIK ALANI · JİNEKOLOJİK ONKOLOJİ" %}</span>
 
-        <h1>Jinekolojik Onkoloji</h1>
+        <h1>{% localize_text "Jinekolojik Onkoloji" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Jinekolojik onkoloji; kadın üreme sistemini etkileyen kanserlerin
-            tanı, değerlendirme, cerrahi tedavi ve takip süreçleriyle ilgilenen
-            özel bir çalışma alanıdır.
+            {% localize_text "Jinekolojik onkoloji; kadın üreme sistemini etkileyen kanserlerin tanı, değerlendirme, cerrahi tedavi ve takip süreçleriyle ilgilenen özel bir çalışma alanıdır." %}
         </p>
     </div>
 </section>
@@ -29,112 +28,94 @@
 
             <article class="article-content">
 
-                <h2>Jinekolojik onkoloji nedir?</h2>
+                <h2>{% localize_text "Jinekolojik onkoloji nedir?" %}</h2>
 
                 <p>
-                    Jinekolojik onkoloji; rahim, yumurtalık, rahim ağzı ve
-                    kadın genital sisteminin diğer bölgelerinde gelişebilen
-                    kanserlerin değerlendirilmesi ve tedavisiyle ilgilenir.
+                    {% localize_text "Jinekolojik onkoloji; rahim, yumurtalık, rahim ağzı ve kadın genital sisteminin diğer bölgelerinde gelişebilen kanserlerin değerlendirilmesi ve tedavisiyle ilgilenir." %}
                 </p>
 
                 <p>
-                    Tedavi planı hastalığın türü, evresi, hastanın yaşı,
-                    genel sağlık durumu ve diğer klinik özellikler birlikte
-                    değerlendirilerek oluşturulur.
+                    {% localize_text "Tedavi planı hastalığın türü, evresi, hastanın yaşı, genel sağlık durumu ve diğer klinik özellikler birlikte değerlendirilerek oluşturulur." %}
                 </p>
 
 
-                <h2>Hangi hastalıklarla ilgilenir?</h2>
+                <h2>{% localize_text "Hangi hastalıklarla ilgilenir?" %}</h2>
 
                 <ul>
-                    <li>Rahim kanseri</li>
-                    <li>Yumurtalık kanseri</li>
-                    <li>Rahim ağzı kanseri</li>
-                    <li>Vulva kanserleri</li>
-                    <li>Vajinal kanserler</li>
-                    <li>Jinekolojik kanser şüphesi bulunan kitleler</li>
+                    <li>{% localize_text "Rahim kanseri" %}</li>
+                    <li>{% localize_text "Yumurtalık kanseri" %}</li>
+                    <li>{% localize_text "Rahim ağzı kanseri" %}</li>
+                    <li>{% localize_text "Vulva kanserleri" %}</li>
+                    <li>{% localize_text "Vajinal kanserler" %}</li>
+                    <li>{% localize_text "Jinekolojik kanser şüphesi bulunan kitleler" %}</li>
                 </ul>
 
 
-                <h2>Rahim kanseri</h2>
+                <h2>{% localize_text "Rahim kanseri" %}</h2>
 
                 <p>
-                    Rahim kanseri özellikle menopoz sonrası dönemde görülebilen
-                    jinekolojik kanserlerden biridir. Anormal vajinal kanama
-                    önemli belirtilerden biri olabilir.
+                    {% localize_text "Rahim kanseri özellikle menopoz sonrası dönemde görülebilen jinekolojik kanserlerden biridir. Anormal vajinal kanama önemli belirtilerden biri olabilir." %}
                 </p>
 
                 <p>
-                    Erken tanı edilen uygun hastalarda cerrahi tedavi önemli
-                    bir tedavi seçeneğidir.
+                    {% localize_text "Erken tanı edilen uygun hastalarda cerrahi tedavi önemli bir tedavi seçeneğidir." %}
                 </p>
 
 
-                <h2>Yumurtalık kanseri</h2>
+                <h2>{% localize_text "Yumurtalık kanseri" %}</h2>
 
                 <p>
-                    Yumurtalık kanseri erken dönemde belirgin şikâyet
-                    oluşturmayabilir. Karında şişkinlik, dolgunluk, ağrı veya
-                    iştahsızlık gibi yakınmalar görülebilir.
+                    {% localize_text "Yumurtalık kanseri erken dönemde belirgin şikâyet oluşturmayabilir. Karında şişkinlik, dolgunluk, ağrı veya iştahsızlık gibi yakınmalar görülebilir." %}
                 </p>
 
                 <p>
-                    Cerrahi planlama hastalığın yaygınlığı ve hastanın klinik
-                    durumu dikkate alınarak yapılır.
+                    {% localize_text "Cerrahi planlama hastalığın yaygınlığı ve hastanın klinik durumu dikkate alınarak yapılır." %}
                 </p>
 
 
-                <h2>Rahim ağzı kanseri</h2>
+                <h2>{% localize_text "Rahim ağzı kanseri" %}</h2>
 
                 <p>
-                    Rahim ağzı kanseri düzenli tarama programlarıyla erken
-                    dönemde tespit edilebilen hastalıklardan biridir.
+                    {% localize_text "Rahim ağzı kanseri düzenli tarama programlarıyla erken dönemde tespit edilebilen hastalıklardan biridir." %}
                 </p>
 
                 <p>
-                    Tedavi hastalığın evresine göre cerrahi veya diğer onkolojik
-                    tedavi yöntemlerini içerebilir.
+                    {% localize_text "Tedavi hastalığın evresine göre cerrahi veya diğer onkolojik tedavi yöntemlerini içerebilir." %}
                 </p>
 
 
-                <h2>Cerrahi tedavi</h2>
+                <h2>{% localize_text "Cerrahi tedavi" %}</h2>
 
                 <p>
-                    Jinekolojik kanser cerrahisinin kapsamı hastalığın türüne ve
-                    yaygınlığına göre değişir. Uygun hastalarda minimal invaziv
-                    cerrahi yöntemler değerlendirilebilir.
+                    {% localize_text "Jinekolojik kanser cerrahisinin kapsamı hastalığın türüne ve yaygınlığına göre değişir. Uygun hastalarda minimal invaziv cerrahi yöntemler değerlendirilebilir." %}
                 </p>
 
                 <p>
-                    Cerrahi yaklaşımın amacı hastalığın güvenli şekilde tedavi
-                    edilmesi ve gerekli evreleme işlemlerinin gerçekleştirilmesidir.
+                    {% localize_text "Cerrahi yaklaşımın amacı hastalığın güvenli şekilde tedavi edilmesi ve gerekli evreleme işlemlerinin gerçekleştirilmesidir." %}
                 </p>
 
 
-                <h2>Takip süreci</h2>
+                <h2>{% localize_text "Takip süreci" %}</h2>
 
                 <p>
-                    Tedavi sonrasında hastalar belirli aralıklarla kontrol edilir.
-                    Takip sıklığı ve yapılacak değerlendirmeler hastalığın türüne,
-                    evresine ve uygulanan tedaviye göre belirlenir.
+                    {% localize_text "Tedavi sonrasında hastalar belirli aralıklarla kontrol edilir. Takip sıklığı ve yapılacak değerlendirmeler hastalığın türüne, evresine ve uygulanan tedaviye göre belirlenir." %}
                 </p>
 
 
                 <div class="article-note">
-                    <strong>Bilgilendirme Notu</strong>
+                    <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                     <p>
-                        Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                        Tanı ve tedavi planı için kişisel tıbbi değerlendirme gereklidir.
+                        {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi planı için kişisel tıbbi değerlendirme gereklidir." %}
                     </p>
                 </div>
 
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:ovarian_cancer' %}">Yumurtalık Kanseri Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:endometrium_cancer' %}">Rahim Kanseri (Endometrium Kanseri)</a></li>
-                    <li><a href="{% url 'website:cervical_cancer' %}">Rahim Ağzı Kanseri Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:vulvar_cancer' %}">Vulva Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:ovarian_cancer' %}">{% localize_text "Yumurtalık Kanseri Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:endometrium_cancer' %}">{% localize_text "Rahim Kanseri (Endometrium Kanseri)" %}</a></li>
+                    <li><a href="{% url 'website:cervical_cancer' %}">{% localize_text "Rahim Ağzı Kanseri Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:vulvar_cancer' %}">{% localize_text "Vulva Kanseri Belirtileri ve Tedavisi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -143,25 +124,24 @@
             <aside class="article-sidebar">
 
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                    <h3>Onkolojik değerlendirme için randevu</h3>
+                    <h3>{% localize_text "Onkolojik değerlendirme için randevu" %}</h3>
 
                     <p>
-                        Jinekolojik onkoloji alanında kişisel değerlendirme için
-                        randevu oluşturabilirsiniz.
+                        {% localize_text "Jinekolojik onkoloji alanında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                     </p>
 
                     <a href="tel:+905449128662"
                        class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                        Randevu Al
+                        {% localize_text "Randevu Al" %}
                     </a>
                 {% include "website/appointment_address.html" %}
                 </div>
 
                 <a href="{% url 'website:expertise' %}"
                    class="article-back-link">
-                    ← Tüm Uzmanlık Alanları
+                    {% localize_text "← Tüm Uzmanlık Alanları" %}
                 </a>
 
             </aside>

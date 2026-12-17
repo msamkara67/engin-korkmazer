@@ -1,56 +1,57 @@
 {% extends "website/base.html" %}
-{% block title %}Laparoskopik Sakrokolpopeksi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Rahim sarkması tedavisinde laparoskopik sakrokolpopeksi ve ameliyat sonrası takip hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "Laparoskopik Sakrokolpopeksi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Rahim sarkması tedavisinde laparoskopik sakrokolpopeksi ve ameliyat sonrası takip hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">ÜROJİNEKOLOJİ</span>
-        <h1>Rahim Sarkması Tedavisinde Laparoskopik Sakrokolpopeksi</h1>
+        <span class="section-label">{% localize_text "ÜROJİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Rahim Sarkması Tedavisinde Laparoskopik Sakrokolpopeksi" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Cerrahi yöntem ve ameliyat sonrası takip hakkında bilgilendirme.</p>
+        <p>{% localize_text "Cerrahi yöntem ve ameliyat sonrası takip hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <p>Rahim ve vajinanın bulunduğu bölgedeki organların zamanla aşağı doğru sarkması, kadınlarda sık karşılaşılan bir problemdir. Bu duruma genel olarak pelvik organ sarkması adı verilir.</p>
-                <p>Özellikle doğumlar, yaşın ilerlemesi, menopoz, fazla kilo, kronik kabızlık veya uzun süreli ağır kaldırma gibi durumlar pelvik bölgedeki destek dokularının zayıflamasına neden olabilir.</p>
-                <p>Sarkma ileri düzeye geldiğinde vajinada aşağı doğru bir dolgunluk veya ele gelen bir kitle hissi, idrar kaçırma veya idrar yapmada güçlük, kabızlık ve cinsel ilişkide rahatsızlık gibi şikâyetlere yol açabilir.</p>
-                <h2>Laparoskopik sakrokolpopeksi nedir?</h2>
-                <p>Laparoskopik sakrokolpopeksi, özellikle belirgin vajinal sarkması olan kadınlarda uygulanan bir ameliyat yöntemidir.</p>
-                <p>Ameliyatta karında büyük bir kesi yapmak yerine birkaç küçük kesiden kamera ve özel cerrahi aletler kullanılır. Vajinanın sarkan bölümü yukarı doğru kaldırılır ve özel bir cerrahi materyal (mesh) kullanılarak pelvisin güçlü bir bölümüne, genellikle kuyruk sokumu bölgesindeki kemiğin ön tarafına asılır.</p>
-                <p>Böylece vajina tekrar olması gereken konuma getirilir ve desteklenir.</p>
-                <h2>Ameliyatın avantajları nelerdir?</h2>
-                <p>Laparoskopik yöntemde büyük bir karın kesisi yerine küçük kesiler kullanıldığı için genellikle;</p>
+                <p>{% localize_text "Rahim ve vajinanın bulunduğu bölgedeki organların zamanla aşağı doğru sarkması, kadınlarda sık karşılaşılan bir problemdir. Bu duruma genel olarak pelvik organ sarkması adı verilir." %}</p>
+                <p>{% localize_text "Özellikle doğumlar, yaşın ilerlemesi, menopoz, fazla kilo, kronik kabızlık veya uzun süreli ağır kaldırma gibi durumlar pelvik bölgedeki destek dokularının zayıflamasına neden olabilir." %}</p>
+                <p>{% localize_text "Sarkma ileri düzeye geldiğinde vajinada aşağı doğru bir dolgunluk veya ele gelen bir kitle hissi, idrar kaçırma veya idrar yapmada güçlük, kabızlık ve cinsel ilişkide rahatsızlık gibi şikâyetlere yol açabilir." %}</p>
+                <h2>{% localize_text "Laparoskopik sakrokolpopeksi nedir?" %}</h2>
+                <p>{% localize_text "Laparoskopik sakrokolpopeksi, özellikle belirgin vajinal sarkması olan kadınlarda uygulanan bir ameliyat yöntemidir." %}</p>
+                <p>{% localize_text "Ameliyatta karında büyük bir kesi yapmak yerine birkaç küçük kesiden kamera ve özel cerrahi aletler kullanılır. Vajinanın sarkan bölümü yukarı doğru kaldırılır ve özel bir cerrahi materyal (mesh) kullanılarak pelvisin güçlü bir bölümüne, genellikle kuyruk sokumu bölgesindeki kemiğin ön tarafına asılır." %}</p>
+                <p>{% localize_text "Böylece vajina tekrar olması gereken konuma getirilir ve desteklenir." %}</p>
+                <h2>{% localize_text "Ameliyatın avantajları nelerdir?" %}</h2>
+                <p>{% localize_text "Laparoskopik yöntemde büyük bir karın kesisi yerine küçük kesiler kullanıldığı için genellikle;" %}</p>
                 <ul>
-                    <li>Daha küçük ameliyat kesileri,</li>
-                    <li>Daha az ameliyat sonrası ağrı,</li>
-                    <li>Daha hızlı günlük yaşama dönüş,</li>
-                    <li>Daha kısa hastanede kalış süresi,</li>
-                    <li>Daha az yara problemi</li>
+                    <li>{% localize_text "Daha küçük ameliyat kesileri," %}</li>
+                    <li>{% localize_text "Daha az ameliyat sonrası ağrı," %}</li>
+                    <li>{% localize_text "Daha hızlı günlük yaşama dönüş," %}</li>
+                    <li>{% localize_text "Daha kısa hastanede kalış süresi," %}</li>
+                    <li>{% localize_text "Daha az yara problemi" %}</li>
                 </ul>
-                <p>gibi avantajlar sağlar.</p>
-                <h2>Ameliyattan sonra nelere dikkat edilir?</h2>
-                <p>İyileşme döneminde ağır kaldırmamak, uzun süreli öksürük ve kabızlıktan kaçınmak, güçlendirici egzersizleri yapmak ve doktorun önerilerine uymak önemlidir. Cinsel ilişkiye ve normal fiziksel aktivitelere ne zaman başlanacağı, ameliyatın iyileşme durumuna göre doktor tarafından belirlenir.</p>
-                <p>Laparoskopik sakrokolpopeksinin en önemli avantajı minimal invaziv bir cerrahi olmasının yanında vajinal anatominin en iyi korunduğu, vajinal derinliğin en fazla olduğu ve nüks (sarkmanın tekrar etme olasılığının) riskinin en az olduğu ameliyat çeşididir.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <p>{% localize_text "gibi avantajlar sağlar." %}</p>
+                <h2>{% localize_text "Ameliyattan sonra nelere dikkat edilir?" %}</h2>
+                <p>{% localize_text "İyileşme döneminde ağır kaldırmamak, uzun süreli öksürük ve kabızlıktan kaçınmak, güçlendirici egzersizleri yapmak ve doktorun önerilerine uymak önemlidir. Cinsel ilişkiye ve normal fiziksel aktivitelere ne zaman başlanacağı, ameliyatın iyileşme durumuna göre doktor tarafından belirlenir." %}</p>
+                <p>{% localize_text "Laparoskopik sakrokolpopeksinin en önemli avantajı minimal invaziv bir cerrahi olmasının yanında vajinal anatominin en iyi korunduğu, vajinal derinliğin en fazla olduğu ve nüks (sarkmanın tekrar etme olasılığının) riskinin en az olduğu ameliyat çeşididir." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:uterine_prolapse' %}">Rahim Sarkması Belirtileri ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                    <li><a href="{% url 'website:uterine_prolapse' %}">{% localize_text "Rahim Sarkması Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">{% localize_text "Ürojinekoloji ve Pelvik Taban Sorunları" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
-                    <h3>Değerlendirme için randevu</h3>
-                    <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                    <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                    <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:uterine_prolapse' %}" class="article-back-link">← Rahim Sarkması</a>
+                <a href="{% url 'website:uterine_prolapse' %}" class="article-back-link">{% localize_text "← Rahim Sarkması" %}</a>
             </aside>
         </div>
     </div>

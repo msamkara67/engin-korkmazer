@@ -1,61 +1,62 @@
 {% extends "website/base.html" %}
-{% block title %}Yapışık Plasentada Rahim Koruyucu Cerrahi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Plasenta perkreata (yapışık plasenta) ve rahim koruyucu cerrahi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
+{% load language %}
+{% block title %}{% localize_text "Yapışık Plasentada Rahim Koruyucu Cerrahi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Plasenta perkreata (yapışık plasenta) ve rahim koruyucu cerrahi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">PLASENTAL YAPIŞIKLIKLAR</span>
-        <h1>Plasenta Perkreata (Yapışık Plasenta) ve Rahim Koruyucu Cerrahi</h1>
+        <span class="section-label">{% localize_text "PLASENTAL YAPIŞIKLIKLAR" %}</span>
+        <h1>{% localize_text "Plasenta Perkreata (Yapışık Plasenta) ve Rahim Koruyucu Cerrahi" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Rahim koruyucu cerrahi ve gebelik takibi hakkında bilgilendirme.</p>
+        <p>{% localize_text "Rahim koruyucu cerrahi ve gebelik takibi hakkında bilgilendirme." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <p>Gebelik sırasında bebeğin eşi olarak bilinen <strong>plasenta</strong>, bebeğin anne karnında beslenmesini ve oksijen almasını sağlar. Normalde doğumdan sonra plasenta rahim duvarından ayrılarak dışarı çıkar.</p>
-                <p>Bazı gebeliklerde ise plasenta rahim duvarına normalden çok daha fazla yapışabilir ve rahim kasının içine, hatta rahmin dış yüzeyine kadar ilerleyebilir. Bu durum <strong>plasenta akreta spektrumu</strong> olarak adlandırılır. Plasentanın rahim duvarının en derin tabakalarına kadar ilerlemesine ise <strong>plasenta perkreata</strong> (yapışık plasenta) denir.</p>
+                <p>{% localize_text "Gebelik sırasında bebeğin eşi olarak bilinen" %} <strong>{% localize_text "plasenta" %}</strong>{% localize_text ", bebeğin anne karnında beslenmesini ve oksijen almasını sağlar. Normalde doğumdan sonra plasenta rahim duvarından ayrılarak dışarı çıkar." %}</p>
+                <p>{% localize_text "Bazı gebeliklerde ise plasenta rahim duvarına normalden çok daha fazla yapışabilir ve rahim kasının içine, hatta rahmin dış yüzeyine kadar ilerleyebilir. Bu durum" %} <strong>{% localize_text "plasenta akreta spektrumu" %}</strong> {% localize_text "olarak adlandırılır. Plasentanın rahim duvarının en derin tabakalarına kadar ilerlemesine ise" %} <strong>{% localize_text "plasenta perkreata" %}</strong> {% localize_text "(yapışık plasenta) denir." %}</p>
 
-                <h2>Plasenta perkreata neden önemlidir?</h2>
-                <p>Plasentanın rahim duvarından ayrılamaması doğum sırasında <strong>çok ciddi kanamalara</strong> neden olabilir. Özellikle plasentanın rahim dışına ve komşu organlara, örneğin mesaneye doğru ilerlediği durumlarda ameliyat daha karmaşık hale gelebilir.</p>
-                <p>Bu nedenle plasenta perkreata tanısı alan gebelerin, mümkünse gebelik sırasında deneyimli kadın doğum uzmanlarının ve ciddi kanama durumlarına müdahale edebilecek donanımlı merkezlerde takip edilmesi önemlidir.</p>
+                <h2>{% localize_text "Plasenta perkreata neden önemlidir?" %}</h2>
+                <p>{% localize_text "Plasentanın rahim duvarından ayrılamaması doğum sırasında" %} <strong>{% localize_text "çok ciddi kanamalara" %}</strong> {% localize_text "neden olabilir. Özellikle plasentanın rahim dışına ve komşu organlara, örneğin mesaneye doğru ilerlediği durumlarda ameliyat daha karmaşık hale gelebilir." %}</p>
+                <p>{% localize_text "Bu nedenle plasenta perkreata tanısı alan gebelerin, mümkünse gebelik sırasında deneyimli kadın doğum uzmanlarının ve ciddi kanama durumlarına müdahale edebilecek donanımlı merkezlerde takip edilmesi önemlidir." %}</p>
 
-                <h2>Rahim mutlaka alınmak zorunda mıdır?</h2>
-                <p>Plasenta perkreata ciddi ve hayatı tehdit edebilen bir durumdur. <strong>Geleneksel yaklaşımda çoğu zaman rahmin alınması (histerektomi) gerekebilir.</strong> Ancak deneyimin artması ile birlikte uygun koşullar mevcutsa <strong>rahmi korumaya yönelik cerrahi yöntemler</strong> uygulanabilir.</p>
-                <p>Buradaki amaç yalnızca rahmi korumak değil, aynı zamanda annenin güvenliğini sağlamaktır. Bu nedenle rahim koruyucu cerrahi her hasta için uygun değildir.</p>
+                <h2>{% localize_text "Rahim mutlaka alınmak zorunda mıdır?" %}</h2>
+                <p>{% localize_text "Plasenta perkreata ciddi ve hayatı tehdit edebilen bir durumdur." %} <strong>{% localize_text "Geleneksel yaklaşımda çoğu zaman rahmin alınması (histerektomi) gerekebilir." %}</strong> {% localize_text "Ancak deneyimin artması ile birlikte uygun koşullar mevcutsa" %} <strong>{% localize_text "rahmi korumaya yönelik cerrahi yöntemler" %}</strong> {% localize_text "uygulanabilir." %}</p>
+                <p>{% localize_text "Buradaki amaç yalnızca rahmi korumak değil, aynı zamanda annenin güvenliğini sağlamaktır. Bu nedenle rahim koruyucu cerrahi her hasta için uygun değildir." %}</p>
 
-                <h2>Rahim koruyucu cerrahi nedir?</h2>
-                <p>Rahim koruyucu cerrahide temel amaç, plasentayı zorla rahimden ayırmaya çalışarak ciddi kanamaya neden olmadan, plasentanın bulunduğu bölgeyi kontrollü şekilde yönetmek ve rahmi mümkün olduğunca korumaktır.</p>
-                <p>Bu hastalarda ise plasentanın bulunduğu bölgenin cerrahi olarak çıkarılması ve rahmin onarılması gibi daha ileri rahim koruyucu yöntemler uygulanır.</p>
-                <p>Hangi yöntemin kullanılacağı; plasentanın yerleşimine, rahim duvarına ne kadar ilerlediğine, komşu organlarla ilişkisine, kanama durumuna ve hastanın genel durumuna göre belirlenir.</p>
-                <p>Rahim koruyucu cerrahide önemli faktör, cerrahın tecrübesidir.</p>
-                <p>Ameliyat sırasında kontrol edilemeyen ciddi kanama meydana gelirse annenin hayatını korumak için <strong>rahmin alınması gerekebilir</strong>. Bu nedenle ameliyat öncesinde hasta ve ailesi bu olasılık hakkında ayrıntılı olarak bilgilendirilmelidir.</p>
+                <h2>{% localize_text "Rahim koruyucu cerrahi nedir?" %}</h2>
+                <p>{% localize_text "Rahim koruyucu cerrahide temel amaç, plasentayı zorla rahimden ayırmaya çalışarak ciddi kanamaya neden olmadan, plasentanın bulunduğu bölgeyi kontrollü şekilde yönetmek ve rahmi mümkün olduğunca korumaktır." %}</p>
+                <p>{% localize_text "Bu hastalarda ise plasentanın bulunduğu bölgenin cerrahi olarak çıkarılması ve rahmin onarılması gibi daha ileri rahim koruyucu yöntemler uygulanır." %}</p>
+                <p>{% localize_text "Hangi yöntemin kullanılacağı; plasentanın yerleşimine, rahim duvarına ne kadar ilerlediğine, komşu organlarla ilişkisine, kanama durumuna ve hastanın genel durumuna göre belirlenir." %}</p>
+                <p>{% localize_text "Rahim koruyucu cerrahide önemli faktör, cerrahın tecrübesidir." %}</p>
+                <p>{% localize_text "Ameliyat sırasında kontrol edilemeyen ciddi kanama meydana gelirse annenin hayatını korumak için" %} <strong>{% localize_text "rahmin alınması gerekebilir" %}</strong>{% localize_text ". Bu nedenle ameliyat öncesinde hasta ve ailesi bu olasılık hakkında ayrıntılı olarak bilgilendirilmelidir." %}</p>
 
-                <h2>Rahim korunursa tekrar gebelik mümkün olur mu?</h2>
-                <p>Rahmin başarılı bir şekilde korunması, gelecekte gebelik ihtimalinin devam etmesini sağlayabilir. Ancak plasenta perkreata nedeniyle rahim koruyucu cerrahi geçiren kadınlarda sonraki gebelikler <strong>yüksek riskli gebelikler</strong> olarak değerlendirilir.</p>
-                <p>Özellikle daha sonraki gebeliklerde plasentanın rahme yerleşimi ve önceki ameliyat bölgesi dikkatle değerlendirilmelidir.</p>
+                <h2>{% localize_text "Rahim korunursa tekrar gebelik mümkün olur mu?" %}</h2>
+                <p>{% localize_text "Rahmin başarılı bir şekilde korunması, gelecekte gebelik ihtimalinin devam etmesini sağlayabilir. Ancak plasenta perkreata nedeniyle rahim koruyucu cerrahi geçiren kadınlarda sonraki gebelikler" %} <strong>{% localize_text "yüksek riskli gebelikler" %}</strong> {% localize_text "olarak değerlendirilir." %}</p>
+                <p>{% localize_text "Özellikle daha sonraki gebeliklerde plasentanın rahme yerleşimi ve önceki ameliyat bölgesi dikkatle değerlendirilmelidir." %}</p>
 
-                <h2>Unutulmaması gereken en önemli nokta</h2>
-                <p><strong>Plasenta perkreata ciddi bir durumdur, ancak uygun hastalarda artan cerrahi deneyimle birlikte rahim koruyucu cerrahi bir seçenektir.</strong> Bunun için doğru tanı, deneyimli bir cerrahi ekip ve gerektiğinde kanama ile mücadele edebilecek tüm imkanların hazır bulunduğu bir merkez büyük önem taşır.</p>
-                <p>Rahim koruyucu cerrahide hedef, <strong>hem annenin hayatını ve sağlığını güvence altına almak hem de mümkün olan hastalarda rahmin korunmasını sağlamaktır.</strong></p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <h2>{% localize_text "Unutulmaması gereken en önemli nokta" %}</h2>
+                <p><strong>{% localize_text "Plasenta perkreata ciddi bir durumdur, ancak uygun hastalarda artan cerrahi deneyimle birlikte rahim koruyucu cerrahi bir seçenektir." %}</strong> {% localize_text "Bunun için doğru tanı, deneyimli bir cerrahi ekip ve gerektiğinde kanama ile mücadele edebilecek tüm imkanların hazır bulunduğu bir merkez büyük önem taşır." %}</p>
+                <p>{% localize_text "Rahim koruyucu cerrahide hedef," %} <strong>{% localize_text "hem annenin hayatını ve sağlığını güvence altına almak hem de mümkün olan hastalarda rahmin korunmasını sağlamaktır." %}</strong></p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:placenta_percreta' %}">Plasenta Previa ve Plasenta Perkreata</a></li>
-                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                    <li><a href="{% url 'website:placenta_percreta' %}">{% localize_text "Plasenta Previa ve Plasenta Perkreata" %}</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">{% localize_text "Yüksek Riskli Gebelik Takibi" %}</a></li>
                 </ul>
             </nav>
         </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
-                    <h3>Değerlendirme için randevu</h3>
-                    <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                    <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                    <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                    <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                     {% include "website/appointment_address.html" %}
                 </div>
-                <a href="{% url 'website:placenta_percreta' %}" class="article-back-link">← Plasenta Previa – Percreta</a>
+                <a href="{% url 'website:placenta_percreta' %}" class="article-back-link">{% localize_text "← Plasenta Previa – Percreta" %}</a>
             </aside>
         </div>
     </div>

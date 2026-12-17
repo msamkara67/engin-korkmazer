@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Miyom Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Miyom Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Miyom hangi belirtilere yol açabilir? Miyomun konumuna ve gebelik planına göre takip, tedavi ve ameliyat seçeneklerini inceleyin.{% endblock %}
+{% block meta_description %}{% localize_text "Miyom hangi belirtilere yol açabilir? Miyomun konumuna ve gebelik planına göre takip, tedavi ve ameliyat seçeneklerini inceleyin." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · JİNEKOLOJİ" %}</span>
 
-        <h1>Myom</h1>
+        <h1>{% localize_text "Myom" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Myomlar, rahmin iyi huylu tümörleridir ve kadın üreme sisteminde
-            en sık görülen tümörlerdir. Rahmin orta tabakasından gelişirler.
+            {% localize_text "Myomlar, rahmin iyi huylu tümörleridir ve kadın üreme sisteminde en sık görülen tümörlerdir. Rahmin orta tabakasından gelişirler." %}
         </p>
     </div>
 </section>
@@ -26,126 +26,99 @@
 
         <article class="article-content">
 
-            <h2>Myom nedir?</h2>
+            <h2>{% localize_text "Myom nedir?" %}</h2>
 
             <p>
-                Myomlar, rahmin iyi huylu tümörleridir ve kadın üreme sisteminde
-                en sık görülen tümörlerdir. Rahmin orta tabakasından gelişirler.
-                Yaklaşık her 4 kadından 1 tanesinde myom bulunmaktadır.
+                {% localize_text "Myomlar, rahmin iyi huylu tümörleridir ve kadın üreme sisteminde en sık görülen tümörlerdir. Rahmin orta tabakasından gelişirler. Yaklaşık her 4 kadından 1 tanesinde myom bulunmaktadır." %}
             </p>
 
 
-            <h2>Myom için risk faktörleri</h2>
+            <h2>{% localize_text "Myom için risk faktörleri" %}</h2>
 
             <p>
-                Çok doğum yapmış olmak, erken yaşta adet görmeye başlamış olmak,
-                obezite, yağdan zengin diyet ve aile öyküsünün olması en önemli
-                risk faktörleridir.
+                {% localize_text "Çok doğum yapmış olmak, erken yaşta adet görmeye başlamış olmak, obezite, yağdan zengin diyet ve aile öyküsünün olması en önemli risk faktörleridir." %}
             </p>
 
             <p>
-                Myom oluşumunu engelleyebilecek bir yöntem mevcut değildir.
-                Bununla birlikte menopoz sonrası dönemde myomlar genellikle
-                küçülme eğilimindedirler.
+                {% localize_text "Myom oluşumunu engelleyebilecek bir yöntem mevcut değildir. Bununla birlikte menopoz sonrası dönemde myomlar genellikle küçülme eğilimindedirler." %}
             </p>
 
 
-            <h2>Myom belirtileri nelerdir?</h2>
+            <h2>{% localize_text "Myom belirtileri nelerdir?" %}</h2>
 
             <p>
-                Myom genelde bulgu vermeden bulunur ve birçok kadın ömürlerini
-                myomlarının olduğunu bilmeden geçirmektedir.
+                {% localize_text "Myom genelde bulgu vermeden bulunur ve birçok kadın ömürlerini myomlarının olduğunu bilmeden geçirmektedir." %}
             </p>
 
             <p>
-                Bununla birlikte myomlar fazla ve uzun kanamaya, ağrılı adet
-                görmeye, ara kanamaya, kasık ağrısına, barsağa baskı yaparak
-                kabızlığa, idrar torbasına baskı yaparak idrar yanmasına,
-                infertiliteye (çocuk sahibi olamama) ve düşüklere sebep olabilirler.
+                {% localize_text "Bununla birlikte myomlar fazla ve uzun kanamaya, ağrılı adet görmeye, ara kanamaya, kasık ağrısına, barsağa baskı yaparak kabızlığa, idrar torbasına baskı yaparak idrar yanmasına, infertiliteye (çocuk sahibi olamama) ve düşüklere sebep olabilirler." %}
             </p>
 
 
-            <h2>Myomların yerleşimi ve büyüklüğü</h2>
+            <h2>{% localize_text "Myomların yerleşimi ve büyüklüğü" %}</h2>
 
             <p>
-                Myomlar rahmin içine ya da dışına doğru büyüyebilirler. İçe doğru
-                büyüyen myomlar çok küçük boyutlardayken bile ciddi bulgular
-                verirken, dışa doğru büyüyen myomlar genelde büyük boyutlara
-                ulaşıncaya kadar bulgu vermezler.
+                {% localize_text "Myomlar rahmin içine ya da dışına doğru büyüyebilirler. İçe doğru büyüyen myomlar çok küçük boyutlardayken bile ciddi bulgular verirken, dışa doğru büyüyen myomlar genelde büyük boyutlara ulaşıncaya kadar bulgu vermezler." %}
             </p>
 
             <p>
-                Myomlar 1-2 cm’den 30-40 cm’e kadar farklı boyutlarda ve sayılarda
-                olabilirler.
+                {% localize_text "Myomlar 1-2 cm’den 30-40 cm’e kadar farklı boyutlarda ve sayılarda olabilirler." %}
             </p>
 
 
-            <h2>Tanı nasıl konulur?</h2>
+            <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
 
             <p>
-                Başvuran hastaların pek çoğunda genelde aile hikayesi bulunur.
-                Bununla birlikte muayenede karından ya da vajinal yoldan myom
-                ele gelebilir.
+                {% localize_text "Başvuran hastaların pek çoğunda genelde aile hikayesi bulunur. Bununla birlikte muayenede karından ya da vajinal yoldan myom ele gelebilir." %}
             </p>
 
             <p>
-                Myoma özel bir laboratuvar testi yoktur. Genellikle aşırı kanamaya
-                bağlı olarak kan değerinde düşüklüğe (anemi) sebep olurlar.
+                {% localize_text "Myoma özel bir laboratuvar testi yoktur. Genellikle aşırı kanamaya bağlı olarak kan değerinde düşüklüğe (anemi) sebep olurlar." %}
             </p>
 
             <p>
-                Temelde en önemli tanı ve değerlendirme aracı ultrasondur.
-                Ultrason sayesinde myomun sayısı, büyüklüğü, yerleşimi ve diğer
-                organlarla ilişkisi değerlendirilebilir.
+                {% localize_text "Temelde en önemli tanı ve değerlendirme aracı ultrasondur. Ultrason sayesinde myomun sayısı, büyüklüğü, yerleşimi ve diğer organlarla ilişkisi değerlendirilebilir." %}
             </p>
 
             <p>
-                Miyomlarda tanı amaçlı rutin biyopsi yapmaya gerek yoktur.
-                Nadiren bazı özel durumlarda MR ile değerlendirmek gerekebilir.
+                {% localize_text "Miyomlarda tanı amaçlı rutin biyopsi yapmaya gerek yoktur. Nadiren bazı özel durumlarda MR ile değerlendirmek gerekebilir." %}
             </p>
 
 
-            <h2>Myom tedavisi</h2>
+            <h2>{% localize_text "Myom tedavisi" %}</h2>
 
             <p>
-                Myom tedavisinde medikal tedavinin yeri yoktur. Myomların kalıcı
-                olarak geçmesini sağlayan bir ilaç tedavisi mevcut değildir.
+                {% localize_text "Myom tedavisinde medikal tedavinin yeri yoktur. Myomların kalıcı olarak geçmesini sağlayan bir ilaç tedavisi mevcut değildir." %}
             </p>
 
             <p>
-                Myom tedavisi kişiye özeldir ve her myom mutlaka tedavi gerektirmez.
-                Myom tedavisi şikayetler, beklentiler ve bireysel özellikler bir
-                araya getirilerek planlanır.
+                {% localize_text "Myom tedavisi kişiye özeldir ve her myom mutlaka tedavi gerektirmez. Myom tedavisi şikayetler, beklentiler ve bireysel özellikler bir araya getirilerek planlanır." %}
             </p>
 
 
-            <h2>Cerrahi tedavi ve laparoskopi</h2>
+            <h2>{% localize_text "Cerrahi tedavi ve laparoskopi" %}</h2>
 
             <p>
-                Myomda temel tedavi cerrahidir. Cerrahide sadece myomların alınması
-                ya da tümden rahmin alınması planlanabilir.
+                {% localize_text "Myomda temel tedavi cerrahidir. Cerrahide sadece myomların alınması ya da tümden rahmin alınması planlanabilir." %}
             </p>
 
             <p>
-                Bu cerrahi müdahaleler kapalı (laparoskopi) yöntemle ya da açık
-                yöntemle yapılabilir. Kapalı yöntemin (laparoskopi) açık yönteme
-                göre hasta konforu açısından belirgin avantajları mevcuttur.
+                {% localize_text "Bu cerrahi müdahaleler kapalı (laparoskopi) yöntemle ya da açık yöntemle yapılabilir. Kapalı yöntemin (laparoskopi) açık yönteme göre hasta konforu açısından belirgin avantajları mevcuttur." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">Rahim Koruyucu Kapalı Miyom Ameliyatı</a></li>
-                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">{% localize_text "Rahim Koruyucu Kapalı Miyom Ameliyatı" %}</a></li>
+                    <li><a href="{% url 'website:hysteroscopy' %}">{% localize_text "Histeroskopi ile Tanı ve Tedavi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -154,25 +127,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Myom tanısı ve tedavi seçenekleri hakkında kişisel
-                    değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Myom tanısı ve tedavi seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

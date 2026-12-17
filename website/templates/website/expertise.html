@@ -1,18 +1,18 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Kadın Doğum Uzmanlık Alanları Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Kadın Doğum Uzmanlık Alanları Bursa | Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Doç. Dr. Engin Korkmazer'in Bursa'da ileri laparoskopik cerrahi, jinekolojik onkoloji, ürojinekoloji ve riskli gebelik alanlarındaki uzmanlık ve hizmetleri hakkında bilgi alın.{% endblock %}
+{% block meta_description %}{% localize_text "Doç. Dr. Engin Korkmazer'in Bursa'da ileri laparoskopik cerrahi, jinekolojik onkoloji, ürojinekoloji ve riskli gebelik alanlarındaki uzmanlık ve hizmetleri hakkında bilgi alın." %}{% endblock %}
 
 {% block content %}
 
 <section class="expertise-hero">
     <div class="container">
-        <span class="section-kicker">UZMANLIK ALANLARI</span>
-        <h1>Kadın Sağlığında<br>Uzmanlık ve Deneyim</h1>
+        <span class="section-kicker">{% localize_text "UZMANLIK ALANLARI" %}</span>
+        <h1>{% localize_text "Kadın Sağlığında" %}<br>{% localize_text "Uzmanlık ve Deneyim" %}</h1>
         <p>
-            Tanıdan tedaviye, hastaya özel değerlendirme ve güncel tıbbi
-            yaklaşımlarla kadın sağlığının farklı alanlarında kapsamlı hizmet.
+            {% localize_text "Tanıdan tedaviye, hastaya özel değerlendirme ve güncel tıbbi yaklaşımlarla kadın sağlığının farklı alanlarında kapsamlı hizmet." %}
         </p>
     </div>
 </section>
@@ -26,92 +26,84 @@
             <article class="expertise-detail-card">
                 
 
-                <h2>İleri Laparoskopik Cerrahi</h2>
+                <h2>{% localize_text "İleri Laparoskopik Cerrahi" %}</h2>
 
                 <p>
-                    Minimal invaziv cerrahi teknikleriyle birçok jinekolojik
-                    hastalığın daha küçük kesilerle cerrahi tedavisi
-                    gerçekleştirilebilmektedir.
+                    {% localize_text "Minimal invaziv cerrahi teknikleriyle birçok jinekolojik hastalığın daha küçük kesilerle cerrahi tedavisi gerçekleştirilebilmektedir." %}
                 </p>
 
                 <ul>
-                    <li>Laparoskopik histerektomi</li>
-                    <li>Miyom cerrahisi</li>
-                    <li>Yumurtalık kistleri</li>
-                    <li>Endometriozis cerrahisi</li>
-                    <li>İleri düzey laparoskopik girişimler</li>
+                    <li>{% localize_text "Laparoskopik histerektomi" %}</li>
+                    <li>{% localize_text "Miyom cerrahisi" %}</li>
+                    <li>{% localize_text "Yumurtalık kistleri" %}</li>
+                    <li>{% localize_text "Endometriozis cerrahisi" %}</li>
+                    <li>{% localize_text "İleri düzey laparoskopik girişimler" %}</li>
                 </ul>
 
-                <a href="{% url 'website:advanced_laparoscopic_surgery' %}" class="expertise-link">Detaylı Bilgi →</a>
+                <a href="{% url 'website:advanced_laparoscopic_surgery' %}" class="expertise-link">{% localize_text "Detaylı Bilgi →" %}</a>
             </article>
 
 
             <article class="expertise-detail-card">
                
 
-                <h2>Jinekolojik Onkoloji</h2>
+                <h2>{% localize_text "Jinekolojik Onkoloji" %}</h2>
 
                 <p>
-                    Jinekolojik kanserlerin değerlendirilmesi, tanısı ve
-                    cerrahi tedavi sürecinde güncel yaklaşımlar doğrultusunda
-                    hasta odaklı planlama.
+                    {% localize_text "Jinekolojik kanserlerin değerlendirilmesi, tanısı ve cerrahi tedavi sürecinde güncel yaklaşımlar doğrultusunda hasta odaklı planlama." %}
                 </p>
 
                 <ul>
-                    <li>Rahim kanseri</li>
-                    <li>Yumurtalık kanseri</li>
-                    <li>Rahim ağzı kanseri</li>
-                    <li>Jinekolojik kanser cerrahisi</li>
-                    <li>Cerrahi sonrası takip</li>
+                    <li>{% localize_text "Rahim kanseri" %}</li>
+                    <li>{% localize_text "Yumurtalık kanseri" %}</li>
+                    <li>{% localize_text "Rahim ağzı kanseri" %}</li>
+                    <li>{% localize_text "Jinekolojik kanser cerrahisi" %}</li>
+                    <li>{% localize_text "Cerrahi sonrası takip" %}</li>
                 </ul>
 
-                <a href="{% url 'website:gynecologic_oncology' %}" class="expertise-link">Detaylı Bilgi →</a>
+                <a href="{% url 'website:gynecologic_oncology' %}" class="expertise-link">{% localize_text "Detaylı Bilgi →" %}</a>
             </article>
 
 
             <article class="expertise-detail-card">
                 
 
-                <h2>Ürojinekoloji</h2>
+                <h2>{% localize_text "Ürojinekoloji" %}</h2>
 
                 <p>
-                    Pelvik taban bozuklukları ve kadınlarda idrar kaçırma gibi
-                    yaşam kalitesini etkileyen problemlerin değerlendirilmesi
-                    ve tedavisi.
+                    {% localize_text "Pelvik taban bozuklukları ve kadınlarda idrar kaçırma gibi yaşam kalitesini etkileyen problemlerin değerlendirilmesi ve tedavisi." %}
                 </p>
 
                 <ul>
-                    <li>İdrar kaçırma</li>
-                    <li>Rahim sarkması</li>
-                    <li>Vajinal sarkma</li>
-                    <li>Pelvik taban bozuklukları</li>
-                    <li>Ürojinekolojik cerrahi</li>
+                    <li>{% localize_text "İdrar kaçırma" %}</li>
+                    <li>{% localize_text "Rahim sarkması" %}</li>
+                    <li>{% localize_text "Vajinal sarkma" %}</li>
+                    <li>{% localize_text "Pelvik taban bozuklukları" %}</li>
+                    <li>{% localize_text "Ürojinekolojik cerrahi" %}</li>
                 </ul>
 
-                <a href="{% url 'website:urogynecology' %}" class="expertise-link">Detaylı Bilgi →</a>
+                <a href="{% url 'website:urogynecology' %}" class="expertise-link">{% localize_text "Detaylı Bilgi →" %}</a>
             </article>
 
 
             <article class="expertise-detail-card">
                 
 
-                <h2>Riskli Gebelik</h2>
+                <h2>{% localize_text "Riskli Gebelik" %}</h2>
 
                 <p>
-                    Anne veya bebeğe ait risk faktörlerinin bulunduğu
-                    gebeliklerde yakın takip, değerlendirme ve gebelik
-                    sürecinin kişiye özel planlanması.
+                    {% localize_text "Anne veya bebeğe ait risk faktörlerinin bulunduğu gebeliklerde yakın takip, değerlendirme ve gebelik sürecinin kişiye özel planlanması." %}
                 </p>
 
                 <ul>
-                    <li>Yüksek riskli gebelik takibi</li>
-                    <li>Fetal değerlendirme</li>
-                    <li>Gebelik komplikasyonları</li>
-                    <li>Fetal ekokardiyografi</li>
-                    <li>Doğum planlaması</li>
+                    <li>{% localize_text "Yüksek riskli gebelik takibi" %}</li>
+                    <li>{% localize_text "Fetal değerlendirme" %}</li>
+                    <li>{% localize_text "Gebelik komplikasyonları" %}</li>
+                    <li>{% localize_text "Fetal ekokardiyografi" %}</li>
+                    <li>{% localize_text "Doğum planlaması" %}</li>
                 </ul>
 
-                <a href="{% url 'website:high_risk_pregnancy' %}" class="expertise-link">Detaylı Bilgi →</a>
+                <a href="{% url 'website:high_risk_pregnancy' %}" class="expertise-link">{% localize_text "Detaylı Bilgi →" %}</a>
             </article>
 
         </div>
@@ -124,11 +116,11 @@
     <div class="container expertise-cta-inner">
 
         <div>
-            <span class="section-kicker">RANDEVU</span>
-            <h2>Size özel değerlendirme için<br>randevu oluşturabilirsiniz.</h2>
+            <span class="section-kicker">{% localize_text "RANDEVU" %}</span>
+            <h2>{% localize_text "Size özel değerlendirme için" %}<br>{% localize_text "randevu oluşturabilirsiniz." %}</h2>
         </div>
 
-        <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+        <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
 
     </div>

@@ -84,6 +84,26 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // Rotate once per Turkish calendar day, identically for every visitor.
+    if (document.documentElement.lang === "en") {
+        const labels = [
+            ["Gynecologic Oncology", "September 2026 — Gynecologic Cancer Awareness Month"],
+            ["Videos", "Understanding Gynecologic Cancers"],
+            ["Gynecology", "Ovarian Endometriomas and Laparoscopy"],
+            ["Laparoscopic Surgery", "Applications of Laparoscopic Surgery"],
+            ["Women’s Health", "Current Approaches to Women’s Health"],
+            ["Gynecology", "Assessing Gynecologic Conditions"],
+            ["Pregnancy", "What to Keep in Mind During Pregnancy"],
+            ["Women’s Health", "Women’s Health in Brief"],
+            ["Gynecology", "Gynecologic Assessment and Treatment"],
+            ["Pregnancy", "Pregnancy and Childbirth"],
+            ["Surgery", "Surgical Treatment Options"],
+            ["The Doctor Explains", "Dr. Engin Korkmazer Explains"]
+        ];
+        videos.forEach((video, i) => {
+            if (labels[i]) [video.category, video.title] = labels[i];
+        });
+    }
+
     // Each video gets a turn in the main player before the cycle repeats.
     const dateParts = new Intl.DateTimeFormat("en-US", {
         timeZone: "Europe/Istanbul",

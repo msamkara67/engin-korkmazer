@@ -1,9 +1,10 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Rahim Kanseri (Endometrium Kanseri) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Rahim Kanseri (Endometrium Kanseri) | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
 {% block meta_description %}
-Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme.
+{% localize_text "Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme." %}
 {% endblock %}
 
 {% block content %}
@@ -11,14 +12,13 @@ Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve
 <section class="article-hero">
     <div class="container">
 
-        <span class="section-label">JİNEKOLOJİK ONKOLOJİ</span>
+        <span class="section-label">{% localize_text "JİNEKOLOJİK ONKOLOJİ" %}</span>
 
-        <h1>Rahim (Endometrium) Kanseri</h1>
+        <h1>{% localize_text "Rahim (Endometrium) Kanseri" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Rahmin iç tabakasından gelişen endometrium kanserinin belirtileri,
-            risk faktörleri, tanısı ve tedavi yaklaşımı hakkında bilgilendirme.
+            {% localize_text "Rahmin iç tabakasından gelişen endometrium kanserinin belirtileri, risk faktörleri, tanısı ve tedavi yaklaşımı hakkında bilgilendirme." %}
         </p>
 
     </div>
@@ -32,121 +32,97 @@ Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve
 
             <article class="article-content">
 
-                <h2>Rahim (Endometrium) Kanseri Nedir?</h2>
+                <h2>{% localize_text "Rahim (Endometrium) Kanseri Nedir?" %}</h2>
 
                 <p>
-                    Rahim (Endometrium) kanseri, rahmin iç tabakasından gelişen
-                    bir kanser türüdür. Kadın doğum kanserleri arasında görülme
-                    sıklığı olarak 2. sıradadır.
+                    {% localize_text "Rahim (Endometrium) kanseri, rahmin iç tabakasından gelişen bir kanser türüdür. Kadın doğum kanserleri arasında görülme sıklığı olarak 2. sıradadır." %}
                 </p>
 
                 <p>
-                    Genellikle menopoz sonrası dönemin hastalığı olmakla birlikte
-                    30 yaşından sonra her yaşta görülebilmektedir.
+                    {% localize_text "Genellikle menopoz sonrası dönemin hastalığı olmakla birlikte 30 yaşından sonra her yaşta görülebilmektedir." %}
                 </p>
 
 
-                <h2>Belirtiler</h2>
+                <h2>{% localize_text "Belirtiler" %}</h2>
 
                 <p>
-                    Rahim (Endometrium) kanserinde en sık gözlenen bulgu anormal
-                    vajinal kanamadır. Anormal vajinal kanama ve adet düzensizliği
-                    her yaşta değerlendirilmeli ve gerekli testler yapılmalıdır.
+                    {% localize_text "Rahim (Endometrium) kanserinde en sık gözlenen bulgu anormal vajinal kanamadır. Anormal vajinal kanama ve adet düzensizliği her yaşta değerlendirilmeli ve gerekli testler yapılmalıdır." %}
                 </p>
 
                 <p>
-                    Özellikle menopoz sonrası dönemdeki kanamaların %10’unun
-                    altında yatan sebep rahim kanseridir.
+                    {% localize_text "Özellikle menopoz sonrası dönemdeki kanamaların %10’unun altında yatan sebep rahim kanseridir." %}
                 </p>
 
                 <p>
-                    Bununla birlikte anormal smear sonuçları ve ultrasonda rahim
-                    duvarı kalınlaşmaları da rahim kanserinin bulguları
-                    olabilmektedir.
+                    {% localize_text "Bununla birlikte anormal smear sonuçları ve ultrasonda rahim duvarı kalınlaşmaları da rahim kanserinin bulguları olabilmektedir." %}
                 </p>
 
 
-                <h2>Risk Faktörleri</h2>
+                <h2>{% localize_text "Risk Faktörleri" %}</h2>
 
                 <ul>
-                    <li>İleri yaş</li>
-                    <li>Çok sayıda doğum yapmış olmak</li>
-                    <li>Erken yaşta adet görmeye başlamış olmak</li>
-                    <li>Geç menopoz</li>
-                    <li>Obezite</li>
-                    <li>Hiç doğum yapmamış olmak</li>
-                    <li>Hipertansiyon</li>
-                    <li>Diyabet</li>
-                    <li>Yağdan zengin diyet</li>
-                    <li>Bazı özel genetik hastalıklar (Lynch sendromu vb.)</li>
+                    <li>{% localize_text "İleri yaş" %}</li>
+                    <li>{% localize_text "Çok sayıda doğum yapmış olmak" %}</li>
+                    <li>{% localize_text "Erken yaşta adet görmeye başlamış olmak" %}</li>
+                    <li>{% localize_text "Geç menopoz" %}</li>
+                    <li>{% localize_text "Obezite" %}</li>
+                    <li>{% localize_text "Hiç doğum yapmamış olmak" %}</li>
+                    <li>{% localize_text "Hipertansiyon" %}</li>
+                    <li>{% localize_text "Diyabet" %}</li>
+                    <li>{% localize_text "Yağdan zengin diyet" %}</li>
+                    <li>{% localize_text "Bazı özel genetik hastalıklar (Lynch sendromu vb.)" %}</li>
                 </ul>
 
                 <p>
-                    Rahim kanserinde en önemli risk faktörü obezitedir. Özellikle
-                    menopoz sonrası dönemde obezitesi olan kadınlar, kanama
-                    olduğunda mutlaka doktoruyla iletişime geçmelidir.
+                    {% localize_text "Rahim kanserinde en önemli risk faktörü obezitedir. Özellikle menopoz sonrası dönemde obezitesi olan kadınlar, kanama olduğunda mutlaka doktoruyla iletişime geçmelidir." %}
                 </p>
 
 
-                <h2>Tanı</h2>
+                <h2>{% localize_text "Tanı" %}</h2>
 
                 <p>
-                    Fizik muayenede büyümüş bir rahim genellikle saptanan
-                    bulgudur. Ultrasonda ise kalınlaşmış bir rahim duvarı en sık
-                    gözlenen durumdur.
+                    {% localize_text "Fizik muayenede büyümüş bir rahim genellikle saptanan bulgudur. Ultrasonda ise kalınlaşmış bir rahim duvarı en sık gözlenen durumdur." %}
                 </p>
 
                 <p>
-                    Bu bulgular rahim kanserini düşündürmekle birlikte temel tanı
-                    yöntemi endometrial biyopsidir (rahimden parça alınması).
+                    {% localize_text "Bu bulgular rahim kanserini düşündürmekle birlikte temel tanı yöntemi endometrial biyopsidir (rahimden parça alınması)." %}
                 </p>
 
 
-                <h2>Tanı Sonrası Değerlendirme</h2>
+                <h2>{% localize_text "Tanı Sonrası Değerlendirme" %}</h2>
 
                 <p>
-                    Tanı sonrası hasta değerlendirilmesinde PET-CT ile hastalığın
-                    yaygınlığı değerlendirilir.
+                    {% localize_text "Tanı sonrası hasta değerlendirilmesinde PET-CT ile hastalığın yaygınlığı değerlendirilir." %}
                 </p>
 
                 <p>
-                    Bununla birlikte kişinin ek hastalıkları, cerrahi geçmişi,
-                    hastalığın yaygınlığı ve fiziksel kondisyonu hastalığın tedavi
-                    planının belirlenmesinde önemlidir.
+                    {% localize_text "Bununla birlikte kişinin ek hastalıkları, cerrahi geçmişi, hastalığın yaygınlığı ve fiziksel kondisyonu hastalığın tedavi planının belirlenmesinde önemlidir." %}
                 </p>
 
 
-                <h2>Tedavi</h2>
+                <h2>{% localize_text "Tedavi" %}</h2>
 
                 <p>
-                    Kanserde kişiye göre tedavi planı yapılması temel yaklaşımdır.
-                    Bununla birlikte rahim kanserinde en sık uygulanan tedavi
-                    cerrahidir.
+                    {% localize_text "Kanserde kişiye göre tedavi planı yapılması temel yaklaşımdır. Bununla birlikte rahim kanserinde en sık uygulanan tedavi cerrahidir." %}
                 </p>
 
                 <p>
-                    Rahim kanseri cerrahisinde rahim, rahim ağzı, yumurtalıkların
-                    alınması ve lenf bezlerinin değerlendirilmesi temel cerrahi
-                    yaklaşımdır.
+                    {% localize_text "Rahim kanseri cerrahisinde rahim, rahim ağzı, yumurtalıkların alınması ve lenf bezlerinin değerlendirilmesi temel cerrahi yaklaşımdır." %}
                 </p>
 
                 <p>
-                    Bu cerrahi açık (laparotomi), kapalı (laparoskopik) ve robotik
-                    yollarla yapılabilir. Burada hedef sıfır tümör yüküne ulaşmak
-                    ve lenf bezlerine yayılımı değerlendirmektir.
+                    {% localize_text "Bu cerrahi açık (laparotomi), kapalı (laparoskopik) ve robotik yollarla yapılabilir. Burada hedef sıfır tümör yüküne ulaşmak ve lenf bezlerine yayılımı değerlendirmektir." %}
                 </p>
 
                 <p>
-                    Cerrahi sonrası dönemde nadiren de olsa hastalığın durumuna ve
-                    yaygınlığına göre gerekirse radyoterapi ve kemoterapi de
-                    verilebilmektedir.
+                    {% localize_text "Cerrahi sonrası dönemde nadiren de olsa hastalığın durumuna ve yaygınlığına göre gerekirse radyoterapi ve kemoterapi de verilebilmektedir." %}
                 </p>
 
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
-                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">{% localize_text "Endometrial Biyopsi (Rahimden Parça Alınması)" %}</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">{% localize_text "Jinekolojik Onkoloji ve Kanser Cerrahisi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -156,20 +132,19 @@ Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve
 
                 <div class="article-side-card">
 
-                    <span class="section-label">ONKOLOJİ</span>
+                    <span class="section-label">{% localize_text "ONKOLOJİ" %}</span>
 
-                    <h3>Jinekolojik Onkoloji</h3>
+                    <h3>{% localize_text "Jinekolojik Onkoloji" %}</h3>
 
                     <p>
-                        Rahim, yumurtalık ve rahim ağzı kanserlerinde tanı,
-                        cerrahi ve tedavi süreçlerine yönelik bilgilendirme.
+                        {% localize_text "Rahim, yumurtalık ve rahim ağzı kanserlerinde tanı, cerrahi ve tedavi süreçlerine yönelik bilgilendirme." %}
                     </p>
 
                     <a
                         href="{% url 'website:gynecologic_oncology' %}"
                         class="btn"
                     >
-                        Onkoloji Sayfası
+                        {% localize_text "Onkoloji Sayfası" %}
                     </a>
 
                 </div>
@@ -178,7 +153,7 @@ Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve
                     href="{% url 'website:patient_info' %}"
                     class="article-back-link"
                 >
-                    ← Hasta Bilgilendirme
+                    {% localize_text "← Hasta Bilgilendirme" %}
                 </a>
 
             </aside>

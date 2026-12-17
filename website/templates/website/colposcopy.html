@@ -1,15 +1,16 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Kolposkopi ve Rahim Ağzı Biyopsisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Kolposkopi nedir, hangi durumlarda yapılır? Kolposkopik inceleme, biyopsi ve sonuç süresi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
+{% block title %}{% localize_text "Kolposkopi ve Rahim Ağzı Biyopsisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Kolposkopi nedir, hangi durumlarda yapılır? Kolposkopik inceleme, biyopsi ve sonuç süresi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-label">JİNEKOLOJİ</span>
-        <h1>Kolposkopi</h1>
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Kolposkopi" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Rahim ağzı ve vajinal dokunun ayrıntılı incelenmesine yönelik bir tanı yöntemi.</p>
+        <p>{% localize_text "Rahim ağzı ve vajinal dokunun ayrıntılı incelenmesine yönelik bir tanı yöntemi." %}</p>
     </div>
 </section>
 
@@ -17,37 +18,37 @@
     <div class="container">
         <div class="article-layout">
             <article class="article-content">
-                <h2>Kolposkopi nedir?</h2>
-                <p>Kolposkopi, rahim ağzı ve vajinal dokunun bir mikroskop eşliğinde incelenmesi işlemidir. Burada rahim ağzı ve vajinal dokular büyütülerek ayrıntılı olarak incelenir.</p>
-                <p>Bu işlem esnasında dokulara incelemeyi kolaylaştırmak ve görünürlüğü arttırmak amaçlı çeşitli boyalar (asetik asit, lügol vs.) uygulanır. Şüpheli görünen alanlardan biyopsi alınarak hastalığın tanısı amaçlı patolojik incelemeye gönderilir.</p>
-                <p>Kolposkopik inceleme ağrılı bir inceleme değildir. Lokal ya da genel anestezi altında yapılabilir.</p>
+                <h2>{% localize_text "Kolposkopi nedir?" %}</h2>
+                <p>{% localize_text "Kolposkopi, rahim ağzı ve vajinal dokunun bir mikroskop eşliğinde incelenmesi işlemidir. Burada rahim ağzı ve vajinal dokular büyütülerek ayrıntılı olarak incelenir." %}</p>
+                <p>{% localize_text "Bu işlem esnasında dokulara incelemeyi kolaylaştırmak ve görünürlüğü arttırmak amaçlı çeşitli boyalar (asetik asit, lügol vs.) uygulanır. Şüpheli görünen alanlardan biyopsi alınarak hastalığın tanısı amaçlı patolojik incelemeye gönderilir." %}</p>
+                <p>{% localize_text "Kolposkopik inceleme ağrılı bir inceleme değildir. Lokal ya da genel anestezi altında yapılabilir." %}</p>
 
-                <h2>Hangi durumlarda yapılır?</h2>
-                <p>Kolposkopi rahim ağzında şüpheli bir lezyon görüldüğünde, anormal smear sonuçlarında (LSIL, HSIL, AGUS, ASC-H vs.), yüksek riskli HPV tespit edildiğinde ya da kanser nedenli takip edilen hastalarda nüks şüphesi gibi durumlarda yapılabilir.</p>
+                <h2>{% localize_text "Hangi durumlarda yapılır?" %}</h2>
+                <p>{% localize_text "Kolposkopi rahim ağzında şüpheli bir lezyon görüldüğünde, anormal smear sonuçlarında (LSIL, HSIL, AGUS, ASC-H vs.), yüksek riskli HPV tespit edildiğinde ya da kanser nedenli takip edilen hastalarda nüks şüphesi gibi durumlarda yapılabilir." %}</p>
 
-                <h2>İşlem ve biyopsi sonucu ne kadar sürer?</h2>
-                <p>İşlem 5-10 dakika arasında sürmektedir. Biyopsi alındıysa sonucu ortalama 5-7 gün içinde çıkmaktadır.</p>
+                <h2>{% localize_text "İşlem ve biyopsi sonucu ne kadar sürer?" %}</h2>
+                <p>{% localize_text "İşlem 5-10 dakika arasında sürmektedir. Biyopsi alındıysa sonucu ortalama 5-7 gün içinde çıkmaktadır." %}</p>
 
-                <h2>Kolposkopi ile neler tespit edilir?</h2>
-                <p>Kolposkopi temelde bir tanı yöntemidir. Rahim ağzında kanser ya da kanser öncüsü lezyonları tespit etmek amaçlı kullanılır.</p>
-                <p>Kolposkopi sonucunda rahim ağzında iyi huylu değişiklikler, CIN (Servikal İntraepitelyal Neoplazi) ve erken evre rahim ağzı kanseri saptanabilir ve bunlara yönelik tedavi planlanır.</p>
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+                <h2>{% localize_text "Kolposkopi ile neler tespit edilir?" %}</h2>
+                <p>{% localize_text "Kolposkopi temelde bir tanı yöntemidir. Rahim ağzında kanser ya da kanser öncüsü lezyonları tespit etmek amaçlı kullanılır." %}</p>
+                <p>{% localize_text "Kolposkopi sonucunda rahim ağzında iyi huylu değişiklikler, CIN (Servikal İntraepitelyal Neoplazi) ve erken evre rahim ağzı kanseri saptanabilir ve bunlara yönelik tedavi planlanır." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
-                    <li><a href="{% url 'website:cin' %}">CIN 1, CIN 2 ve CIN 3 Nedir?</a></li>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">{% localize_text "Smear ve HPV Testi" %}</a></li>
+                    <li><a href="{% url 'website:cin' %}">{% localize_text "CIN 1, CIN 2 ve CIN 3 Nedir?" %}</a></li>
                 </ul>
             </nav>
         </article>
 
             <aside class="article-sidebar">
                 <div class="article-side-card">
-                    <span class="section-label">JİNEKOLOJİ</span>
-                    <h3>HPV</h3>
-                    <p>HPV hakkında bilgi alın.</p>
-                    <a href="{% url 'website:hpv' %}" class="btn">HPV Hakkında</a>
+                    <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+                    <h3>{% localize_text "HPV" %}</h3>
+                    <p>{% localize_text "HPV hakkında bilgi alın." %}</p>
+                    <a href="{% url 'website:hpv' %}" class="btn">{% localize_text "HPV Hakkında" %}</a>
                 </div>
-                <a href="{% url 'website:patient_info' %}" class="article-back-link">← Hasta Bilgilendirme</a>
+                <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Hasta Bilgilendirme" %}</a>
             </aside>
         </div>
     </div>

@@ -1,21 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Rahim Sarkması Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Rahim Sarkması Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Rahim sarkması (uterin prolapsus), belirtileri, tanısı, Kegel egzersizleri ve cerrahi tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}{% localize_text "Rahim sarkması (uterin prolapsus), belirtileri, tanısı, Kegel egzersizleri ve cerrahi tedavi seçenekleri hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · ÜROJİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ÜROJİNEKOLOJİ" %}</span>
 
-        <h1>Uterin Prolapsus (Rahim Sarkması)</h1>
+        <h1>{% localize_text "Uterin Prolapsus (Rahim Sarkması)" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Uterin prolapsus; vajinal açıklıktan rahim, idrar torbası ve
-            barsakların dışarı doğru sarkmasıdır.
+            {% localize_text "Uterin prolapsus; vajinal açıklıktan rahim, idrar torbası ve barsakların dışarı doğru sarkmasıdır." %}
         </p>
     </div>
 </section>
@@ -26,113 +26,95 @@
 
         <article class="article-content">
 
-            <h2>Rahim sarkması nedir?</h2>
+            <h2>{% localize_text "Rahim sarkması nedir?" %}</h2>
 
             <p>
-                Uterin prolapsus; vajinal açıklıktan rahim, idrar torbası ve
-                barsakların dışarı doğru sarkmasıdır.
+                {% localize_text "Uterin prolapsus; vajinal açıklıktan rahim, idrar torbası ve barsakların dışarı doğru sarkmasıdır." %}
             </p>
 
             <p>
-                Bu yapıların hepsi birden sarkabileceği gibi, tek tek ya da ikili
-                kombinasyonlar şeklinde de sarkabilir. Özellikle menopoz sonrası
-                dönemde görülmektedir.
+                {% localize_text "Bu yapıların hepsi birden sarkabileceği gibi, tek tek ya da ikili kombinasyonlar şeklinde de sarkabilir. Özellikle menopoz sonrası dönemde görülmektedir." %}
             </p>
 
 
-            <h2>Risk faktörleri</h2>
+            <h2>{% localize_text "Risk faktörleri" %}</h2>
 
             <p>
-                Çok sayıda doğum yapmış olmak, zor doğum hikayesi, ileri yaş,
-                obezite ve açık tenli olmak temel risk faktörleridir.
+                {% localize_text "Çok sayıda doğum yapmış olmak, zor doğum hikayesi, ileri yaş, obezite ve açık tenli olmak temel risk faktörleridir." %}
             </p>
 
             <p>
-                Rahim sarkması ilerleyici bir durumdur ve bir kere ortaya çıktıktan
-                sonra sabit kalmaz ya da gerilemez.
+                {% localize_text "Rahim sarkması ilerleyici bir durumdur ve bir kere ortaya çıktıktan sonra sabit kalmaz ya da gerilemez." %}
             </p>
 
 
-            <h2>Belirtileri nelerdir?</h2>
+            <h2>{% localize_text "Belirtileri nelerdir?" %}</h2>
 
             <p>
-                Vajende ele gelen şişlik en sık başvuru sebebidir.
+                {% localize_text "Vajende ele gelen şişlik en sık başvuru sebebidir." %}
             </p>
 
             <p>
-                Bununla birlikte idrar torbasının sarkmasına bağlı idrar kaçırma,
-                idrar yapmada zorluk ve sık idrara çıkma; barsakların sarkmasına
-                bağlı defekasyon güçlüğü görülebilir.
+                {% localize_text "Bununla birlikte idrar torbasının sarkmasına bağlı idrar kaçırma, idrar yapmada zorluk ve sık idrara çıkma; barsakların sarkmasına bağlı defekasyon güçlüğü görülebilir." %}
             </p>
 
 
-            <h2>Tanı ve evreleme</h2>
+            <h2>{% localize_text "Tanı ve evreleme" %}</h2>
 
             <p>
-                Muayenede vajen duvarı, sarkan organlar ve sarkma dereceleri
-                değerlendirilir.
+                {% localize_text "Muayenede vajen duvarı, sarkan organlar ve sarkma dereceleri değerlendirilir." %}
             </p>
 
             <p>
-                Sarkmanın üç derecesi vardır ve birinci derecede minimal sarkma
-                görülürken, 3. evrede tüm organlar total olarak vajinal açıklıktan
-                dışarı çıkmıştır.
+                {% localize_text "Sarkmanın üç derecesi vardır ve birinci derecede minimal sarkma görülürken, 3. evrede tüm organlar total olarak vajinal açıklıktan dışarı çıkmıştır." %}
             </p>
 
 
-            <h2>Tedavi seçenekleri</h2>
+            <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
             <p>
-                Tedavi temelde Kegel egzersizleri, medikal yöntemler ve cerrahi
-                yöntemler olmak üzere üçe ayrılır.
+                {% localize_text "Tedavi temelde Kegel egzersizleri, medikal yöntemler ve cerrahi yöntemler olmak üzere üçe ayrılır." %}
             </p>
 
             <p>
-                Tedavi yöntemi kişinin beklentilerine, semptomların şiddetine,
-                ek hastalıklara ve hastalığın evresine göre kişiye özel olarak
-                belirlenir.
+                {% localize_text "Tedavi yöntemi kişinin beklentilerine, semptomların şiddetine, ek hastalıklara ve hastalığın evresine göre kişiye özel olarak belirlenir." %}
             </p>
 
 
-            <h2>Kegel egzersizleri ve diğer tedaviler</h2>
+            <h2>{% localize_text "Kegel egzersizleri ve diğer tedaviler" %}</h2>
 
             <p>
-                Kegel egzersizleri hastalığın her aşamasında önerilmektedir.
+                {% localize_text "Kegel egzersizleri hastalığın her aşamasında önerilmektedir." %}
             </p>
 
             <p>
-                Bununla birlikte erken evrelerde egzersizle birlikte vajinal lazer
-                uygulamaları kombine edilirken ileri evrelerde cerrahi tedavi daha
-                ön planda tutulmaktadır.
+                {% localize_text "Bununla birlikte erken evrelerde egzersizle birlikte vajinal lazer uygulamaları kombine edilirken ileri evrelerde cerrahi tedavi daha ön planda tutulmaktadır." %}
             </p>
 
 
-            <h2>Cerrahi tedavi</h2>
+            <h2>{% localize_text "Cerrahi tedavi" %}</h2>
 
             <p>
-                Cerrahide vajinal yolla ya da kapalı yöntemle cerrahiler
-                uygulanabilmektedir.
+                {% localize_text "Cerrahide vajinal yolla ya da kapalı yöntemle cerrahiler uygulanabilmektedir." %}
             </p>
 
             <p>
-                Burada cerrahın tecrübesi, merkezin şartları ve hastanın özellikleri
-                önem göstermektedir.
+                {% localize_text "Burada cerrahın tecrübesi, merkezin şartları ve hastanın özellikleri önem göstermektedir." %}
             </p>
 
 
             <div class="article-note">
-                <strong>Bilgilendirme Notu</strong>
+                <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                 <p>
-                    Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                    Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
+                    {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir." %}
                 </p>
             </div>
 
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:laparoscopic_sacrocolpopexy' %}">Laparoskopik Sakrokolpopeksi</a></li>
-                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                    <li><a href="{% url 'website:laparoscopic_sacrocolpopexy' %}">{% localize_text "Laparoskopik Sakrokolpopeksi" %}</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">{% localize_text "Ürojinekoloji ve Pelvik Taban Sorunları" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -141,25 +123,24 @@
         <aside class="article-sidebar">
 
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h3>Değerlendirme için randevu</h3>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
 
                 <p>
-                    Rahim sarkması ve tedavi seçenekleri hakkında kişisel
-                    değerlendirme için randevu oluşturabilirsiniz.
+                    {% localize_text "Rahim sarkması ve tedavi seçenekleri hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                    class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
                 {% include "website/appointment_address.html" %}
             </div>
 
             <a href="{% url 'website:patient_info' %}"
                class="article-back-link">
-                ← Tüm Bilgilendirme Yazıları
+                {% localize_text "← Tüm Bilgilendirme Yazıları" %}
             </a>
 
         </aside>

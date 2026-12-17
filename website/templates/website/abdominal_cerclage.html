@@ -1,85 +1,86 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Laparoskopik Abdominal Serklaj | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Laparoskopik abdominal serklajın kimlere ve ne zaman uygulanabileceği, ameliyatın riskleri ve doğum planlaması hakkında bilgi.{% endblock %}
+{% block title %}{% localize_text "Laparoskopik Abdominal Serklaj | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Laparoskopik abdominal serklajın kimlere ve ne zaman uygulanabileceği, ameliyatın riskleri ve doğum planlaması hakkında bilgi." %}{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · YÜKSEK RİSKLİ GEBELİK</span>
-        <h1>Laparoskopik Abdominal Serklaj (Kapalı Yöntemle Rahim Ağzı Dikişi)</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · YÜKSEK RİSKLİ GEBELİK" %}</span>
+        <h1>{% localize_text "Laparoskopik Abdominal Serklaj (Kapalı Yöntemle Rahim Ağzı Dikişi)" %}</h1>
         {% include "website/medical_information_note.html" %}
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p>Gebelik sırasında rahim ağzının doğum zamanına kadar kapalı kalması, bebeğin anne karnında sağlıklı bir şekilde gelişebilmesi açısından oldukça önemlidir. Ancak bazı kadınlarda rahim ağzı, gebeliğin erken dönemlerinde herhangi bir ağrı veya kasılma olmadan açılabilir. Rahim ağzı yetmezliği olarak adlandırılan bu durum, tekrarlayan gebelik kayıplarına ve erken doğuma neden olabilir.</p>
-            <p>Rahim ağzı yetmezliğinin tedavisinde genellikle vajinal yoldan rahim ağzına dikiş yerleştirilmesi tercih edilir. Ancak bu yöntemin başarısız olduğu veya uygulanamadığı hastalarda laparoskopik abdominal serklaj önemli bir tedavi seçeneğidir.</p>
-            <h2>Laparoskopik abdominal serklaj nedir?</h2>
-            <p>Laparoskopik abdominal serklaj, kapalı ameliyat yöntemi kullanılarak rahim ağzının rahimle birleştiği üst bölgeye özel ve dayanıklı bir cerrahi bant yerleştirilmesi işlemidir.</p>
-            <p>Vajinal serklajdan farklı olarak dikiş, rahim ağzının daha üst seviyesine yerleştirilir. Böylece rahim ağzının gebelik sırasında erken açılmasının önlenmesi ve gebeliğin daha ileri haftalara kadar devam etmesi amaçlanır.</p>
-            <h2>Kimlere uygulanabilir?</h2>
-            <p>Bu yöntem özellikle aşağıdaki durumlarda tercih edilebilir:</p>
+            <p>{% localize_text "Gebelik sırasında rahim ağzının doğum zamanına kadar kapalı kalması, bebeğin anne karnında sağlıklı bir şekilde gelişebilmesi açısından oldukça önemlidir. Ancak bazı kadınlarda rahim ağzı, gebeliğin erken dönemlerinde herhangi bir ağrı veya kasılma olmadan açılabilir. Rahim ağzı yetmezliği olarak adlandırılan bu durum, tekrarlayan gebelik kayıplarına ve erken doğuma neden olabilir." %}</p>
+            <p>{% localize_text "Rahim ağzı yetmezliğinin tedavisinde genellikle vajinal yoldan rahim ağzına dikiş yerleştirilmesi tercih edilir. Ancak bu yöntemin başarısız olduğu veya uygulanamadığı hastalarda laparoskopik abdominal serklaj önemli bir tedavi seçeneğidir." %}</p>
+            <h2>{% localize_text "Laparoskopik abdominal serklaj nedir?" %}</h2>
+            <p>{% localize_text "Laparoskopik abdominal serklaj, kapalı ameliyat yöntemi kullanılarak rahim ağzının rahimle birleştiği üst bölgeye özel ve dayanıklı bir cerrahi bant yerleştirilmesi işlemidir." %}</p>
+            <p>{% localize_text "Vajinal serklajdan farklı olarak dikiş, rahim ağzının daha üst seviyesine yerleştirilir. Böylece rahim ağzının gebelik sırasında erken açılmasının önlenmesi ve gebeliğin daha ileri haftalara kadar devam etmesi amaçlanır." %}</p>
+            <h2>{% localize_text "Kimlere uygulanabilir?" %}</h2>
+            <p>{% localize_text "Bu yöntem özellikle aşağıdaki durumlarda tercih edilebilir:" %}</p>
             <ul>
-            <li>Daha önce vajinal serklaj uygulanmasına rağmen gebelik kaybı veya çok erken doğum yaşayan kadınlarda,</li>
-            <li>Rahim ağzının vajinal serklaj uygulanamayacak kadar kısa olduğu durumlarda,</li>
-            <li>Daha önce rahim ağzına yönelik cerrahi işlemler nedeniyle rahim ağzının önemli bir bölümünün çıkarıldığı hastalarda,</li>
-            <li>Rahim ağzında doğuştan gelen veya sonradan oluşan anatomik bozuklukların bulunması durumunda,</li>
-            <li>Rahim ağzı yetmezliğine bağlı tekrarlayan gebelik kayıpları yaşayan ve vajinal serklaj için uygun olmayan hastalarda.</li>
+            <li>{% localize_text "Daha önce vajinal serklaj uygulanmasına rağmen gebelik kaybı veya çok erken doğum yaşayan kadınlarda," %}</li>
+            <li>{% localize_text "Rahim ağzının vajinal serklaj uygulanamayacak kadar kısa olduğu durumlarda," %}</li>
+            <li>{% localize_text "Daha önce rahim ağzına yönelik cerrahi işlemler nedeniyle rahim ağzının önemli bir bölümünün çıkarıldığı hastalarda," %}</li>
+            <li>{% localize_text "Rahim ağzında doğuştan gelen veya sonradan oluşan anatomik bozuklukların bulunması durumunda," %}</li>
+            <li>{% localize_text "Rahim ağzı yetmezliğine bağlı tekrarlayan gebelik kayıpları yaşayan ve vajinal serklaj için uygun olmayan hastalarda." %}</li>
             </ul>
-            <p>Her rahim ağzı yetmezliği olan hastaya abdominal serklaj uygulanması gerekmez. Tedavi yöntemi, hastanın önceki gebelik öyküsü ve rahim ağzının anatomik yapısı değerlendirilerek belirlenir.</p>
-            <h2>Ameliyat nasıl yapılır?</h2>
-            <p>Ameliyat genel anestezi altında gerçekleştirilir. Karın bölgesinde açılan birkaç küçük kesiden kamera ve özel cerrahi aletler yardımıyla karın içerisine ulaşılır.</p>
-            <p>Rahim ağzının rahimle birleştiği bölgeye, çevresindeki damarlar ve diğer organlar korunarak özel bir cerrahi bant yerleştirilir. Bu bant rahim ağzını destekleyerek gebelik sırasında erken açılmasını önlemeye yardımcı olur.</p>
-            <p>İşlem sırasında rahim boşluğuna girilmez ve rahmin gebelik taşıma kapasitesinin korunması amaçlanır.</p>
-            <p>Hastalar çoğunlukla ameliyatın ertesi günü taburcu edilebilir.</p>
-            <h2>Ne zaman yapılır?</h2>
-            <p>Laparoskopik abdominal serklaj tercihen gebelik oluşmadan önce gerçekleştirilir. Gebelik öncesinde yapılması, cerrahi işlemin teknik açıdan daha kolay gerçekleştirilmesine olanak sağlayabilir.</p>
-            <p>Ancak uygun hastalarda gebeliğin ilk üç ayında da uygulanabilir. Daha ileri gebelik haftalarında uygulanması ise özel değerlendirme gerektirir.</p>
-            <h2>Olası avantajları nelerdir?</h2>
+            <p>{% localize_text "Her rahim ağzı yetmezliği olan hastaya abdominal serklaj uygulanması gerekmez. Tedavi yöntemi, hastanın önceki gebelik öyküsü ve rahim ağzının anatomik yapısı değerlendirilerek belirlenir." %}</p>
+            <h2>{% localize_text "Ameliyat nasıl yapılır?" %}</h2>
+            <p>{% localize_text "Ameliyat genel anestezi altında gerçekleştirilir. Karın bölgesinde açılan birkaç küçük kesiden kamera ve özel cerrahi aletler yardımıyla karın içerisine ulaşılır." %}</p>
+            <p>{% localize_text "Rahim ağzının rahimle birleştiği bölgeye, çevresindeki damarlar ve diğer organlar korunarak özel bir cerrahi bant yerleştirilir. Bu bant rahim ağzını destekleyerek gebelik sırasında erken açılmasını önlemeye yardımcı olur." %}</p>
+            <p>{% localize_text "İşlem sırasında rahim boşluğuna girilmez ve rahmin gebelik taşıma kapasitesinin korunması amaçlanır." %}</p>
+            <p>{% localize_text "Hastalar çoğunlukla ameliyatın ertesi günü taburcu edilebilir." %}</p>
+            <h2>{% localize_text "Ne zaman yapılır?" %}</h2>
+            <p>{% localize_text "Laparoskopik abdominal serklaj tercihen gebelik oluşmadan önce gerçekleştirilir. Gebelik öncesinde yapılması, cerrahi işlemin teknik açıdan daha kolay gerçekleştirilmesine olanak sağlayabilir." %}</p>
+            <p>{% localize_text "Ancak uygun hastalarda gebeliğin ilk üç ayında da uygulanabilir. Daha ileri gebelik haftalarında uygulanması ise özel değerlendirme gerektirir." %}</p>
+            <h2>{% localize_text "Olası avantajları nelerdir?" %}</h2>
             <ul>
-            <li>Dikişin rahim ağzının daha üst seviyesine yerleştirilmesine olanak sağlar.</li>
-            <li>Vajinal serklajın başarısız olduğu uygun hastalarda gebelik kaybı ve erken doğum riskini azaltabilir.</li>
-            <li>Açık ameliyata göre daha küçük cerrahi kesiler kullanılır.</li>
-            <li>Ameliyat sonrası ağrı genellikle daha azdır.</li>
-            <li>Hastanede kalış ve günlük yaşama dönüş süresi genellikle daha kısadır.</li>
-            <li>Yerleştirilen dikiş sonraki gebeliklerde de kullanılabilir.</li>
-            <li>Her gebelikte yeniden serklaj ameliyatı yapılması gerekmeyebilir.</li>
+            <li>{% localize_text "Dikişin rahim ağzının daha üst seviyesine yerleştirilmesine olanak sağlar." %}</li>
+            <li>{% localize_text "Vajinal serklajın başarısız olduğu uygun hastalarda gebelik kaybı ve erken doğum riskini azaltabilir." %}</li>
+            <li>{% localize_text "Açık ameliyata göre daha küçük cerrahi kesiler kullanılır." %}</li>
+            <li>{% localize_text "Ameliyat sonrası ağrı genellikle daha azdır." %}</li>
+            <li>{% localize_text "Hastanede kalış ve günlük yaşama dönüş süresi genellikle daha kısadır." %}</li>
+            <li>{% localize_text "Yerleştirilen dikiş sonraki gebeliklerde de kullanılabilir." %}</li>
+            <li>{% localize_text "Her gebelikte yeniden serklaj ameliyatı yapılması gerekmeyebilir." %}</li>
             </ul>
-            <h2>Riskleri nelerdir?</h2>
-            <p>Her cerrahi işlemde olduğu gibi laparoskopik abdominal serklajın da bazı riskleri bulunmaktadır.</p>
-            <p>Kanama, enfeksiyon, rahim çevresindeki damarların veya komşu organların yaralanması ve anesteziye bağlı komplikasyonlar görülebilir. Gebelik sırasında gerçekleştirilen işlemlerde gebelik kaybı riski de bulunmaktadır.</p>
-            <p>Bu nedenle ameliyatın ileri laparoskopik cerrahi konusunda deneyimli hekimler tarafından gerçekleştirilmesi önemlidir.</p>
-            <h2>Gebe kalmaya engel olur mu?</h2>
-            <p>Gebelik öncesinde uygulanan abdominal serklaj, genel olarak doğal yollarla gebe kalmaya engel değildir. Yerleştirilen cerrahi bant rahim ağzını destekler ancak sperm geçişini engelleyecek şekilde rahim ağzını tamamen kapatmaz.</p>
-            <p>Tüp bebek tedavisi uygulanması gereken hastalarda da çoğunlukla embriyo transferi gerçekleştirilebilir.</p>
-            <h2>Doğum nasıl planlanır?</h2>
-            <p>Abdominal serklaj dikişi yerinde olduğu sürece vajinal doğum yapılamaz. Bu nedenle doğumun sezaryen ile gerçekleştirilmesi gerekir.</p>
-            <p>Gebeliğin sorunsuz ilerlemesi durumunda sezaryen genellikle 37–39. gebelik haftaları arasında planlanır.</p>
-            <h2>Dikişin alınması gerekir mi?</h2>
-            <p>Abdominal serklajın en önemli özelliklerinden biri, yerleştirilen dikişin uzun süre vücutta bırakılabilmesidir.</p>
-            <p>Sezaryen sırasında dikişin alınması zorunlu değildir. İlerleyen yıllarda tekrar gebelik planlayan kadınlarda dikiş yerinde bırakılarak sonraki gebeliklerde de koruyucu etkisinden yararlanılabilir.</p>
-            <p>Tıbbi bir gereklilik oluşması durumunda ise cerrahi yöntemle çıkarılabilir.</p>
-            <h2>Başarı oranları nasıldır?</h2>
-            <p>Bilimsel çalışmalar, doğru hasta seçimi yapıldığında abdominal serklajın oldukça başarılı sonuçlar sağlayabildiğini göstermektedir. Bazı hasta serilerinde canlı doğum oranları %90&#x27;ın üzerinde bildirilmektedir.</p>
-            <p>Ancak başarı oranları hastanın önceki gebelik öyküsüne, eşlik eden sağlık sorunlarına ve gebelik sırasında gelişebilecek diğer komplikasyonlara göre değişiklik gösterebilir. Abdominal serklaj, tüm erken doğum ve gebelik kayıplarını kesin olarak önleyen bir yöntem değildir.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Riskleri nelerdir?" %}</h2>
+            <p>{% localize_text "Her cerrahi işlemde olduğu gibi laparoskopik abdominal serklajın da bazı riskleri bulunmaktadır." %}</p>
+            <p>{% localize_text "Kanama, enfeksiyon, rahim çevresindeki damarların veya komşu organların yaralanması ve anesteziye bağlı komplikasyonlar görülebilir. Gebelik sırasında gerçekleştirilen işlemlerde gebelik kaybı riski de bulunmaktadır." %}</p>
+            <p>{% localize_text "Bu nedenle ameliyatın ileri laparoskopik cerrahi konusunda deneyimli hekimler tarafından gerçekleştirilmesi önemlidir." %}</p>
+            <h2>{% localize_text "Gebe kalmaya engel olur mu?" %}</h2>
+            <p>{% localize_text "Gebelik öncesinde uygulanan abdominal serklaj, genel olarak doğal yollarla gebe kalmaya engel değildir. Yerleştirilen cerrahi bant rahim ağzını destekler ancak sperm geçişini engelleyecek şekilde rahim ağzını tamamen kapatmaz." %}</p>
+            <p>{% localize_text "Tüp bebek tedavisi uygulanması gereken hastalarda da çoğunlukla embriyo transferi gerçekleştirilebilir." %}</p>
+            <h2>{% localize_text "Doğum nasıl planlanır?" %}</h2>
+            <p>{% localize_text "Abdominal serklaj dikişi yerinde olduğu sürece vajinal doğum yapılamaz. Bu nedenle doğumun sezaryen ile gerçekleştirilmesi gerekir." %}</p>
+            <p>{% localize_text "Gebeliğin sorunsuz ilerlemesi durumunda sezaryen genellikle 37–39. gebelik haftaları arasında planlanır." %}</p>
+            <h2>{% localize_text "Dikişin alınması gerekir mi?" %}</h2>
+            <p>{% localize_text "Abdominal serklajın en önemli özelliklerinden biri, yerleştirilen dikişin uzun süre vücutta bırakılabilmesidir." %}</p>
+            <p>{% localize_text "Sezaryen sırasında dikişin alınması zorunlu değildir. İlerleyen yıllarda tekrar gebelik planlayan kadınlarda dikiş yerinde bırakılarak sonraki gebeliklerde de koruyucu etkisinden yararlanılabilir." %}</p>
+            <p>{% localize_text "Tıbbi bir gereklilik oluşması durumunda ise cerrahi yöntemle çıkarılabilir." %}</p>
+            <h2>{% localize_text "Başarı oranları nasıldır?" %}</h2>
+            <p>{% localize_text "Bilimsel çalışmalar, doğru hasta seçimi yapıldığında abdominal serklajın oldukça başarılı sonuçlar sağlayabildiğini göstermektedir. Bazı hasta serilerinde canlı doğum oranları %90&#x27;ın üzerinde bildirilmektedir." %}</p>
+            <p>{% localize_text "Ancak başarı oranları hastanın önceki gebelik öyküsüne, eşlik eden sağlık sorunlarına ve gebelik sırasında gelişebilecek diğer komplikasyonlara göre değişiklik gösterebilir. Abdominal serklaj, tüm erken doğum ve gebelik kayıplarını kesin olarak önleyen bir yöntem değildir." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:cerclage' %}">Serklaj (Rahim Ağzı Dikişi)</a></li>
-                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                    <li><a href="{% url 'website:cerclage' %}">{% localize_text "Serklaj (Rahim Ağzı Dikişi)" %}</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">{% localize_text "Yüksek Riskli Gebelik Takibi" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:patient_info' %}" class="article-back-link">← Tüm Bilgilendirme Yazıları</a>
+            <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Tüm Bilgilendirme Yazıları" %}</a>
         </aside>
     </div>
 </section>

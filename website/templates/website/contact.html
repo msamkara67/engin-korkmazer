@@ -1,20 +1,20 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}İletişim ve Randevu | Doç. Dr. Engin Korkmazer | Bursa{% endblock %}
+{% block title %}{% localize_text "İletişim ve Randevu | Doç. Dr. Engin Korkmazer | Bursa" %}{% endblock %}
 
-{% block meta_description %}Doç. Dr. Engin Korkmazer'in Bursa Nilüfer'deki muayenehane adresi, ulaşım bilgileri ve online randevu seçeneklerine ulaşın.{% endblock %}
+{% block meta_description %}{% localize_text "Doç. Dr. Engin Korkmazer'in Bursa Nilüfer'deki muayenehane adresi, ulaşım bilgileri ve online randevu seçeneklerine ulaşın." %}{% endblock %}
 
 {% block content %}
 
 <section class="contact-hero">
     <div class="container">
-        <span class="section-kicker">İLETİŞİM</span>
+        <span class="section-kicker">{% localize_text "İLETİŞİM" %}</span>
 
-        <h1>İletişim ve<br>Randevu</h1>
+        <h1>{% localize_text "İletişim ve" %}<br>{% localize_text "Randevu" %}</h1>
 
         <p>
-            Muayenehane konumu, ulaşım bilgileri ve randevu seçeneklerine
-            aşağıdan ulaşabilirsiniz.
+            {% localize_text "Muayenehane konumu, ulaşım bilgileri ve randevu seçeneklerine aşağıdan ulaşabilirsiniz." %}
         </p>
     </div>
 </section>
@@ -26,60 +26,58 @@
         <div class="contact-details">
 
             <div class="contact-item">
-                <span class="contact-label">MUAYENEHANE</span>
+                <span class="contact-label">{% localize_text "MUAYENEHANE" %}</span>
 
-                <h2>Doç. Dr. Engin Korkmazer</h2>
+                <h2>{% localize_text "Doç. Dr. Engin Korkmazer" %}</h2>
 
                 <p>
-                    Barış Mahallesi, Sümer Sokak No:2<br>
-                    Sinanoğlu Apartmanı, Kat 1<br>
-                    Bağımsız Bölüm No:3<br>
-                    Nilüfer / Bursa
+                    {% localize_text "Barış Mahallesi, Sümer Sokak No:2" %}<br>
+                    {% localize_text "Sinanoğlu Apartmanı, Kat 1" %}<br>
+                    {% localize_text "Bağımsız Bölüm No:3" %}<br>
+                    {% localize_text "Nilüfer / Bursa" %}
                 </p>
 
                 <p>
-                    <strong>Telefon:</strong>
+                    <strong>{% localize_text "Telefon:" %}</strong>
                     <a href="tel:+905449128662" class="contact-text-link">
-                        0544 912 86 62
+                        {% localize_text "0544 912 86 62" %}
                     </a>
                     <br>
 
-                    <strong>WhatsApp:</strong>
+                    <strong>{% localize_text "WhatsApp:" %}</strong>
                     <a href="https://wa.me/905449128662"
                     target="_blank"
                     rel="noopener"
                     class="contact-text-link">
-                        0544 912 86 62
+                        {% localize_text "0544 912 86 62" %}
                     </a>
                 </p>
             </div>
 
 
             <div class="contact-item">
-                <span class="contact-label">RANDEVU</span>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                <h2>Randevu Oluşturun</h2>
+                <h2>{% localize_text "Randevu Oluşturun" %}</h2>
 
                 <p>
-                    Muayene ve değerlendirme için online randevu
-                    oluşturabilirsiniz.
+                    {% localize_text "Muayene ve değerlendirme için online randevu oluşturabilirsiniz." %}
                 </p>
 
                 <a href="tel:+905449128662"
                     class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                    Randevu Al
+                    {% localize_text "Randevu Al" %}
                 </a>
             </div>
 
 
             <div class="contact-item">
-                <span class="contact-label">ULAŞIM</span>
+                <span class="contact-label">{% localize_text "ULAŞIM" %}</span>
 
-                <h2>Yol Tarifi</h2>
+                <h2>{% localize_text "Yol Tarifi" %}</h2>
 
                 <p>
-                    Muayenehanenin konumunu harita üzerinden görüntüleyebilir
-                    ve yol tarifi alabilirsiniz.
+                    {% localize_text "Muayenehanenin konumunu harita üzerinden görüntüleyebilir ve yol tarifi alabilirsiniz." %}
                 </p>
 
                 <a
@@ -88,7 +86,7 @@
                     rel="noopener"
                     class="contact-text-link"
                 >
-                    Google Maps'te Aç →
+                    {% localize_text "Google Maps'te Aç →" %}
                 </a>
             </div>
 
@@ -104,7 +102,7 @@
                 style="border:0;"
                 loading="lazy"
                 referrerpolicy="no-referrer-when-downgrade"
-                title="Doç. Dr. Engin Korkmazer Muayenehane Konumu">
+                title="{% localize_text "Doç. Dr. Engin Korkmazer Muayenehane Konumu" %}">
             </iframe>
 
         </div>

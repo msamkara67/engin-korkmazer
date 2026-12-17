@@ -1,66 +1,67 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Amniyosentez Nasıl Yapılır? | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Amniyosentezin hangi durumlarda yapıldığı, uygulanışı, riskleri ve araştırılan genetik hastalıklar hakkında bilgilendirme.{% endblock %}
+{% block title %}{% localize_text "Amniyosentez Nasıl Yapılır? | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Amniyosentezin hangi durumlarda yapıldığı, uygulanışı, riskleri ve araştırılan genetik hastalıklar hakkında bilgilendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME · YÜKSEK RİSKLİ GEBELİK</span>
-        <h1>Amniyosentez</h1>
+        <span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · YÜKSEK RİSKLİ GEBELİK" %}</span>
+        <h1>{% localize_text "Amniyosentez" %}</h1>
         {% include "website/medical_information_note.html" %}
-        <p>Amniyosentez işlemi, tanısal incelemeler ve işlem öncesinde bilinmesi gerekenler.</p>
+        <p>{% localize_text "Amniyosentez işlemi, tanısal incelemeler ve işlem öncesinde bilinmesi gerekenler." %}</p>
     </div>
 </section>
 <section class="article-page">
     <div class="container article-layout">
         <article class="article-content">
-            <p><strong>Amniyosentez</strong>, gebelik sırasında bebeğin içinde bulunduğu amniyon sıvısından ince bir iğne yardımıyla örnek alınması işlemidir. Bu sıvının içinde bebeğe ait hücreler bulunur. Alınan örnek laboratuvarda incelenerek bebeğin bazı genetik ve kromozomal hastalıkları taşıyıp taşımadığı araştırılabilir.</p>
+            <p><strong>{% localize_text "Amniyosentez" %}</strong>{% localize_text ", gebelik sırasında bebeğin içinde bulunduğu amniyon sıvısından ince bir iğne yardımıyla örnek alınması işlemidir. Bu sıvının içinde bebeğe ait hücreler bulunur. Alınan örnek laboratuvarda incelenerek bebeğin bazı genetik ve kromozomal hastalıkları taşıyıp taşımadığı araştırılabilir." %}</p>
 
-            <h2>Amniyosentez hangi durumlarda yapılır?</h2>
-            <p>Amniyosentez her gebeye rutin olarak yapılan bir işlem değildir. Genellikle aşağıdaki durumlarda önerilebilir:</p>
+            <h2>{% localize_text "Amniyosentez hangi durumlarda yapılır?" %}</h2>
+            <p>{% localize_text "Amniyosentez her gebeye rutin olarak yapılan bir işlem değildir. Genellikle aşağıdaki durumlarda önerilebilir:" %}</p>
             <ul>
-                <li>İkili test, üçlü test veya NIPT gibi tarama testlerinde kromozomal hastalık açısından yüksek risk saptanması.</li>
-                <li>Ultrason incelemesinde bebeğe ait bazı gelişim farklılıklarının görülmesi.</li>
-                <li>Ailede bilinen kalıtsal bir hastalık bulunması ve bebeğin bu hastalık açısından değerlendirilmesinin gerekmesi.</li>
-                <li>Önceki gebelikte kromozomal veya genetik bir hastalık saptanmış olması.</li>
-                <li>Doktorun, gebeliğe özgü bulgular nedeniyle kesin tanıya yönelik genetik inceleme önermesi.</li>
+                <li>{% localize_text "İkili test, üçlü test veya NIPT gibi tarama testlerinde kromozomal hastalık açısından yüksek risk saptanması." %}</li>
+                <li>{% localize_text "Ultrason incelemesinde bebeğe ait bazı gelişim farklılıklarının görülmesi." %}</li>
+                <li>{% localize_text "Ailede bilinen kalıtsal bir hastalık bulunması ve bebeğin bu hastalık açısından değerlendirilmesinin gerekmesi." %}</li>
+                <li>{% localize_text "Önceki gebelikte kromozomal veya genetik bir hastalık saptanmış olması." %}</li>
+                <li>{% localize_text "Doktorun, gebeliğe özgü bulgular nedeniyle kesin tanıya yönelik genetik inceleme önermesi." %}</li>
             </ul>
 
-            <h2>Amniyosentez nasıl yapılır?</h2>
-            <p>İşlem öncesinde ultrasonla bebeğin, plasentanın ve amniyon sıvısının yeri belirlenir. Ardından karın cildi uygun şekilde temizlenir ve ultrason eşliğinde ince bir iğne ile anne karnından girilerek az miktarda amniyon sıvısı alınır.</p>
-            <p>İşlem genellikle birkaç dakika sürer. Çoğunlukla anestezi gerektirmez. İğne, bebeğe zarar vermemek için ultrason eşliğinde dikkatle ilerletilir.</p>
-            <p>Alınan sıvı laboratuvara gönderilir. Yapılacak incelemeye göre sonuçlar birkaç gün içinde veya birkaç hafta içerisinde çıkabilir.</p>
+            <h2>{% localize_text "Amniyosentez nasıl yapılır?" %}</h2>
+            <p>{% localize_text "İşlem öncesinde ultrasonla bebeğin, plasentanın ve amniyon sıvısının yeri belirlenir. Ardından karın cildi uygun şekilde temizlenir ve ultrason eşliğinde ince bir iğne ile anne karnından girilerek az miktarda amniyon sıvısı alınır." %}</p>
+            <p>{% localize_text "İşlem genellikle birkaç dakika sürer. Çoğunlukla anestezi gerektirmez. İğne, bebeğe zarar vermemek için ultrason eşliğinde dikkatle ilerletilir." %}</p>
+            <p>{% localize_text "Alınan sıvı laboratuvara gönderilir. Yapılacak incelemeye göre sonuçlar birkaç gün içinde veya birkaç hafta içerisinde çıkabilir." %}</p>
 
-            <h2>Amniyosentez bebeğe zarar verir mi?</h2>
-            <p>Amniyosentez deneyimli kişiler tarafından, uygun koşullarda ve ultrason eşliğinde yapıldığında genel olarak güvenli bir işlemdir. Bununla birlikte tamamen risksiz değildir.</p>
-            <p>En önemli risk, gebeliğin kaybedilmesidir. İşleme bağlı düşük riski binde 1 kadardır. Ayrıca nadiren su gelmesi, enfeksiyon veya kanama görülebilir.</p>
-            <p>İşlem sonrasında hafif, kısa süreli kramp hissedilebilir. Şiddetli karın ağrısı, ateş, vajinal kanama veya vajinadan sıvı gelmesi durumunda vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır.</p>
+            <h2>{% localize_text "Amniyosentez bebeğe zarar verir mi?" %}</h2>
+            <p>{% localize_text "Amniyosentez deneyimli kişiler tarafından, uygun koşullarda ve ultrason eşliğinde yapıldığında genel olarak güvenli bir işlemdir. Bununla birlikte tamamen risksiz değildir." %}</p>
+            <p>{% localize_text "En önemli risk, gebeliğin kaybedilmesidir. İşleme bağlı düşük riski binde 1 kadardır. Ayrıca nadiren su gelmesi, enfeksiyon veya kanama görülebilir." %}</p>
+            <p>{% localize_text "İşlem sonrasında hafif, kısa süreli kramp hissedilebilir. Şiddetli karın ağrısı, ateş, vajinal kanama veya vajinadan sıvı gelmesi durumunda vakit kaybetmeden sağlık kuruluşuna başvurulmalıdır." %}</p>
 
-            <h2>Amniyosentez hangi hastalıkları gösterir?</h2>
-            <p>Amniyosentez, incelenen örnekteki genetik materyalin değerlendirilmesini sağlar. Yapılan teste bağlı olarak Down sendromu, Edwards sendromu, Patau sendromu ve belirli genetik hastalıklar araştırılabilir.</p>
-            <p>Ancak <strong>amniyosentez bütün hastalıkları göstermez.</strong> Amniyosentez ile genetik hastalıklara bakılabilirken, gelişimsel bozukluklar amniyosentez ile değerlendirilemez. Hangi hastalıkların saptanabileceği, istenen laboratuvar testlerine bağlıdır. Normal sonuç alınması, bebeğin tüm hastalıklardan tamamen uzak olduğu anlamına gelmez.</p>
+            <h2>{% localize_text "Amniyosentez hangi hastalıkları gösterir?" %}</h2>
+            <p>{% localize_text "Amniyosentez, incelenen örnekteki genetik materyalin değerlendirilmesini sağlar. Yapılan teste bağlı olarak Down sendromu, Edwards sendromu, Patau sendromu ve belirli genetik hastalıklar araştırılabilir." %}</p>
+            <p>{% localize_text "Ancak" %} <strong>{% localize_text "amniyosentez bütün hastalıkları göstermez." %}</strong> {% localize_text "Amniyosentez ile genetik hastalıklara bakılabilirken, gelişimsel bozukluklar amniyosentez ile değerlendirilemez. Hangi hastalıkların saptanabileceği, istenen laboratuvar testlerine bağlıdır. Normal sonuç alınması, bebeğin tüm hastalıklardan tamamen uzak olduğu anlamına gelmez." %}</p>
 
-            <h2>Amniyosentez yaptırmak zorunlu mudur?</h2>
-            <p>Hayır. Amniyosentez, anne adayının bilgilendirilmesi ve onamı ile yapılan bir tanı işlemidir. Tarama testleri risk hakkında bilgi verirken amniyosentez, araştırılan hastalıklar açısından daha kesin tanı sağlayabilir.</p>
-            <p>İşlem öncesinde beklenen yararlar, olası riskler, alternatifler ve sonuçların gebelik yönetimini nasıl etkileyebileceği doktorla birlikte değerlendirilmelidir.</p>
-        <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <h2>{% localize_text "Amniyosentez yaptırmak zorunlu mudur?" %}</h2>
+            <p>{% localize_text "Hayır. Amniyosentez, anne adayının bilgilendirilmesi ve onamı ile yapılan bir tanı işlemidir. Tarama testleri risk hakkında bilgi verirken amniyosentez, araştırılan hastalıklar açısından daha kesin tanı sağlayabilir." %}</p>
+            <p>{% localize_text "İşlem öncesinde beklenen yararlar, olası riskler, alternatifler ve sonuçların gebelik yönetimini nasıl etkileyebileceği doktorla birlikte değerlendirilmelidir." %}</p>
+        <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:cvs' %}">CVS (Plasenta Biyopsisi)</a></li>
-                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                    <li><a href="{% url 'website:cvs' %}">{% localize_text "CVS (Plasenta Biyopsisi)" %}</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">{% localize_text "Yüksek Riskli Gebelik Takibi" %}</a></li>
                 </ul>
             </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
-                <span class="contact-label">RANDEVU</span>
-                <h3>Değerlendirme için randevu</h3>
-                <p>Kişisel değerlendirme için randevu oluşturabilirsiniz.</p>
-                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">Randevu Al</a>
+                <span class="contact-label">{% localize_text "RANDEVU" %}</span>
+                <h3>{% localize_text "Değerlendirme için randevu" %}</h3>
+                <p>{% localize_text "Kişisel değerlendirme için randevu oluşturabilirsiniz." %}</p>
+                <a href="tel:+905449128662" class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">{% localize_text "Randevu Al" %}</a>
                 {% include "website/appointment_address.html" %}
             </div>
-            <a href="{% url 'website:patient_info' %}" class="article-back-link">← Tüm Bilgilendirme Yazıları</a>
+            <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Tüm Bilgilendirme Yazıları" %}</a>
         </aside>
     </div>
 </section>

@@ -1,22 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}İleri Laparoskopik Cerrahi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "İleri Laparoskopik Cerrahi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Bursa'da ileri laparoskopik cerrahi; miyom, endometriozis, yumurtalık kistleri ve histerektomi gibi jinekolojik ameliyatlarda kapalı cerrahi seçenekleri hakkında bilgi alın.{% endblock %}
+{% block meta_description %}{% localize_text "Bursa'da ileri laparoskopik cerrahi; miyom, endometriozis, yumurtalık kistleri ve histerektomi gibi jinekolojik ameliyatlarda kapalı cerrahi seçenekleri hakkında bilgi alın." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">UZMANLIK ALANI · İLERİ LAPAROSKOPİK CERRAHİ</span>
+        <span class="section-kicker">{% localize_text "UZMANLIK ALANI · İLERİ LAPAROSKOPİK CERRAHİ" %}</span>
 
-        <h1>İleri Laparoskopik Cerrahi</h1>
+        <h1>{% localize_text "İleri Laparoskopik Cerrahi" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Laparoskopik cerrahi, jinekolojik hastalıkların karında açılan küçük
-            kesilerden kamera ve özel cerrahi aletler kullanılarak tedavi edildiği
-            minimal invaziv bir cerrahi yaklaşımdır.
+            {% localize_text "Laparoskopik cerrahi, jinekolojik hastalıkların karında açılan küçük kesilerden kamera ve özel cerrahi aletler kullanılarak tedavi edildiği minimal invaziv bir cerrahi yaklaşımdır." %}
         </p>
     </div>
 </section>
@@ -29,118 +28,97 @@
 
             <article class="article-content">
 
-                <h2>Laparoskopik cerrahi nedir?</h2>
+                <h2>{% localize_text "Laparoskopik cerrahi nedir?" %}</h2>
 
                 <p>
-                    Laparoskopik cerrahide karın bölgesinde büyük bir kesi yerine
-                    küçük kesilerden kamera ve cerrahi aletler yerleştirilir.
-                    Cerrah operasyon alanını yüksek çözünürlüklü görüntüleme
-                    sistemleri yardımıyla değerlendirir.
+                    {% localize_text "Laparoskopik cerrahide karın bölgesinde büyük bir kesi yerine küçük kesilerden kamera ve cerrahi aletler yerleştirilir. Cerrah operasyon alanını yüksek çözünürlüklü görüntüleme sistemleri yardımıyla değerlendirir." %}
                 </p>
 
                 <p>
-                    Uygun hastalarda bu yöntem açık cerrahiye kıyasla daha küçük
-                    kesiler, daha az ameliyat sonrası ağrı ve günlük yaşama daha
-                    hızlı dönüş gibi avantajlar sağlayabilir.
+                    {% localize_text "Uygun hastalarda bu yöntem açık cerrahiye kıyasla daha küçük kesiler, daha az ameliyat sonrası ağrı ve günlük yaşama daha hızlı dönüş gibi avantajlar sağlayabilir." %}
                 </p>
 
 
-                <h2>Hangi hastalıklarda uygulanabilir?</h2>
+                <h2>{% localize_text "Hangi hastalıklarda uygulanabilir?" %}</h2>
 
                 <p>
-                    İleri laparoskopik cerrahi birçok jinekolojik hastalığın
-                    tedavisinde kullanılabilir.
+                    {% localize_text "İleri laparoskopik cerrahi birçok jinekolojik hastalığın tedavisinde kullanılabilir." %}
                 </p>
 
                 <ul>
-                    <li>Miyomlar</li>
-                    <li>Endometriozis</li>
-                    <li>Yumurtalık kistleri</li>
-                    <li>Laparoskopik histerektomi</li>
-                    <li>Pelvik yapışıklıklar</li>
-                    <li>Bazı ürojinekolojik cerrahiler</li>
-                    <li>Uygun hastalarda bazı jinekolojik onkoloji ameliyatları</li>
+                    <li>{% localize_text "Miyomlar" %}</li>
+                    <li>{% localize_text "Endometriozis" %}</li>
+                    <li>{% localize_text "Yumurtalık kistleri" %}</li>
+                    <li>{% localize_text "Laparoskopik histerektomi" %}</li>
+                    <li>{% localize_text "Pelvik yapışıklıklar" %}</li>
+                    <li>{% localize_text "Bazı ürojinekolojik cerrahiler" %}</li>
+                    <li>{% localize_text "Uygun hastalarda bazı jinekolojik onkoloji ameliyatları" %}</li>
                 </ul>
 
 
-                <h2>İleri laparoskopik cerrahinin avantajları</h2>
+                <h2>{% localize_text "İleri laparoskopik cerrahinin avantajları" %}</h2>
 
                 <p>
-                    Hastanın klinik durumuna ve yapılacak ameliyatın kapsamına
-                    bağlı olarak laparoskopik cerrahi bazı avantajlar sağlayabilir.
+                    {% localize_text "Hastanın klinik durumuna ve yapılacak ameliyatın kapsamına bağlı olarak laparoskopik cerrahi bazı avantajlar sağlayabilir." %}
                 </p>
 
                 <ul>
-                    <li>Daha küçük cerrahi kesiler</li>
-                    <li>Daha az ameliyat sonrası ağrı</li>
-                    <li>Daha kısa hastanede kalış süresi</li>
-                    <li>Günlük yaşama daha hızlı dönüş</li>
-                    <li>Daha küçük ameliyat izleri</li>
+                    <li>{% localize_text "Daha küçük cerrahi kesiler" %}</li>
+                    <li>{% localize_text "Daha az ameliyat sonrası ağrı" %}</li>
+                    <li>{% localize_text "Daha kısa hastanede kalış süresi" %}</li>
+                    <li>{% localize_text "Günlük yaşama daha hızlı dönüş" %}</li>
+                    <li>{% localize_text "Daha küçük ameliyat izleri" %}</li>
                 </ul>
 
 
-                <h2>Endometriozis cerrahisi</h2>
+                <h2>{% localize_text "Endometriozis cerrahisi" %}</h2>
 
                 <p>
-                    İleri endometriozis vakalarında hastalığın pelvis içerisinde
-                    farklı organları ve dokuları etkileyebilmesi nedeniyle cerrahi
-                    planlama özel önem taşır.
+                    {% localize_text "İleri endometriozis vakalarında hastalığın pelvis içerisinde farklı organları ve dokuları etkileyebilmesi nedeniyle cerrahi planlama özel önem taşır." %}
                 </p>
 
                 <p>
-                    Cerrahinin kapsamı hastalığın yaygınlığı, hastanın şikâyetleri
-                    ve gelecekteki gebelik planı dikkate alınarak belirlenir.
+                    {% localize_text "Cerrahinin kapsamı hastalığın yaygınlığı, hastanın şikâyetleri ve gelecekteki gebelik planı dikkate alınarak belirlenir." %}
                 </p>
 
 
-                <h2>Miyom ve yumurtalık kisti cerrahisi</h2>
+                <h2>{% localize_text "Miyom ve yumurtalık kisti cerrahisi" %}</h2>
 
                 <p>
-                    Uygun hastalarda miyomların veya yumurtalık kistlerinin
-                    çıkarılmasında laparoskopik yöntemler kullanılabilir.
-                    Cerrahi yaklaşım oluşumların büyüklüğü, sayısı ve yerleşimine
-                    göre kişiye özel olarak planlanır.
+                    {% localize_text "Uygun hastalarda miyomların veya yumurtalık kistlerinin çıkarılmasında laparoskopik yöntemler kullanılabilir. Cerrahi yaklaşım oluşumların büyüklüğü, sayısı ve yerleşimine göre kişiye özel olarak planlanır." %}
                 </p>
 
 
-                <h2>Laparoskopik histerektomi</h2>
+                <h2>{% localize_text "Laparoskopik histerektomi" %}</h2>
 
                 <p>
-                    Rahmin cerrahi olarak çıkarılması gereken uygun hastalarda
-                    histerektomi laparoskopik yöntemle gerçekleştirilebilir.
+                    {% localize_text "Rahmin cerrahi olarak çıkarılması gereken uygun hastalarda histerektomi laparoskopik yöntemle gerçekleştirilebilir." %}
                 </p>
 
                 <p>
-                    Hangi cerrahi yöntemin uygun olduğuna hastanın hastalığı,
-                    önceki ameliyatları, muayene ve görüntüleme bulguları
-                    değerlendirilerek karar verilir.
+                    {% localize_text "Hangi cerrahi yöntemin uygun olduğuna hastanın hastalığı, önceki ameliyatları, muayene ve görüntüleme bulguları değerlendirilerek karar verilir." %}
                 </p>
 
 
-                <h2>Cerrahi planlama</h2>
+                <h2>{% localize_text "Cerrahi planlama" %}</h2>
 
                 <p>
-                    Her hasta laparoskopik cerrahi için aynı özelliklere sahip
-                    değildir. Cerrahi yöntem seçilirken hastanın genel sağlık
-                    durumu, hastalığın tipi ve yaygınlığı, önceki ameliyatlar
-                    ve diğer klinik faktörler birlikte değerlendirilir.
+                    {% localize_text "Her hasta laparoskopik cerrahi için aynı özelliklere sahip değildir. Cerrahi yöntem seçilirken hastanın genel sağlık durumu, hastalığın tipi ve yaygınlığı, önceki ameliyatlar ve diğer klinik faktörler birlikte değerlendirilir." %}
                 </p>
 
 
                 <div class="article-note">
-                    <strong>Bilgilendirme Notu</strong>
+                    <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                     <p>
-                        Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                        Tanı ve cerrahi tedavi planı için kişisel tıbbi değerlendirme
-                        gereklidir.
+                        {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve cerrahi tedavi planı için kişisel tıbbi değerlendirme gereklidir." %}
                     </p>
                 </div>
 
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">Rahim Koruyucu Kapalı Miyom Ameliyatı</a></li>
-                    <li><a href="{% url 'website:laparoscopic_hysterectomy' %}">Kapalı Rahim Alma Ameliyatı (Histerektomi)</a></li>
+                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">{% localize_text "Rahim Koruyucu Kapalı Miyom Ameliyatı" %}</a></li>
+                    <li><a href="{% url 'website:laparoscopic_hysterectomy' %}">{% localize_text "Kapalı Rahim Alma Ameliyatı (Histerektomi)" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -149,25 +127,24 @@
             <aside class="article-sidebar">
 
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                    <h3>Cerrahi değerlendirme için randevu</h3>
+                    <h3>{% localize_text "Cerrahi değerlendirme için randevu" %}</h3>
 
                     <p>
-                        Laparoskopik cerrahi seçenekleriniz hakkında kişisel
-                        değerlendirme için randevu oluşturabilirsiniz.
+                        {% localize_text "Laparoskopik cerrahi seçenekleriniz hakkında kişisel değerlendirme için randevu oluşturabilirsiniz." %}
                     </p>
 
                     <a href="tel:+905449128662"
                        class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                        Randevu Al
+                        {% localize_text "Randevu Al" %}
                     </a>
                 {% include "website/appointment_address.html" %}
                 </div>
 
                 <a href="{% url 'website:expertise' %}"
                    class="article-back-link">
-                    ← Tüm Uzmanlık Alanları
+                    {% localize_text "← Tüm Uzmanlık Alanları" %}
                 </a>
 
             </aside>

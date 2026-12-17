@@ -1,22 +1,21 @@
 {% extends "website/base.html" %}
+{% load language %}
 
-{% block title %}Ürojinekoloji ve Pelvik Taban Sorunları | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}{% localize_text "Ürojinekoloji ve Pelvik Taban Sorunları | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
 
-{% block meta_description %}Bursa'da ürojinekoloji; idrar kaçırma, pelvik organ sarkması ve pelvik taban problemlerinin değerlendirilmesi ve tedavi seçenekleri hakkında bilgi alın.{% endblock %}
+{% block meta_description %}{% localize_text "Bursa'da ürojinekoloji; idrar kaçırma, pelvik organ sarkması ve pelvik taban problemlerinin değerlendirilmesi ve tedavi seçenekleri hakkında bilgi alın." %}{% endblock %}
 
 {% block content %}
 
 <section class="article-hero">
     <div class="container">
-        <span class="section-kicker">UZMANLIK ALANI · ÜROJİNEKOLOJİ</span>
+        <span class="section-kicker">{% localize_text "UZMANLIK ALANI · ÜROJİNEKOLOJİ" %}</span>
 
-        <h1>Ürojinekoloji</h1>
+        <h1>{% localize_text "Ürojinekoloji" %}</h1>
         {% include "website/medical_information_note.html" %}
 
         <p>
-            Ürojinekoloji; kadınlarda idrar kaçırma, pelvik organ sarkmaları ve
-            pelvik taban bozukluklarının değerlendirilmesi ve tedavisiyle ilgilenen
-            özel bir çalışma alanıdır.
+            {% localize_text "Ürojinekoloji; kadınlarda idrar kaçırma, pelvik organ sarkmaları ve pelvik taban bozukluklarının değerlendirilmesi ve tedavisiyle ilgilenen özel bir çalışma alanıdır." %}
         </p>
     </div>
 </section>
@@ -29,113 +28,96 @@
 
             <article class="article-content">
 
-                <h2>Ürojinekoloji nedir?</h2>
+                <h2>{% localize_text "Ürojinekoloji nedir?" %}</h2>
 
                 <p>
-                    Ürojinekoloji, kadın üreme sistemi ile idrar yollarını ve
-                    pelvik taban yapılarını birlikte değerlendiren bir alandır.
+                    {% localize_text "Ürojinekoloji, kadın üreme sistemi ile idrar yollarını ve pelvik taban yapılarını birlikte değerlendiren bir alandır." %}
                 </p>
 
                 <p>
-                    Bu problemler yaşam kalitesini önemli ölçüde etkileyebilir ancak
-                    doğru değerlendirme ile kişiye uygun tedavi seçenekleri planlanabilir.
+                    {% localize_text "Bu problemler yaşam kalitesini önemli ölçüde etkileyebilir ancak doğru değerlendirme ile kişiye uygun tedavi seçenekleri planlanabilir." %}
                 </p>
 
 
-                <h2>Hangi hastalıklarla ilgilenir?</h2>
+                <h2>{% localize_text "Hangi hastalıklarla ilgilenir?" %}</h2>
 
                 <ul>
-                    <li>İdrar kaçırma</li>
-                    <li>Rahim sarkması</li>
-                    <li>Vajinal sarkma</li>
-                    <li>Mesane sarkması</li>
-                    <li>Pelvik taban bozuklukları</li>
-                    <li>Doğum sonrası pelvik taban problemleri</li>
+                    <li>{% localize_text "İdrar kaçırma" %}</li>
+                    <li>{% localize_text "Rahim sarkması" %}</li>
+                    <li>{% localize_text "Vajinal sarkma" %}</li>
+                    <li>{% localize_text "Mesane sarkması" %}</li>
+                    <li>{% localize_text "Pelvik taban bozuklukları" %}</li>
+                    <li>{% localize_text "Doğum sonrası pelvik taban problemleri" %}</li>
                 </ul>
 
 
-                <h2>İdrar kaçırma</h2>
+                <h2>{% localize_text "İdrar kaçırma" %}</h2>
 
                 <p>
-                    İdrar kaçırmanın farklı türleri vardır. Öksürme, hapşırma,
-                    egzersiz veya ani sıkışma hissiyle oluşan kaçırmalar farklı
-                    mekanizmalara bağlı olabilir.
+                    {% localize_text "İdrar kaçırmanın farklı türleri vardır. Öksürme, hapşırma, egzersiz veya ani sıkışma hissiyle oluşan kaçırmalar farklı mekanizmalara bağlı olabilir." %}
                 </p>
 
                 <p>
-                    Bu nedenle tedaviden önce idrar kaçırmanın türünün ve eşlik
-                    eden pelvik taban problemlerinin belirlenmesi önemlidir.
+                    {% localize_text "Bu nedenle tedaviden önce idrar kaçırmanın türünün ve eşlik eden pelvik taban problemlerinin belirlenmesi önemlidir." %}
                 </p>
 
 
-                <h2>Pelvik organ sarkmaları</h2>
+                <h2>{% localize_text "Pelvik organ sarkmaları" %}</h2>
 
                 <p>
-                    Rahim, mesane veya vajinal yapıların normal konumlarından
-                    aşağı doğru yer değiştirmesi pelvik organ sarkması olarak
-                    değerlendirilebilir.
+                    {% localize_text "Rahim, mesane veya vajinal yapıların normal konumlarından aşağı doğru yer değiştirmesi pelvik organ sarkması olarak değerlendirilebilir." %}
                 </p>
 
                 <p>
-                    Hastalarda vajinal bölgede baskı, dolgunluk hissi, idrar
-                    problemleri veya günlük yaşamda rahatsızlık görülebilir.
+                    {% localize_text "Hastalarda vajinal bölgede baskı, dolgunluk hissi, idrar problemleri veya günlük yaşamda rahatsızlık görülebilir." %}
                 </p>
 
 
-                <h2>Tanı nasıl konulur?</h2>
+                <h2>{% localize_text "Tanı nasıl konulur?" %}</h2>
 
                 <p>
-                    Değerlendirme hastanın şikâyetlerinin ayrıntılı olarak
-                    dinlenmesi ve jinekolojik muayene ile başlar.
+                    {% localize_text "Değerlendirme hastanın şikâyetlerinin ayrıntılı olarak dinlenmesi ve jinekolojik muayene ile başlar." %}
                 </p>
 
                 <p>
-                    Gerekli durumlarda idrar fonksiyonlarını veya pelvik taban
-                    yapılarını değerlendirmeye yönelik ek testlerden yararlanılabilir.
+                    {% localize_text "Gerekli durumlarda idrar fonksiyonlarını veya pelvik taban yapılarını değerlendirmeye yönelik ek testlerden yararlanılabilir." %}
                 </p>
 
 
-                <h2>Tedavi seçenekleri</h2>
+                <h2>{% localize_text "Tedavi seçenekleri" %}</h2>
 
                 <p>
-                    Tedavi; problemin türüne, şiddetine, hastanın yaşına,
-                    günlük yaşam üzerindeki etkisine ve muayene bulgularına göre
-                    kişiye özel olarak planlanır.
+                    {% localize_text "Tedavi; problemin türüne, şiddetine, hastanın yaşına, günlük yaşam üzerindeki etkisine ve muayene bulgularına göre kişiye özel olarak planlanır." %}
                 </p>
 
                 <p>
-                    Pelvik taban egzersizleri, yaşam tarzı düzenlemeleri,
-                    ilaç tedavileri veya uygun hastalarda cerrahi tedavi
-                    seçenekleri değerlendirilebilir.
+                    {% localize_text "Pelvik taban egzersizleri, yaşam tarzı düzenlemeleri, ilaç tedavileri veya uygun hastalarda cerrahi tedavi seçenekleri değerlendirilebilir." %}
                 </p>
 
 
-                <h2>Cerrahi tedavi</h2>
+                <h2>{% localize_text "Cerrahi tedavi" %}</h2>
 
                 <p>
-                    Cerrahi tedavinin gerekli olduğu hastalarda uygulanacak yöntem
-                    mevcut probleme ve hastanın klinik özelliklerine göre belirlenir.
+                    {% localize_text "Cerrahi tedavinin gerekli olduğu hastalarda uygulanacak yöntem mevcut probleme ve hastanın klinik özelliklerine göre belirlenir." %}
                 </p>
 
                 <p>
-                    Amaç yalnızca anatomik problemin düzeltilmesi değil, hastanın
-                    yaşam kalitesinin ve fonksiyonlarının iyileştirilmesidir.
+                    {% localize_text "Amaç yalnızca anatomik problemin düzeltilmesi değil, hastanın yaşam kalitesinin ve fonksiyonlarının iyileştirilmesidir." %}
                 </p>
 
 
                 <div class="article-note">
-                    <strong>Bilgilendirme Notu</strong>
+                    <strong>{% localize_text "Bilgilendirme Notu" %}</strong>
                     <p>
-                        Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır.
-                        Tanı ve tedavi planı için kişisel tıbbi değerlendirme gereklidir.
+                        {% localize_text "Bu sayfadaki bilgiler genel bilgilendirme amacı taşımaktadır. Tanı ve tedavi planı için kişisel tıbbi değerlendirme gereklidir." %}
                     </p>
                 </div>
 
-            <nav class="related-articles" aria-label="İlgili yazılar">
-                <h2>İlgili yazılar</h2>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
                 <ul>
-                    <li><a href="{% url 'website:urinary_incontinence' %}">Kadınlarda İdrar Kaçırma ve Tedavisi</a></li>
-                    <li><a href="{% url 'website:uterine_prolapse' %}">Rahim Sarkması Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:urinary_incontinence' %}">{% localize_text "Kadınlarda İdrar Kaçırma ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:uterine_prolapse' %}">{% localize_text "Rahim Sarkması Belirtileri ve Tedavisi" %}</a></li>
                 </ul>
             </nav>
         </article>
@@ -144,26 +126,24 @@
             <aside class="article-sidebar">
 
                 <div class="article-side-card">
-                    <span class="contact-label">RANDEVU</span>
+                    <span class="contact-label">{% localize_text "RANDEVU" %}</span>
 
-                    <h3>Ürojinekolojik değerlendirme için randevu</h3>
+                    <h3>{% localize_text "Ürojinekolojik değerlendirme için randevu" %}</h3>
 
                     <p>
-                        İdrar kaçırma, pelvik organ sarkmaları ve diğer
-                        ürojinekolojik şikâyetleriniz için değerlendirme
-                        randevusu oluşturabilirsiniz.
+                        {% localize_text "İdrar kaçırma, pelvik organ sarkmaları ve diğer ürojinekolojik şikâyetleriniz için değerlendirme randevusu oluşturabilirsiniz." %}
                     </p>
 
                     <a href="tel:+905449128662"
                        class="btn btn-primary" data-appointment-dialog aria-haspopup="dialog">
-                        Randevu Al
+                        {% localize_text "Randevu Al" %}
                     </a>
                 {% include "website/appointment_address.html" %}
                 </div>
 
                 <a href="{% url 'website:expertise' %}"
                    class="article-back-link">
-                    ← Tüm Uzmanlık Alanları
+                    {% localize_text "← Tüm Uzmanlık Alanları" %}
                 </a>
 
             </aside>
