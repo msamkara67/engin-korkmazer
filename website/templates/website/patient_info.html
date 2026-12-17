@@ -1,197 +1,36 @@
 {% extends "website/base.html" %}
-
+{% load static %}
 {% block title %}Hasta Bilgilendirme | Kadın Sağlığı Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Kadın sağlığı, jinekoloji, jinekolojik onkoloji, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik hakkında bilgilendirici içerikler. Doç. Dr. Engin Korkmazer, Bursa.{% endblock %}
 
 {% block content %}
-
-<section class="patient-info-hero">
+<section class="library">
     <div class="container">
-        <span class="section-kicker">HASTA BİLGİLENDİRME</span>
-
-        <h1>Doğru Bilgi,<br>Daha Güvenli Kararlar</h1>
-
-        <p>
-            Kadın sağlığı, jinekolojik hastalıklar, onkoloji, ürojinekoloji,
-            gebelik ve cerrahi tedaviler hakkında bilgilendirici içerikler.
-        </p>
-    </div>
-</section>
-
-
-<section class="patient-info-page">
-    <div class="container">
-
-        <div class="patient-info-grid">
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">JİNEKOLOJİ</span>
-                <h2>Endometriosis (Çikolata Kisti)</h2>
-
-                <p>
-                    Endometriosis, çikolata kisti, belirtileri, tanısı ve
-                    tedavi seçenekleri hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:endometriosis' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">JİNEKOLOJİ</span>
-                <h2>Myom</h2>
-
-                <p>
-                    Myomların risk faktörleri, belirtileri, tanısı ve
-                    cerrahi tedavi seçenekleri.
-                </p>
-
-                <a href="{% url 'website:fibroids' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">JİNEKOLOJİ</span>
-                <h2>HPV</h2>
-
-                <p>
-                    HPV enfeksiyonu, yüksek riskli HPV tipleri, smear ve HPV
-                    tarama testleri hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:hpv' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">JİNEKOLOJİ</span>
-                <h2>Yumurtalık Kistleri</h2>
-
-                <p>
-                    Yumurtalık kistlerinin türleri, takip gereksinimi ve
-                    cerrahi tedavi gereken durumlar.
-                </p>
-
-                <a href="{% url 'website:ovarian_cysts' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">LAPAROSKOPİK CERRAHİ</span>
-                <h2>Laparoskopik Histerektomi</h2>
-
-                <p>
-                    Rahmin kapalı cerrahi yöntemle alınması, iyileşme süreci
-                    ve ameliyat sonrası dönem.
-                </p>
-
-                <a href="{% url 'website:laparoscopic_hysterectomy' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">ONKOLOJİ</span>
-                <h2>Rahim Ağzı Kanseri</h2>
-
-                <p>
-                    Serviks kanserinin risk faktörleri, belirtileri,
-                    tanı yöntemleri ve tedavi seçenekleri.
-                </p>
-
-                <a href="{% url 'website:cervical_cancer' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">ONKOLOJİ</span>
-                <h2>Yumurtalık Kanseri</h2>
-
-                <p>
-                    Yumurtalık kanserinin belirtileri, değerlendirme yöntemleri,
-                    cerrahi ve kemoterapi seçenekleri.
-                </p>
-
-                <a href="{% url 'website:ovarian_cancer' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">ÜROJİNEKOLOJİ</span>
-                <h2>Üriner İnkontinans (İdrar Kaçırma)</h2>
-
-                <p>
-                    Stres inkontinans, aşırı aktif mesane, değerlendirme
-                    ve tedavi seçenekleri hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:urinary_incontinence' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">ÜROJİNEKOLOJİ</span>
-                <h2>Rahim Sarkması</h2>
-
-                <p>
-                    Uterin prolapsus, belirtileri, evreleri ve cerrahi
-                    dahil tedavi seçenekleri hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:uterine_prolapse' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">PLASENTAL YAPIŞIKLIKLAR</span>
-                <h2>Plasenta Previa – Percreta</h2>
-
-                <p>
-                    Aşağı yerleşimli ve yapışık plasenta, risk faktörleri,
-                    tanı, takip ve cerrahi tedavi hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:placenta_percreta' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
-
-            <article class="patient-info-card">
-                <span class="patient-info-category">YÜKSEK RİSKLİ GEBELİK</span>
-                <h2>Riskli Gebelik</h2>
-
-                <p>
-                    Yüksek riskli gebeliklerin değerlendirilmesi ve
-                    gebelik takip süreci hakkında bilgiler.
-                </p>
-
-                <a href="{% url 'website:high_risk_pregnancy' %}">
-                    Devamını Oku →
-                </a>
-            </article>
-
+        <h1>Hasta Bilgilendirme</h1>
+        <p>Kadın sağlığı ve gebelik hakkında bilgi almak için bir konu seçin.</p>
+        <div id="library-tools" hidden>
+            <input type="search" aria-label="Yazılarda konu ara" placeholder="Konu ara (ör. miyom, HPV, gebelik)" autocomplete="off">
+            <div class="library-filters" role="group" aria-label="Kategoriler">
+                <button type="button" aria-pressed="true" data-group="">Tümü</button>
+                {% for category, articles in groups %}
+                <button type="button" aria-pressed="false" data-group="{{ category }}">{{ category }}</button>
+                {% endfor %}
+            </div>
+            <p role="status"></p>
+            <button type="button" class="library-reset" hidden>Aramayı ve filtreyi temizle</button>
         </div>
-
+        {% for category, articles in groups %}
+        <section class="library-group" data-category="{{ category }}">
+            <h2>{{ category }}</h2>
+            <ul>
+                {% for name, title, terms in articles %}
+                <li data-terms="{{ terms }}"><a href="{% url name %}">{{ title }}<span aria-hidden="true">→</span></a></li>
+                {% endfor %}
+            </ul>
+        </section>
+        {% endfor %}
     </div>
 </section>
-
+<script src="{% static 'website/js/library.js' %}" defer></script>
 {% endblock %}

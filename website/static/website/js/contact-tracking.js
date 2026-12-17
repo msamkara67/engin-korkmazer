@@ -35,7 +35,8 @@
 
     function track(eventName, link) {
         if (typeof window.gtag !== "function") return;
-        const placement = link.closest("#appointment-dialog") ? "appointment_dialog"
+        const placement = link.closest(".mobile-contact") ? "mobile_bar"
+            : link.closest("#appointment-dialog") ? "appointment_dialog"
             : link.closest("header") ? "header"
             : link.closest("footer") ? "footer"
             : link.closest(".article-sidebar") ? "article_sidebar" : "content";
