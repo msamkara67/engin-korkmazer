@@ -59,3 +59,7 @@ ARTICLE_GROUPS = (
         ("website:laparoscopic_sacrocolpopexy", "Laparoskopik Sakrokolpopeksi", ""),
     )),
 )
+
+
+def navigation(request):
+    return {"navigation_groups": ARTICLE_GROUPS}

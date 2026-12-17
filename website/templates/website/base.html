@@ -125,211 +125,24 @@
             <span></span>
         </button>
 
-        <nav class="main-nav">
-
+        <nav class="main-nav" aria-label="Ana menü">
             <a href="{% url 'website:home' %}">Ana Sayfa</a>
-
-            
-
             <a href="{% url 'website:about' %}">Hakkımda</a>
-
-            <a href="{% url 'website:patient_info' %}">
-                Hasta Bilgilendirme
-            </a>
-
-
-            <!-- ONKOLOJİ -->
-            <div class="nav-dropdown">
-                <a href="#" class="nav-dropdown-toggle">
-                    Onkoloji 
-                </a>
-
-                <div class="nav-dropdown-menu">
-
-                    <a href="{% url 'website:gynecologic_oncology' %}">
-                        Jinekolojik Onkoloji
-                    </a>
-                    <a href="{% url 'website:brca' %}">BRCA Gen Mutasyonu</a>
-
-                    <a href="{% url 'website:cervical_cancer' %}">
-                        Rahim Ağzı Kanseri
-                    </a>
-                    <a href="{% url 'website:trachelectomy' %}">
-                        Trakelektomi Ameliyatı
-                    </a>
-                    <a href="{% url 'website:smear_hpv_test' %}">
-                        Smear ve HPV Testi
-                    </a>
-
-                    <a href="{% url 'website:endometrium_cancer' %}">
-                        Rahim (Endometrium) Kanseri
-                    </a>
-
-                    <a href="{% url 'website:endometrial_hyperplasia' %}">
-                        Endometrial Hiperplazi (Rahim Duvarı Kalınlaşması)
-                    </a>
-                    <a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi</a>
-
-                    <a href="{% url 'website:ovarian_cancer' %}">
-                        Yumurtalık Kanseri
-                    </a>
-
-                    <a href="{% url 'website:ovarian_fertility_sparing_surgery' %}">
-                        Yumurtalık Kanserinde Doğurganlık Koruyucu Cerrahi
-                    </a>
-
-                    <a href="{% url 'website:vulvar_cancer' %}">
-                        Vulva Kanseri
-                    </a>
-
-                    <a href="{% url 'website:cin' %}">
-                        CIN – Servikal İntraepitelyal Neoplazi
-                    </a>
-
-                    <a href="{% url 'website:leep_conization' %}">LEEP ve Konizasyon</a>
-
-                </div>
-            </div>
-
-
-            <!-- JİNEKOLOJİ -->
-            <div class="nav-dropdown gynecology-dropdown">
-                <a href="#gynecology-menu" class="nav-dropdown-toggle" aria-expanded="false" aria-controls="gynecology-menu">Jinekoloji</a>
-                <div class="nav-dropdown-menu" id="gynecology-menu">
-                    <details class="nav-topic-group">
-                        <summary>HPV</summary>
-                        <div class="nav-topic-links">
-                            <a href="{% url 'website:hpv' %}">HPV</a>
-                            <a href="{% url 'website:genital_warts' %}">Genital Siğil</a>
-                            <a href="{% url 'website:hpv_vaccine' %}">HPV Aşısı</a>
-                            <a href="{% url 'website:colposcopy' %}">Kolposkopi</a>
-                        </div>
+            <a href="{% url 'website:patient_info' %}">Hasta Bilgilendirme</a>
+            <details class="health-topics">
+                <summary>Sağlık Konuları</summary>
+                <div class="health-panel">
+                    {% for category, articles in navigation_groups %}
+                    <details name="health-category">
+                        <summary>{{ category }}</summary>
+                        {% for route, title, aliases in articles %}
+                        <a href="{% url route %}">{{ title }}</a>
+                        {% endfor %}
                     </details>
-                    <details class="nav-topic-group">
-                        <summary>Doğum Kontrolü</summary>
-                        <div class="nav-topic-links">
-                            <a href="{% url 'website:intrauterine_device' %}">Rahim İçi Araç (Spiral)</a>
-                            <a href="{% url 'website:nexplanon' %}">Nexplanon (Cilt Altı İmplantı)</a>
-                            <a href="{% url 'website:abortion' %}">Kürtaj</a>
-                        </div>
-                    </details>
-                    <details class="nav-topic-group">
-                        <summary>Histeroskopi</summary>
-                        <div class="nav-topic-links">
-                            <a href="{% url 'website:hysteroscopy' %}">Histeroskopi</a>
-                            <a href="{% url 'website:asherman_syndrome' %}">Rahimde Yapışıklık (Asherman Sendromu)</a>
-                            <a href="{% url 'website:uterine_septum' %}">Uterin Septum (Rahim Perdesi)</a>
-                        </div>
-                    </details>
-                    <details class="nav-topic-group">
-                        <summary>Miyom</summary>
-                        <div class="nav-topic-links">
-                            <a href="{% url 'website:fibroids' %}">Miyom</a>
-                            <a href="{% url 'website:laparoscopic_myomectomy' %}">Rahim Koruyucu Miyom Cerrahisi</a>
-                        </div>
-                    </details>
-                    <details class="nav-topic-group">
-                        <summary>Vajinal Agenezi</summary>
-                        <div class="nav-topic-links">
-                            <a href="{% url 'website:vaginal_agenesis' %}">Vajinal Agenezi</a>
-                            <a href="{% url 'website:laparoscopic_neovagina' %}">Laparoskopik Neovajina Cerrahisi</a>
-                        </div>
-                    </details>
-                    <a href="{% url 'website:endometriosis' %}">Endometriozis (Çikolata Kisti)</a>
-                    <a href="{% url 'website:ectopic_pregnancy' %}">Dış Gebelik</a>
-                    <a href="{% url 'website:isthmocele' %}">İstmosel (Sezaryen Skar Defekti)</a>
-                    <a href="{% url 'website:pcos' %}">Polikistik Over Sendromu (PKOS)</a>
-                    <a href="{% url 'website:hsg' %}">Histerosalpingografi (HSG, Rahim Filmi)</a>
-                    <a href="{% url 'website:ovarian_cysts' %}">Yumurtalık Kistleri</a>
-                    <a href="{% url 'website:laparoscopic_hysterectomy' %}">Laparoskopik Histerektomi</a>
-                    <a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a>
+                    {% endfor %}
                 </div>
-            </div>
-
-
-            <!-- PLASENTAL YAPIŞIKLIKLAR -->
-            <div class="nav-dropdown">
-                <a href="#" class="nav-dropdown-toggle">
-                    Plasental Yapışıklıklar 
-                </a>
-
-                <div class="nav-dropdown-menu">
-
-                    <a href="{% url 'website:placenta_percreta' %}">
-                        Plasenta Previa – Percreta
-                    </a>
-                    <a href="{% url 'website:placenta_preserving_surgery' %}">
-                        Plasenta Perkreata ve Rahim Koruyucu Cerrahi
-                    </a>
-
-                </div>
-            </div>
-
-
-            <!-- ÜROJİNEKOLOJİ -->
-            <div class="nav-dropdown">
-                <a href="#" class="nav-dropdown-toggle">
-                    Ürojinekoloji 
-                </a>
-
-                <div class="nav-dropdown-menu">
-
-                    <a href="{% url 'website:urogynecology' %}">
-                        Ürojinekoloji
-                    </a>
-
-                    <a href="{% url 'website:urinary_incontinence' %}">
-                        İdrar Kaçırma
-                    </a>
-
-                    <a href="{% url 'website:overactive_bladder' %}">
-                        Aşırı Aktif Mesane
-                    </a>
-
-                    <a href="{% url 'website:uterine_prolapse' %}">
-                        Rahim Sarkması
-                    </a>
-                    <a href="{% url 'website:laparoscopic_sacrocolpopexy' %}">
-                        Laparoskopik Sakrokolpopeksi
-                    </a>
-
-                </div>
-            </div>
-
-
-            <!-- YÜKSEK RİSKLİ GEBELİK -->
-            <div class="nav-dropdown">
-                <a href="#" class="nav-dropdown-toggle">
-                    Yüksek Riskli Gebelik 
-                </a>
-
-                <div class="nav-dropdown-menu">
-
-                    <a href="{% url 'website:high_risk_pregnancy' %}">
-                        Riskli Gebelik Takibi
-                    </a>
-                    <a href="{% url 'website:cerclage' %}">Serklaj (Rahim Ağzı Dikişi)</a>
-                    <a href="{% url 'website:abdominal_cerclage' %}">Laparoskopik Abdominal Serklaj</a>
-                    <a href="{% url 'website:amniocentesis' %}">
-                        Amniyosentez
-                    </a>
-                    <a href="{% url 'website:cvs' %}">
-                        CVS (Plasenta Biyopsisi)
-                    </a>
-                    <a href="{% url 'website:cesarean_scar_pregnancy' %}">
-                        Sezaryen Skar Gebeliği
-                    </a>
-
-                </div>
-            </div>
-
-
-            <!-- İLETİŞİM -->
-            <a href="{% url 'website:contact' %}">
-                İletişim
-            </a>
-
-
+            </details>
+            <a href="{% url 'website:contact' %}">İletişim</a>
         </nav>
 
     </div>

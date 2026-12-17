@@ -4666,3 +4666,40 @@ a {
     .mobile-contact a:last-child { background: #105fae; color: white; }
     body:has(.library input:focus) .mobile-contact { display: none; }
 }
+
+
+/* Categorized article navigation */
+.health-topics { position: relative; font-size: 13px; line-height: 1.25; }
+.health-topics summary {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 9px; cursor: pointer; list-style: none; white-space: nowrap;
+}
+.health-topics summary::-webkit-details-marker { display: none; }
+.health-topics summary::after {
+    content: ""; width: 6px; height: 6px; margin: 0 3px 3px 0;
+    border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
+}
+.health-topics[open] > summary, .health-panel details[open] > summary,
+.health-topics summary:hover { color: #1167b8; }
+.health-topics[open] > summary::after, .health-panel details[open] > summary::after {
+    transform: rotate(225deg); margin-bottom: -3px;
+}
+.health-panel {
+    position: absolute; top: calc(100% + 16px); right: 0; z-index: 10;
+    width: 350px; max-height: calc(100dvh - 140px); overflow-y: auto;
+    padding: 6px; background: white; border: 1px solid #c7ddeb;
+    border-radius: 14px; box-shadow: 0 12px 30px rgb(18 63 109 / 14%);
+}
+.health-panel details + details { border-top: 1px solid #e1edf6; }
+.health-panel summary { padding: 15px 12px; font-weight: 700; font-size: 14px; }
+.health-panel a { display: block; padding: 10px 14px 10px 22px; line-height: 1.5; }
+.health-panel a:hover, .health-panel a:focus-visible, .health-panel details[open] > summary {
+    background: #edf6fd; border-radius: 8px;
+}
+@media (max-width: 900px) {
+    .site-header .main-nav { max-height: calc(100dvh - 160px - env(safe-area-inset-bottom)); overflow-y: auto; }
+    .health-topics { flex-shrink: 0; font-size: 14px; border-bottom: 1px solid rgb(18 63 109 / 10%); }
+    .health-topics > summary { padding: 12px 4px; }
+    .health-panel { position: static; width: 100%; max-height: none; box-shadow: none; margin-bottom: 8px; }
+    .health-panel a { padding-block: 12px; }
+}

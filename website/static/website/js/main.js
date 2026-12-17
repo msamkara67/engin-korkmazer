@@ -548,120 +548,41 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const header = document.querySelector(".site-header");
     const menuToggle = document.querySelector(".mobile-menu-toggle");
-    const dropdowns = document.querySelectorAll(".nav-dropdown");
+    const topics = header?.querySelector(".health-topics");
+    if (!topics || !menuToggle) return;
 
-    if (!header || !menuToggle) return;
-
-
-    /* MAIN MOBILE MENU */
-
-    menuToggle.addEventListener("click", function () {
-
-        const isOpen = header.classList.toggle("menu-open");
-
-        menuToggle.setAttribute(
-            "aria-expanded",
-            isOpen ? "true" : "false"
-        );
-
-    });
-
-
-    /* MOBILE DROPDOWNS */
-
-    dropdowns.forEach(function (dropdown) {
-
-        const toggle = dropdown.querySelector(".nav-dropdown-toggle");
-
-        if (!toggle) return;
-
-        toggle.addEventListener("click", function (event) {
-
-            if (window.innerWidth > 900 && !dropdown.classList.contains("gynecology-dropdown")) return;
-
-            event.preventDefault();
-
-            dropdowns.forEach(function (otherDropdown) {
-                if (otherDropdown !== dropdown) {
-                    otherDropdown.classList.remove("mobile-open");
-                    otherDropdown.querySelector(".nav-dropdown-toggle")?.setAttribute("aria-expanded", "false");
-                }
-            });
-
-            dropdown.classList.toggle("mobile-open");
-            toggle.setAttribute("aria-expanded", String(dropdown.classList.contains("mobile-open")));
-
-        });
-
-    });
-
-
-    /* CLOSE MENU WHEN NORMAL LINK IS CLICKED */
-
-    const gynecology = document.querySelector(".gynecology-dropdown");
-    gynecology?.querySelectorAll(".nav-topic-group > summary").forEach(function (summary) {
-        summary.addEventListener("click", function () {
-            gynecology.querySelectorAll(".nav-topic-group[open]").forEach(function (group) {
-                if (group !== summary.parentElement) group.open = false;
-            });
-        });
-    });
-    function closeGynecology() {
-        if (!gynecology) return;
-        gynecology.classList.remove("mobile-open");
-        gynecology.querySelector(".nav-dropdown-toggle").setAttribute("aria-expanded", "false");
-        gynecology.querySelectorAll("details[open]").forEach(group => group.open = false);
+    function closeMenu() {
+        topics.open = false;
+        header.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
     }
-    document.addEventListener("click", function (event) {
-        if (gynecology && !gynecology.contains(event.target)) closeGynecology();
+
+    menuToggle.addEventListener("click", () => {
+        const open = header.classList.toggle("menu-open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+        topics.open = false;
     });
-    document.addEventListener("keydown", function (event) {
-        if (event.key === "Escape" && gynecology?.classList.contains("mobile-open")) {
-            closeGynecology();
-            gynecology.querySelector(".nav-dropdown-toggle").focus();
+
+    document.addEventListener("click", event => {
+        if (!header.contains(event.target) || event.target.closest(".main-nav a")) closeMenu();
+        else if (!topics.contains(event.target)) topics.open = false;
+    });
+
+    document.addEventListener("focusin", event => {
+        if (!header.contains(event.target)) closeMenu();
+        else if (!topics.contains(event.target)) topics.open = false;
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key !== "Escape") return;
+        if (topics.open) {
+            topics.open = false;
+            topics.querySelector("summary").focus();
+        } else if (header.classList.contains("menu-open")) {
+            closeMenu();
+            menuToggle.focus();
         }
     });
-    window.addEventListener("resize", closeGynecology);
 
-    const navLinks = document.querySelectorAll(
-        ".main-nav > a:not(.appointment-button), .nav-dropdown-menu a, .appointment-button"
-    );
-
-    navLinks.forEach(function (link) {
-
-        link.addEventListener("click", function () {
-
-            if (window.innerWidth > 900) return;
-
-            header.classList.remove("menu-open");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-            dropdowns.forEach(function (dropdown) {
-                dropdown.classList.remove("mobile-open");
-            });
-
-        });
-
-    });
-
-
-    /* RESET WHEN RETURNING TO DESKTOP */
-
-    window.addEventListener("resize", function () {
-
-        if (window.innerWidth > 900) {
-
-            header.classList.remove("menu-open");
-
-            menuToggle.setAttribute("aria-expanded", "false");
-
-            dropdowns.forEach(function (dropdown) {
-                dropdown.classList.remove("mobile-open");
-            });
-
-        }
-
-    });
-
+    window.matchMedia("(max-width: 900px)").addEventListener("change", closeMenu);
 });
