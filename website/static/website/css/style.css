@@ -930,10 +930,6 @@ a {
 
 @media (max-width: 1000px) {
 
-    .main-nav > a:not(.appointment-button) {
-        display: none;
-    }
-
     .hero-grid {
         grid-template-columns: 1fr;
 
@@ -4644,8 +4640,19 @@ a {
     .main-nav .nav-dropdown:not(.gynecology-dropdown) > .nav-dropdown-menu { left: auto; right: 0; }
     .gynecology-dropdown .nav-topic-links { left: auto; right: 100%; }
 }
-@media (min-width: 901px) and (max-width: 1400px) {
-    .site-header .main-nav { flex-wrap: wrap; min-width: 0; gap: 10px 14px; }
+@media (min-width: 901px) {
+    .site-header .main-nav {
+        flex-wrap: wrap;
+        min-width: 0;
+        gap: 10px clamp(16px, 5vw - 30px, 38px);
+    }
+}
+.site-header .main-nav > a,
+.site-header .health-topics > summary {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(15px, 1vw + 5px, 18px);
+    letter-spacing: .015em;
+    line-height: 1.4;
 }
 @media (max-width: 900px) {
     html { scroll-padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
@@ -4699,6 +4706,7 @@ a {
 @media (max-width: 900px) {
     .site-header .main-nav { max-height: calc(100dvh - 160px - env(safe-area-inset-bottom)); overflow-y: auto; }
     .health-topics { flex-shrink: 0; font-size: 14px; border-bottom: 1px solid rgb(18 63 109 / 10%); }
+    .site-header .main-nav > a, .site-header .health-topics > summary { font-size: 17px !important; }
     .health-topics > summary { padding: 12px 4px; }
     .health-panel { position: static; width: 100%; max-height: none; box-shadow: none; margin-bottom: 8px; }
     .health-panel a { padding-block: 12px; }
