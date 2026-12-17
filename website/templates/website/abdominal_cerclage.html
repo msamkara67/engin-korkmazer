@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Laparoskopik Abdominal Serklaj (Kapalı Yöntemle Rahim Ağzı Dikişi) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Laparoskopik Abdominal Serklaj | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Laparoskopik abdominal serklajın kimlere ve ne zaman uygulanabileceği, ameliyatın riskleri ve doğum planlaması hakkında bilgi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -63,6 +63,13 @@
             <h2>Başarı oranları nasıldır?</h2>
             <p>Bilimsel çalışmalar, doğru hasta seçimi yapıldığında abdominal serklajın oldukça başarılı sonuçlar sağlayabildiğini göstermektedir. Bazı hasta serilerinde canlı doğum oranları %90&#x27;ın üzerinde bildirilmektedir.</p>
             <p>Ancak başarı oranları hastanın önceki gebelik öyküsüne, eşlik eden sağlık sorunlarına ve gebelik sırasında gelişebilecek diğer komplikasyonlara göre değişiklik gösterebilir. Abdominal serklaj, tüm erken doğum ve gebelik kayıplarını kesin olarak önleyen bir yöntem değildir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cerclage' %}">Serklaj (Rahim Ağzı Dikişi)</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

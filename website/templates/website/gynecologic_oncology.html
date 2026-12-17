@@ -1,8 +1,8 @@
 {% extends "website/base.html" %}
 
-{% block title %}Jinekolojik Onkoloji Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Jinekolojik Onkoloji ve Kanser Cerrahisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
-{% block meta_description %}Bursa'da jinekolojik onkoloji; rahim, yumurtalık, rahim ağzı ve diğer jinekolojik kanserlerin değerlendirilmesi, cerrahi tedavisi ve takibi hakkında bilgi alın.{% endblock %}
+{% block meta_description %}Jinekolojik onkoloji hangi hastalıklarla ilgilenir? Rahim, rahim ağzı, yumurtalık ve vulva kanserlerinde değerlendirme ve tedavi seçenekleri.{% endblock %}
 
 {% block content %}
 
@@ -128,7 +128,16 @@
                     </p>
                 </div>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:ovarian_cancer' %}">Yumurtalık Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:endometrium_cancer' %}">Rahim Kanseri (Endometrium Kanseri)</a></li>
+                    <li><a href="{% url 'website:cervical_cancer' %}">Rahim Ağzı Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:vulvar_cancer' %}">Vulva Kanseri Belirtileri ve Tedavisi</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

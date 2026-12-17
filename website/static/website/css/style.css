@@ -2832,7 +2832,8 @@ a {
 }
 
 .medical-hero__eyebrow {
-    margin-bottom: 20px;
+    margin: 0 0 20px;
+    text-transform: uppercase;
 
     color: #5388b8;
     font-size: 12px;
@@ -2840,7 +2841,7 @@ a {
     letter-spacing: 2.5px;
 }
 
-.medical-hero__content h1 {
+.medical-hero__content h2 {
     max-width: 720px;
     margin: 0;
 
@@ -2853,7 +2854,7 @@ a {
     color: #123f6d;
 }
 
-.medical-hero__content h1 span {
+.medical-hero__content h2 span {
     display: block;
     color: #1670c8;
 }
@@ -2987,7 +2988,7 @@ a {
         width: calc(100% - 30px);
     }
 
-    .medical-hero__content h1 {
+    .medical-hero__content h2 {
         font-size: 46px;
     }
 
@@ -4548,6 +4549,17 @@ a {
     .nav-topic-group summary { padding: 9px 4px; font-size: 13px; }
     .nav-topic-links { margin-left: 8px; padding-left: 10px; }
 }
+.article-content .related-articles {
+    margin-top: 36px;
+    border-top: 1px solid #cfe2f1;
+}
+.related-articles a {
+    color: #105b99;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.related-articles a:hover { color: #123f6d; }
+
 .article-table-scroll { max-width: 100%; overflow-x: auto; margin: 20px 0; }
 .article-content:has(.article-table-scroll) { min-width: 0; }
 .article-comparison-table { width: 100%; min-width: 540px; border-collapse: collapse; font-size: 15px; line-height: 1.6; }

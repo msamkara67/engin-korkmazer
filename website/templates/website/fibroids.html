@@ -1,8 +1,8 @@
 {% extends "website/base.html" %}
 
-{% block title %}Miyom Tedavisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Miyom Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
-{% block meta_description %}Bursa'da miyom tanı ve tedavisi hakkında bilgi alın. Miyom belirtileri, tanısı, tedavi seçenekleri ve laparoskopik miyom cerrahisi hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}Miyom hangi belirtilere yol açabilir? Miyomun konumuna ve gebelik planına göre takip, tedavi ve ameliyat seçeneklerini inceleyin.{% endblock %}
 
 {% block content %}
 
@@ -141,6 +141,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">Rahim Koruyucu Kapalı Miyom Ameliyatı</a></li>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                </ul>
+            </nav>
         </article>
 
 

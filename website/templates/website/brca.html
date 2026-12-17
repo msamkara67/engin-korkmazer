@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}BRCA Gen Mutasyonu | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}BRCA1 ve BRCA2 Gen Mutasyonları | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}BRCA1 ve BRCA2 gen mutasyonları, kalıtsal kanser riski, genetik test ve risk azaltıcı cerrahi hakkında bilgilendirme.{% endblock %}
 {% block content %}
 <section class="article-hero"><div class="container"><span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span><h1>BRCA Gen Mutasyonu</h1>
@@ -66,7 +66,14 @@
 <p>Risk azaltıcı yumurtalık ve tüp ameliyatları, uygun hastalarda laparoskopik yani kapalı cerrahi yöntemle gerçekleştirilebilir.</p>
 <p>Laparoskopik cerrahi sayesinde karın bölgesinde küçük kesiler kullanılarak yumurtalıklar ve tüpler çıkarılabilir.</p>
 <p>Ameliyat sırasında çıkarılan dokuların ayrıntılı patolojik incelemeden geçirilmesi, henüz belirti vermemiş küçük kanser odaklarının tespit edilebilmesi açısından önemlidir.</p>
-</article>
+<nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:ovarian_cancer' %}">Yumurtalık Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                </ul>
+            </nav>
+        </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
                 <span class="contact-label">RANDEVU</span>

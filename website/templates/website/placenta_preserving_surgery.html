@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Plasenta Perkreata ve Rahim Koruyucu Cerrahi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Yapışık Plasentada Rahim Koruyucu Cerrahi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Plasenta perkreata (yapışık plasenta) ve rahim koruyucu cerrahi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -39,7 +39,14 @@
                 <h2>Unutulmaması gereken en önemli nokta</h2>
                 <p><strong>Plasenta perkreata ciddi bir durumdur, ancak uygun hastalarda artan cerrahi deneyimle birlikte rahim koruyucu cerrahi bir seçenektir.</strong> Bunun için doğru tanı, deneyimli bir cerrahi ekip ve gerektiğinde kanama ile mücadele edebilecek tüm imkanların hazır bulunduğu bir merkez büyük önem taşır.</p>
                 <p>Rahim koruyucu cerrahide hedef, <strong>hem annenin hayatını ve sağlığını güvence altına almak hem de mümkün olan hastalarda rahmin korunmasını sağlamaktır.</strong></p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:placenta_percreta' %}">Plasenta Previa ve Plasenta Perkreata</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

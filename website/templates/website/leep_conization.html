@@ -1,8 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}
-LEEP ve Konizasyon Operasyonu | Doç. Dr. Engin Korkmazer
-{% endblock %}
+{% block title %}LEEP ve Konizasyon | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}
 LEEP ve Konizasyon işlemleri, rahim ağzındaki kanser öncüsü lezyonların tedavisinde kullanılan yöntemlerdir. İşlem süreci, farkları ve iyileşme dönemi hakkında bilgi.
@@ -108,7 +106,14 @@ LEEP ve Konizasyon işlemleri, rahim ağzındaki kanser öncüsü lezyonların t
                     </p>
                 </div>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cin' %}">CIN 1, CIN 2 ve CIN 3 Nedir?</a></li>
+                    <li><a href="{% url 'website:colposcopy' %}">Kolposkopi ve Rahim Ağzı Biyopsisi</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

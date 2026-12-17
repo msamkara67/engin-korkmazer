@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Vajinal Agenezi (MRKH Sendromu) | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Vajinal Agenezi ve MRKH Sendromu | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Vajinal agenezi (doğuştan vajina yokluğu / MRKH sendromu) belirtileri, tanı süreci ve tedavi yöntemleri hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -60,7 +60,13 @@
                     <li><strong>Gebelikte Durum:</strong> Çoğu vakada rahim gelişmediği veya küçük kaldığı için doğal gebelik gerçekleşmeyebilir.</li>
                     <li><strong>Çocuk Sahibi Olma Yolları:</strong> Yumurtalıklardan alınan yumurtalar ile tüp bebek (IVF) yöntemleri ve taşıyıcı annelik veya son yıllarda gelişen rahim nakli gibi tıbbi seçenekler sayesinde biyolojik çocuk sahibi olmak mümkündür.</li>
                 </ul>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:laparoscopic_neovagina' %}">Laparoskopik Neovajina Cerrahisi</a></li>
+                </ul>
+            </nav>
+        </article>
 
             <aside class="article-sidebar">
                 <div class="article-side-card">

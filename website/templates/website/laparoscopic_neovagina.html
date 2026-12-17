@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Laparoskopik Neovajina Cerrahisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Laparoskopik Neovajina Cerrahisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Laparoskopik neovajina cerrahisi, uygulanması ve ameliyat sonrası takip hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -38,7 +38,14 @@
                 <p>Cinsel ilişkiye ne zaman başlanabileceğine ise ameliyatın iyileşme durumuna göre doktor tarafından karar verilir.</p>
                 <p>Laparoskopik neovajina cerrahisi, vajinası doğuştan gelişmemiş veya yeterince gelişmemiş kadınlar için cerrahi tedavi seçeneklerinden biridir.</p>
                 <p>Her hastanın anatomisi ve ihtiyaçları farklı olduğu için uygulanacak yöntem kişiye özel olarak belirlenmelidir. Amaç yalnızca yeni bir vajinal kanal oluşturmak değil, hastanın güvenliğini gözeterek fonksiyonel ve yaşam kalitesini artırabilecek bir sonuç elde etmektir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:vaginal_agenesis' %}">Vajinal Agenezi ve MRKH Sendromu</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

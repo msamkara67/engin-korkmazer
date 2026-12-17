@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Genital Siğil Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Genital Siğil ve HPV | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Genital siğillerin nedenleri, belirtileri, tedavisi ve HPV ile ilişkisi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -52,7 +52,14 @@
                 <h2>Genital siğilden korunmak mümkün mü?</h2>
                 <p><strong>HPV aşısı</strong>, HPV enfeksiyonlarına ve bunlara bağlı hastalıklara karşı korunmada önemli bir yöntemdir. Aşı, daha önce HPV ile karşılaşmış kişilerde de bazı HPV tiplerine karşı koruma sağlayabilir; ancak mevcut siğilleri tedavi etmez.</p>
                 <p>Bunun yanında prezervatif kullanılması HPV bulaşma riskini azaltabilir ancak tamamen ortadan kaldırmaz.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hpv' %}">HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri</a></li>
+                    <li><a href="{% url 'website:hpv_vaccine' %}">HPV Aşısı ve Doz Takvimi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

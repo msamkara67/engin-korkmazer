@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Kolposkopi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Kolposkopi ve Rahim Ağzı Biyopsisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Kolposkopi nedir, hangi durumlarda yapılır? Kolposkopik inceleme, biyopsi ve sonuç süresi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 
 {% block content %}
@@ -31,7 +31,14 @@
                 <h2>Kolposkopi ile neler tespit edilir?</h2>
                 <p>Kolposkopi temelde bir tanı yöntemidir. Rahim ağzında kanser ya da kanser öncüsü lezyonları tespit etmek amaçlı kullanılır.</p>
                 <p>Kolposkopi sonucunda rahim ağzında iyi huylu değişiklikler, CIN (Servikal İntraepitelyal Neoplazi) ve erken evre rahim ağzı kanseri saptanabilir ve bunlara yönelik tedavi planlanır.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
+                    <li><a href="{% url 'website:cin' %}">CIN 1, CIN 2 ve CIN 3 Nedir?</a></li>
+                </ul>
+            </nav>
+        </article>
 
             <aside class="article-sidebar">
                 <div class="article-side-card">

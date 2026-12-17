@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Endometrial Biyopsi (Rahim İçinden Parça Alınması) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Endometrial Biyopsi (Rahimden Parça Alınması) | Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Endometrial biyopsinin neden ve nasıl yapıldığı, işlem sonrası dikkat edilmesi gerekenler ve patoloji sonuçları hakkında bilgilendirme.{% endblock %}
 {% block content %}
 <section class="article-hero"><div class="container"><span class="section-kicker">HASTA BİLGİLENDİRME · ONKOLOJİ</span><h1>Endometrial Biyopsi (Rahim İçinden Parça Alınması)</h1>
@@ -71,7 +71,14 @@
 <p>Menopoza girdikten sonra meydana gelen vajinal kanamalar, miktarı ne olursa olsun mutlaka değerlendirilmelidir.</p>
 <p>Menopoz sonrası kanamaların büyük bir kısmı iyi huylu nedenlerden kaynaklanmaktadır. Ancak bu kanamalar rahim kanserinin ilk belirtisi de olabilir.</p>
 <p>Ultrason muayenesi ve gerekli durumlarda endometrial biyopsi yapılması, rahim kanserinin erken teşhis edilmesi açısından büyük önem taşımaktadır.</p>
-</article>
+<nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:endometrial_hyperplasia' %}">Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi)</a></li>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                </ul>
+            </nav>
+        </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
                 <span class="contact-label">RANDEVU</span>

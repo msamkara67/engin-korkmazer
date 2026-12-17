@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Rahim İçi Araç (Spiral) Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Spiral Çeşitleri ve Kullanımı | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Rahim içi araç (spiral) çeşitleri, takılması ve kullanımı hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -44,7 +44,13 @@
                 <h2>Kimler spiral kullanabilir?</h2>
                 <p>Birçok kadın için spiral güvenli ve uygun bir doğum kontrol seçeneğidir. Ancak herkes için uygun olmayabilir. Özellikle açıklanamayan vajinal kanaması, aktif pelvik enfeksiyonu veya rahim yapısında spiralin yerleşimini engelleyebilecek bazı problemleri olan kadınlar ve bakır alerjisi olanlar için uygun değildir.</p>
                 <p>Doğum yapmamış olmak spiral takılmasına engel değildir ve doğum yapmamış kişiler de spiral kullanabilirler.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:nexplanon' %}">Nexplanon Cilt Altı Doğum Kontrol İmplantı</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

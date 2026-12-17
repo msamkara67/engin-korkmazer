@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Laparoskopik Sakrokolpopeksi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Laparoskopik Sakrokolpopeksi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Rahim sarkması tedavisinde laparoskopik sakrokolpopeksi ve ameliyat sonrası takip hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -34,7 +34,14 @@
                 <h2>Ameliyattan sonra nelere dikkat edilir?</h2>
                 <p>İyileşme döneminde ağır kaldırmamak, uzun süreli öksürük ve kabızlıktan kaçınmak, güçlendirici egzersizleri yapmak ve doktorun önerilerine uymak önemlidir. Cinsel ilişkiye ve normal fiziksel aktivitelere ne zaman başlanacağı, ameliyatın iyileşme durumuna göre doktor tarafından belirlenir.</p>
                 <p>Laparoskopik sakrokolpopeksinin en önemli avantajı minimal invaziv bir cerrahi olmasının yanında vajinal anatominin en iyi korunduğu, vajinal derinliğin en fazla olduğu ve nüks (sarkmanın tekrar etme olasılığının) riskinin en az olduğu ameliyat çeşididir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:uterine_prolapse' %}">Rahim Sarkması Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

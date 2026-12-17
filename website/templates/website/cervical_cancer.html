@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Rahim Ağzı Kanseri Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Rahim Ağzı Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Rahim ağzı kanseri (serviks kanseri), belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
 
@@ -115,6 +115,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
+                    <li><a href="{% url 'website:trachelectomy' %}">Rahim Ağzı Kanserinde Trakelektomi</a></li>
+                </ul>
+            </nav>
         </article>
 
 

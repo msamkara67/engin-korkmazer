@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Endometrial Hiperplazi (Rahim Duvarı Kalınlaşması) | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi) | Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Endometrial hiperplazinin nedenleri, belirtileri, tanısı, atipili ve atipisiz hiperplazide tedavi seçenekleri ve takip hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -61,6 +61,13 @@
 
             <h2>Endometrial hiperplazi tekrarlar mı?</h2>
             <p>Evet. Özellikle hormon dengesizliği devam ediyorsa hiperplazi tekrar ortaya çıkabilir. Bu nedenle tedavi sonrasında doktorun önerdiği kontrollerin düzenli yapılması önemlidir. Tekrarlayan kalınlaşmalarda cerrahi ön planda düşünülmelidir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
+                    <li><a href="{% url 'website:endometrium_cancer' %}">Rahim Kanseri (Endometrium Kanseri)</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

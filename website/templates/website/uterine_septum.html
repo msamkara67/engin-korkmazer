@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Uterin Septum (Rahim Perdesi) Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Rahim Perdesi (Uterin Septum) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Uterin septum (rahim perdesi) ve histeroskopi ile tedavisi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -48,7 +48,14 @@
                 <p>Ameliyat sonrasında rahim içinin iyileşmesi için belirli bir süre beklenmesi önerilebilir. Gebelik planlamasına ne zaman başlanacağı, yapılan işlemin özelliklerine ve doktorun değerlendirmesine göre belirlenir. Her hastada kontrol histeroskopisi yapılması gerekmez.</p>
                 <h2>Ameliyat sonrası normal doğum mümkün müdür?</h2>
                 <p>Rahim perdesinin histeroskopi ile düzeltilmiş olması, sonraki gebelikte mutlaka sezaryen olmayı gerektirmez ve kişi normal doğum da yapabilir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                    <li><a href="{% url 'website:hsg' %}">Rahim Filmi (HSG) Nasıl Çekilir?</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

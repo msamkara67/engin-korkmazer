@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Aşırı Aktif Mesane | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Aşırı Aktif Mesane Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Aşırı aktif mesanenin belirtileri, nedenleri, tanısı ve tedavi seçenekleri; mesane eğitimi, pelvik taban egzersizleri ve ilaç tedavisi hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -58,6 +58,13 @@
             <div class="article-note">
                 <p><strong>İdrar kaçırma her iki kadından birinde görülebilir ama normal bir durum değildir ve tedavi edilmesi gerekir.</strong></p>
             </div>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:urinary_incontinence' %}">Kadınlarda İdrar Kaçırma ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Histeroskopi | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Histeroskopi ile Tanı ve Tedavi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Histeroskopi nedir? Rahim içinin değerlendirilmesi, histeroskopi ile yapılan işlemler ve işlem sonrası süreç hakkında bilgilendirme.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -30,7 +30,15 @@
                 </ul>
                 <h2>İşlem süresi ve iyileşme</h2>
                 <p>Histeroskopik cerrahi, yapılacak işleme göre 10-30 dakika arasında sürebilir. Cerrahi sonrasında hasta anestezinin etkisi geçinceye kadar (1-3 saat) takip edilir. İşlem sonrasında hafif derecede adet sancısına benzer kasık ağrısı olabilir. Kişi sonrasında 1-2 gün içinde günlük hayatına devam edebilir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:asherman_syndrome' %}">Rahim İçi Yapışıklık (Asherman Sendromu)</a></li>
+                    <li><a href="{% url 'website:uterine_septum' %}">Rahim Perdesi (Uterin Septum)</a></li>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="section-label">İLETİŞİM</span>

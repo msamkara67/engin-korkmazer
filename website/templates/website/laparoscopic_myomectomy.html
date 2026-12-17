@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
-{% block title %}Rahim Koruyucu Laparoskopik Miyom Cerrahisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
-{% block meta_description %}Rahim koruyucu laparoskopik miyom cerrahisi, miyomektomi, gebelik planlaması ve ameliyat süreci hakkında bilgilendirme.{% endblock %}
+{% block title %}Rahim Koruyucu Kapalı Miyom Ameliyatı | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block meta_description %}Rahim koruyucu kapalı miyom ameliyatı (laparoskopik miyomektomi) nasıl yapılır? Ameliyat ve gebelik planlaması hakkında bilgi edinin.{% endblock %}
 {% block content %}
 <section class="article-hero">
     <div class="container">
@@ -91,7 +91,14 @@
                 <p>Laparoskopik ameliyatta miyom çıkarıldıktan sonra, miyomun karın dışına alınabilmesi için uygun bir yöntem seçilir.</p>
                 <p>Miyomun parçalanarak çıkarılması gerekiyorsa, özellikle rahim içindeki kötü huylu bir tümör olasılığı ve hastanın özellikleri değerlendirilmelidir.</p>
                 <p>Bazı durumlarda miyomun koruyucu bir torba içerisinde parçalanarak çıkarılması tercih edilebilir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:fibroids' %}">Miyom Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

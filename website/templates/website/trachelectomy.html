@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Trakelektomi Ameliyatı | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Rahim Ağzı Kanserinde Trakelektomi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Trakelektomi ameliyatı, rahim ağzı kanserinde rahmi koruyan cerrahi, hasta seçimi ve ameliyat sonrası gebelik hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -35,6 +35,13 @@
             <p>Hayır. Trakelektomi her rahim ağzı kanseri hastası için uygun değildir. Özellikle tümörün boyutu, kanserin yayılımı, lenf bezlerinin durumu ve tümörün özellikleri önemlidir.</p>
             <p>Genellikle <strong>erken evrede, uygun büyüklükte ve rahim dışına yayılım göstermemiş tümörlerde</strong>, çocuk sahibi olma isteği bulunan hastalar için değerlendirilen bir tedavi seçeneğidir.</p>
             <p>Bu nedenle ameliyat kararı verilmeden önce jinekolojik onkoloji uzmanı tarafından ayrıntılı değerlendirme yapılması gerekir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cervical_cancer' %}">Rahim Ağzı Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
-{% block title %}Histerosalpingografi (HSG, Rahim Filmi) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
-{% block meta_description %}Histerosalpingografi (HSG, Rahim Filmi) hakkında belirtiler, değerlendirme ve sık sorulan sorular.{% endblock %}
+{% block title %}Rahim Filmi (HSG) Nasıl Çekilir? | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block meta_description %}Rahim filmi (HSG) neden istenir ve nasıl çekilir? Rahim boşluğu ve tüplerin değerlendirilmesi hakkında bilgi edinin.{% endblock %}
 {% block content %}
 <section class="article-hero"><div class="container"><span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span><h1>Histerosalpingografi (HSG, Rahim Filmi)</h1>
         {% include "website/medical_information_note.html" %}</div></section>
@@ -60,7 +60,14 @@
 <p>Gerekli görülen hastalarda ek görüntüleme yöntemleri, selektif tüp değerlendirmesi veya laparoskopi gibi yöntemlerden yararlanılabilir.</p>
 <p>Tedavi, tıkanıklığın yerine, nedenine ve hastanın gebelik isteğine göre planlanır.</p>
 <p>Bazı hastalarda tüplerin açılmasına yönelik girişimler düşünülebilirken bazı hastalarda tüp bebek tedavisi daha uygun olabilir.</p>
-</article>
+<nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                    <li><a href="{% url 'website:asherman_syndrome' %}">Rahim İçi Yapışıklık (Asherman Sendromu)</a></li>
+                </ul>
+            </nav>
+        </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
                 <span class="contact-label">RANDEVU</span>

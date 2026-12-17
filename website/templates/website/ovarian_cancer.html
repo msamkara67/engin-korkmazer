@@ -1,8 +1,8 @@
 {% extends "website/base.html" %}
 
-{% block title %}Yumurtalık (Over) Kanseri Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Yumurtalık Kanseri Belirtileri ve Tedavisi | Doç. Dr. Engin Korkmazer{% endblock %}
 
-{% block meta_description %}Yumurtalık (over) kanseri belirtileri, risk faktörleri, tanı yöntemleri, cerrahi ve kemoterapi tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}Yumurtalık kanserinin belirtileri nelerdir? Risk faktörleri, tanı sürecinde yapılan değerlendirmeler ve tedavi seçenekleri hakkında bilgi alın.{% endblock %}
 
 {% block content %}
 
@@ -122,6 +122,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:brca' %}">BRCA1 ve BRCA2 Gen Mutasyonları</a></li>
+                    <li><a href="{% url 'website:ovarian_fertility_sparing_surgery' %}">Yumurtalık Kanserinde Doğurganlığı Koruma</a></li>
+                </ul>
+            </nav>
         </article>
 
 

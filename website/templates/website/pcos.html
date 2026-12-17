@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
-{% block title %}Polikistik Over Sendromu (PKOS) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
-{% block meta_description %}Polikistik Over Sendromu (PKOS) hakkında belirtiler, değerlendirme ve sık sorulan sorular.{% endblock %}
+{% block title %}Polikistik Over Sendromu (PKOS) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
+{% block meta_description %}Polikistik over sendromu (PKOS) hangi belirtilerle ortaya çıkar? Adet düzensizliği, tanı ve tedavi seçenekleri hakkında bilgi edinin.{% endblock %}
 {% block content %}
 <section class="article-hero"><div class="container"><span class="section-kicker">HASTA BİLGİLENDİRME · JİNEKOLOJİ</span><h1>Polikistik Over Sendromu (PKOS)</h1>
         {% include "website/medical_information_note.html" %}</div></section>
@@ -61,7 +61,13 @@
 <p>Uygun yaşam tarzı değişiklikleri, düzenli kontroller ve kişiye özel tedaviler sayesinde adet düzensizlikleri, tüylenme, sivilcelenme ve gebelikle ilgili sorunlar büyük ölçüde kontrol altına alınabilir.</p>
 <h2>Ne Zaman Kadın Hastalıkları ve Doğum Uzmanına Başvurulmalıdır?</h2>
 <p>Adetleriniz sık sık gecikiyorsa, üç ay veya daha uzun süredir adet görmüyorsanız, yüzünüzde veya vücudunuzda tüylenme artışı varsa, inatçı sivilceler yaşıyorsanız ya da gebe kalmakta zorlanıyorsanız bir kadın hastalıkları ve doğum uzmanına başvurmanız önerilir.</p>
-</article>
+<nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:endometrial_hyperplasia' %}">Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi)</a></li>
+                </ul>
+            </nav>
+        </article>
         <aside class="article-sidebar">
             <div class="article-side-card">
                 <span class="contact-label">RANDEVU</span>

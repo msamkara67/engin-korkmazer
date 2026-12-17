@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Riskli Gebelik Takibi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Yüksek Riskli Gebelik Takibi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da riskli gebelik takibi, yüksek riskli gebeliklerin değerlendirilmesi, anne ve bebek sağlığının izlenmesi hakkında bilgi alın.{% endblock %}
 {% block content %}
@@ -106,7 +106,15 @@
                     gereklidir.
                 </p>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cerclage' %}">Serklaj (Rahim Ağzı Dikişi)</a></li>
+                    <li><a href="{% url 'website:amniocentesis' %}">Amniyosentez Nasıl Yapılır?</a></li>
+                    <li><a href="{% url 'website:placenta_percreta' %}">Plasenta Previa ve Plasenta Perkreata</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

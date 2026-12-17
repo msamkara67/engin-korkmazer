@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Rahimde Yapışıklık (Asherman Sendromu) Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Rahim İçi Yapışıklık (Asherman Sendromu) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Rahimde yapışıklık (Asherman Sendromu) ve histeroskopi ile tedavisi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -53,7 +53,14 @@
                 <h2>Rahim içi yapışıklık tedavisinden sonra gebelik mümkün müdür?</h2>
                 <p>Rahim içi yapışıklıkların histeroskopi ile açılması, rahim boşluğunun yeniden normal hâle gelmesini sağlayarak gebelik şansını artırabilir. Özellikle hafif ve orta dereceli yapışıklıklarda başarılı sonuçlar alınabilir.</p>
                 <p>Ancak gebelik şansı, yapışıklığın derecesine, rahim iç tabakasının ne kadar etkilendiğine, hastanın yaşına ve eşlik eden diğer üreme sorunlarına bağlıdır. İleri derecede yapışıklıklarda tedaviye rağmen rahim iç tabakası yeterince iyileşmeyebilir ve yapışıklıklar tekrarlayabilir. Bu nedenle tedavi sonrasında gebelik planlaması, doktorun değerlendirmesine göre yapılmalıdır.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                    <li><a href="{% url 'website:hsg' %}">Rahim Filmi (HSG) Nasıl Çekilir?</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

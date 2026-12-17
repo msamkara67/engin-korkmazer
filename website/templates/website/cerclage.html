@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Serklaj (Rahim Ağzı Dikişi) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Serklaj (Rahim Ağzı Dikişi) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Serklaj (rahim ağzı dikişi) kimlere ve ne zaman uygulanır? Rahim ağzı yetmezliği, işlem sonrası takip ve dikişin alınması hakkında bilgi.{% endblock %}{% block content %}
 <section class="article-hero">
     <div class="container">
@@ -63,6 +63,13 @@
 
             <h2>Serklaj erken doğumu kesin olarak önler mi?</h2>
             <p>Serklaj, doğru hasta seçimi yapıldığında gebelik kaybı ve erken doğum riskini azaltabilen etkili bir tedavi yöntemidir. Ancak gebeliğin mutlaka doğum zamanına kadar devam edeceğini garanti etmez.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:abdominal_cerclage' %}">Laparoskopik Abdominal Serklaj</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

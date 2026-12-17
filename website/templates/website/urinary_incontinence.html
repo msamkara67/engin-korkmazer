@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}İdrar Kaçırma Tedavisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Kadınlarda İdrar Kaçırma ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da kadınlarda idrar kaçırma, stres inkontinans, aşırı aktif mesane, tanı ve tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
 
@@ -131,6 +131,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:overactive_bladder' %}">Aşırı Aktif Mesane Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                </ul>
+            </nav>
         </article>
 
 

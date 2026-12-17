@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Sezaryen Skar Gebeliği | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Sezaryen Skar Gebeliği | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Sezaryen skar gebeliğinin nedenleri, belirtileri, ultrasonla tanısı, riskleri, tedavi seçenekleri ve sonraki gebelikler hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -55,6 +55,13 @@
             <h2>Sezaryen skar gebeliğinden sonra tekrar hamile kalınabilir mi?</h2>
             <p>Evet. Uygun tedavi sonrasında yeniden gebelik planlanabilir. Ancak sonraki gebeliğin zamanlaması ve izlenmesi, uygulanan tedaviye ve rahmin iyileşme durumuna göre belirlenmelidir.</p>
             <p>Yeni bir gebelik oluştuğunda, gebeliğin yerinin erken ultrasonografiyle doğrulanması özellikle önemlidir. Daha önce sezaryen skar gebeliği geçirmiş olmak, aynı durumun mutlaka tekrar edeceği anlamına gelmez; ancak yeniden değerlendirme gerektirir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:isthmocele' %}">İstmosel (Sezaryen Skar Defekti)</a></li>
+                    <li><a href="{% url 'website:ectopic_pregnancy' %}">Dış Gebelik Belirtileri ve Tedavisi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

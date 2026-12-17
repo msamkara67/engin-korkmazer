@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Dış Gebelik: Tanı ve Tedavi | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Dış Gebelik Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Dış gebeliğin belirtileri, tanı yöntemleri, yakın takip, ilaç ve cerrahi tedavi seçenekleri ile gelecekteki gebelikler hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -56,6 +56,13 @@
             <h2>Dış gebelik gelecekte çocuk sahibi olmayı engeller mi?</h2>
             <p>Dış gebelik geçiren birçok kadın daha sonra doğal yollarla gebe kalabilir. Ancak doğurganlık, diğer tüpün durumuna, daha önce yaşanan tüp hastalıklarına ve diğer kişisel faktörlere bağlıdır.</p>
             <p>Özellikle çocuk sahibi olmak isteyen kadınlarda, tedavi planı oluşturulurken doğurganlığın korunması da dikkate alınır. Bir sonraki gebelikte, gebeliğin rahim içinde yerleştiğini erken dönemde ultrasonografiyle doğrulamak önemlidir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cesarean_scar_pregnancy' %}">Sezaryen Skar Gebeliği</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

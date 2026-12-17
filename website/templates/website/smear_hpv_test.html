@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Smear ve HPV Testi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Smear ve HPV Testi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Smear ve HPV testi, rahim ağzı kanseri taraması ve test sonuçlarının takibi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -38,7 +38,14 @@
                 <h2>Düzenli tarama neden önemlidir?</h2>
                 <p>Rahim ağzı kanseri genellikle bir anda ortaya çıkmaz. Kanserden önce bazı hücresel değişiklikler gelişebilir ve bu değişiklikler tarama testleriyle erken dönemde fark edilebilir.</p>
                 <p>Bu nedenle herhangi bir şikâyetiniz olmasa bile, yaşınıza ve kişisel risk durumunuza uygun rahim ağzı kanseri taramalarını düzenli olarak yaptırmanız önemlidir.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hpv' %}">HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri</a></li>
+                    <li><a href="{% url 'website:colposcopy' %}">Kolposkopi ve Rahim Ağzı Biyopsisi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

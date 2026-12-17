@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Laparoskopik Histerektomi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Kapalı Rahim Alma Ameliyatı (Histerektomi) | Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da laparoskopik histerektomi hakkında bilgi alın. Kapalı rahim ameliyatının uygulanma durumları, ameliyat süreci ve iyileşme dönemi hakkında bilgilendirme.{% endblock %}
 
@@ -107,6 +107,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                    <li><a href="{% url 'website:fibroids' %}">Miyom Belirtileri ve Tedavisi</a></li>
+                </ul>
+            </nav>
         </article>
 
 

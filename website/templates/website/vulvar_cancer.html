@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}Vulva Kanseri Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Vulva Kanseri Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Vulva kanseri nedir? Belirtileri, nedenleri, tanı ve tedavi süreci hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -39,7 +39,13 @@
                 <h2>Erken Fark Etmek Önemlidir</h2>
                 <p>Vulvada normalden farklı bir görünüm, uzun süren kaşıntı, iyileşmeyen yara veya ele gelen bir kitle fark ettiğinizde bunu ihmal etmeyin. Her değişiklik kanser değildir; ancak <strong>erken değerlendirme hem tanının gecikmesini önler hem de tedavi seçeneklerini artırabilir.</strong></p>
                 <p>Düzenli jinekolojik kontroller, HPV'den korunma ve HPV aşısı da kadın sağlığının önemli parçalarıdır.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                </ul>
+            </nav>
+        </article>
             <aside class="article-sidebar">
                 <div class="article-side-card">
                     <span class="contact-label">RANDEVU</span>

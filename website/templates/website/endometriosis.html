@@ -1,8 +1,8 @@
 {% extends "website/base.html" %}
 
-{% block title %}Endometriozis (Çikolata Kisti) Tedavisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Endometriozis ve Çikolata Kisti Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
-{% block meta_description %}Bursa'da endometriozis ve çikolata kisti hakkında bilgi alın. Belirtileri, tanı yöntemleri, medikal tedavi ve laparoskopik cerrahi seçenekleri hakkında bilgilendirme.{% endblock %}
+{% block meta_description %}Endometriozis ve çikolata kisti hangi belirtilere neden olabilir? Tanı, tedavi seçenekleri ve laparoskopik cerrahi hakkında bilgi alın.{% endblock %}
 
 {% block content %}
 
@@ -133,6 +133,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:ovarian_cysts' %}">Yumurtalık Kistleri ve Tedavi Seçenekleri</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                </ul>
+            </nav>
         </article>
 
 

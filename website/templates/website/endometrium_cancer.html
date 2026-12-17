@@ -1,8 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}
-Rahim (Endometrium) Kanseri | Doç. Dr. Engin Korkmazer
-{% endblock %}
+{% block title %}Rahim Kanseri (Endometrium Kanseri) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}
 Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve tedavi seçenekleri hakkında bilgilendirme.
@@ -144,7 +142,14 @@ Rahim (Endometrium) kanseri; belirtileri, risk faktörleri, tanı yöntemleri ve
                     verilebilmektedir.
                 </p>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:endometrial_biopsy' %}">Endometrial Biyopsi (Rahimden Parça Alınması)</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

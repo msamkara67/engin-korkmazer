@@ -6,6 +6,11 @@ class StaticViewSitemap(Sitemap):
     changefreq = "monthly"
     priority = 0.8
 
+    protocol = "https"
+
+    def get_domain(self, site=None):
+        return "enginkorkmazer.com"
+
     def items(self):
         return [
             "website:home",
@@ -45,6 +50,8 @@ class StaticViewSitemap(Sitemap):
             "website:trachelectomy",
             "website:smear_hpv_test",
             "website:cin",
+            "website:leep_conization",
+            "website:endometrium_cancer",
             "website:ovarian_cancer",
             "website:endometrial_hyperplasia",
             "website:endometrial_biopsy",

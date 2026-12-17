@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}CIN – Servikal İntraepitelyal Neoplazi | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}CIN 1, CIN 2 ve CIN 3 Nedir? | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}CIN – Servikal İntraepitelyal Neoplazi hakkında bilgilendirme. CIN 1, CIN 2, CIN 3 ve tedavi sonrası takip hakkında Doç. Dr. Engin Korkmazer'in açıklamaları.{% endblock %}
 
 {% block content %}
@@ -31,7 +31,14 @@
 
                 <h2>CIN tedavisi sonrası takip</h2>
                 <p>CIN lezyonlarının hepsi tekrarlama potansiyeline sahiptir. Bu yüzden kişi mutlaka takip altında kalmalıdır. CIN tedavisi sonrası takip prosedürleri hastalığın durumuna, kişinin özelliklerine ve tedaviye yanıta göre planlanır.</p>
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:colposcopy' %}">Kolposkopi ve Rahim Ağzı Biyopsisi</a></li>
+                    <li><a href="{% url 'website:leep_conization' %}">LEEP ve Konizasyon</a></li>
+                </ul>
+            </nav>
+        </article>
 
             <aside class="article-sidebar">
                 <div class="article-side-card">

@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Yumurtalık Kanserinde Doğurganlık Koruyucu Cerrahi | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Yumurtalık Kanserinde Doğurganlığı Koruma | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Yumurtalık kanserinde doğurganlık koruyucu cerrahi, uygun hasta seçimi, ameliyat sonrası takip ve gebelik planlaması hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -46,6 +46,13 @@
 
             <h2>Gebelik ne zaman planlanabilir?</h2>
             <p>Tedavinin tamamlanmasından sonra gebelik planlamasının ne zaman uygun olduğu; kanserin türüne, evresine, uygulanan cerrahiye ve gerekiyorsa kemoterapiye göre değişir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:ovarian_cancer' %}">Yumurtalık Kanseri Belirtileri ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:gynecologic_oncology' %}">Jinekolojik Onkoloji ve Kanser Cerrahisi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

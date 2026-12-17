@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Ürojinekoloji Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Ürojinekoloji ve Pelvik Taban Sorunları | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da ürojinekoloji; idrar kaçırma, pelvik organ sarkması ve pelvik taban problemlerinin değerlendirilmesi ve tedavi seçenekleri hakkında bilgi alın.{% endblock %}
 
@@ -131,7 +131,14 @@
                     </p>
                 </div>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:urinary_incontinence' %}">Kadınlarda İdrar Kaçırma ve Tedavisi</a></li>
+                    <li><a href="{% url 'website:uterine_prolapse' %}">Rahim Sarkması Belirtileri ve Tedavisi</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

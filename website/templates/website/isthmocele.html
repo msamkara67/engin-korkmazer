@@ -1,5 +1,5 @@
 {% extends "website/base.html" %}
-{% block title %}İstmosel (Sezaryen Skar Defekti) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}İstmosel (Sezaryen Skar Defekti) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}İstmoselin belirtileri, tanısı, gebelikle ilişkisi, histeroskopik ve laparoskopik tedavi yöntemleri hakkında bilgilendirme.{% endblock %}
 {% block content %}
 <section class="article-hero">
@@ -83,6 +83,13 @@
                     </tbody>
                 </table>
             </div>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hysteroscopy' %}">Histeroskopi ile Tanı ve Tedavi</a></li>
+                    <li><a href="{% url 'website:cesarean_scar_pregnancy' %}">Sezaryen Skar Gebeliği</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

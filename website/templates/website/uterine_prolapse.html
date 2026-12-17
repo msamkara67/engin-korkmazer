@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Rahim Sarkması Tedavisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Rahim Sarkması Belirtileri ve Tedavisi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Rahim sarkması (uterin prolapsus), belirtileri, tanısı, Kegel egzersizleri ve cerrahi tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
 
@@ -128,6 +128,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:laparoscopic_sacrocolpopexy' %}">Laparoskopik Sakrokolpopeksi</a></li>
+                    <li><a href="{% url 'website:urogynecology' %}">Ürojinekoloji ve Pelvik Taban Sorunları</a></li>
+                </ul>
+            </nav>
         </article>
 
 

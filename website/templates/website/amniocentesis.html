@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Amniyosentez | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}Amniyosentez Nasıl Yapılır? | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}Amniyosentezin hangi durumlarda yapıldığı, uygulanışı, riskleri ve araştırılan genetik hastalıklar hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -44,6 +44,13 @@
             <h2>Amniyosentez yaptırmak zorunlu mudur?</h2>
             <p>Hayır. Amniyosentez, anne adayının bilgilendirilmesi ve onamı ile yapılan bir tanı işlemidir. Tarama testleri risk hakkında bilgi verirken amniyosentez, araştırılan hastalıklar açısından daha kesin tanı sağlayabilir.</p>
             <p>İşlem öncesinde beklenen yararlar, olası riskler, alternatifler ve sonuçların gebelik yönetimini nasıl etkileyebileceği doktorla birlikte değerlendirilmelidir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:cvs' %}">CVS (Plasenta Biyopsisi)</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

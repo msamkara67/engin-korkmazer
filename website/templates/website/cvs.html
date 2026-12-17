@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}CVS (Plasenta Biyopsisi) | Doç. Dr. Engin Korkmazer Bursa{% endblock %}
+{% block title %}CVS (Plasenta Biyopsisi) | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 {% block meta_description %}CVS (koryonik villus örneklemesi) işlemi, uygulanma zamanı, genetik incelemeler, riskler ve amniyosentez ile farkları hakkında bilgilendirme.{% endblock %}
 
 {% block content %}
@@ -50,6 +50,13 @@
             <h2>CVS ile amniyosentez arasındaki fark nedir?</h2>
             <p>CVS genellikle gebeliğin 11–14. haftalarında plasentadan örnek alınarak yapılır. Amniyosentez ise çoğunlukla 15. gebelik haftasından sonra, bebeğin içinde bulunduğu amniyon sıvısından örnek alınmasıyla gerçekleştirilir.</p>
             <p>Her iki yöntem de genetik inceleme amacıyla kullanılabilir. Hangi testin uygun olduğu, gebelik haftasına, araştırılan hastalığa ve doktorun değerlendirmesine göre belirlenir.</p>
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:amniocentesis' %}">Amniyosentez Nasıl Yapılır?</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
         </article>
         <aside class="article-sidebar">
             <div class="article-side-card">

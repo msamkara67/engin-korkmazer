@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Yumurtalık Kistleri Tedavisi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Yumurtalık Kistleri ve Tedavi Seçenekleri | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da yumurtalık kistleri hakkında bilgi alın. Yumurtalık kisti belirtileri, tanı yöntemleri, takip, tedavi ve laparoskopik cerrahi seçenekleri.{% endblock %}
 
@@ -115,7 +115,14 @@
                     Tanı ve tedavi için kişisel tıbbi değerlendirme gereklidir.
                 </p>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:endometriosis' %}">Endometriozis ve Çikolata Kisti Tedavisi</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">İleri Laparoskopik Cerrahi</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

@@ -32,11 +32,11 @@
 
     <meta property="og:description" content="{% block og_description %}Kadın hastalıkları ve doğum, jinekolojik onkoloji, ileri laparoskopik cerrahi, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik alanlarında bilgilendirme.{% endblock %}">
 
-    <meta property="og:url" content="{{ request.build_absolute_uri }}">
+    <meta property="og:url" content="https://enginkorkmazer.com{{ request.path }}">
 
-    <meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'website/images/engin-korkmazer.jpg' %}">
+    <meta property="og:image" content="https://enginkorkmazer.com{% static 'website/images/engin-korkmazer.jpg' %}">
 
-    <link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+    <link rel="canonical" href="https://enginkorkmazer.com{{ request.path }}">
 
     <link rel="icon"
           href="{% static 'website/images/favicon.ico' %}"
@@ -53,7 +53,9 @@
 
         "name": "Doç. Dr. Engin Korkmazer",
 
-        "url": "{{ request.scheme }}://{{ request.get_host }}",
+        "url": "https://enginkorkmazer.com/",
+        "telephone": "+905449128662",
+        "image": "https://enginkorkmazer.com{% static 'website/images/engin-korkmazer.jpg' %}",
 
         "medicalSpecialty": "ObstetricsAndGynecology",
 

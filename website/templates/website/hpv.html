@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}HPV ve Rahim Ağzı Kanseri Taraması Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}HPV Enfeksiyonu ve Yüksek Riskli HPV Tipleri | Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}HPV (Human Papilloma Virus), yüksek riskli HPV tipleri, rahim ağzı kanseri riski, smear ve HPV tarama testleri hakkında bilgilendirme.{% endblock %}
 
@@ -132,6 +132,14 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:hpv_vaccine' %}">HPV Aşısı ve Doz Takvimi</a></li>
+                    <li><a href="{% url 'website:smear_hpv_test' %}">Smear ve HPV Testi</a></li>
+                    <li><a href="{% url 'website:genital_warts' %}">Genital Siğil ve HPV</a></li>
+                </ul>
+            </nav>
         </article>
 
 

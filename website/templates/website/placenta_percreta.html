@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}Plasenta Previa ve Percreta Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}Plasenta Previa ve Plasenta Perkreata | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Plasenta previa, plasenta percreta ve yapışık plasenta hakkında bilgi alın. Risk faktörleri, tanı, takip ve cerrahi tedavi seçenekleri hakkında bilgilendirme.{% endblock %}
 
@@ -169,6 +169,13 @@
                 </p>
             </div>
 
+        <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:placenta_preserving_surgery' %}">Yapışık Plasentada Rahim Koruyucu Cerrahi</a></li>
+                    <li><a href="{% url 'website:high_risk_pregnancy' %}">Yüksek Riskli Gebelik Takibi</a></li>
+                </ul>
+            </nav>
         </article>
 
 

@@ -1,6 +1,6 @@
 {% extends "website/base.html" %}
 
-{% block title %}İleri Laparoskopik Cerrahi Bursa | Doç. Dr. Engin Korkmazer{% endblock %}
+{% block title %}İleri Laparoskopik Cerrahi | Bursa · Doç. Dr. Engin Korkmazer{% endblock %}
 
 {% block meta_description %}Bursa'da ileri laparoskopik cerrahi; miyom, endometriozis, yumurtalık kistleri ve histerektomi gibi jinekolojik ameliyatlarda kapalı cerrahi seçenekleri hakkında bilgi alın.{% endblock %}
 
@@ -136,7 +136,14 @@
                     </p>
                 </div>
 
-            </article>
+            <nav class="related-articles" aria-label="İlgili yazılar">
+                <h2>İlgili yazılar</h2>
+                <ul>
+                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">Rahim Koruyucu Kapalı Miyom Ameliyatı</a></li>
+                    <li><a href="{% url 'website:laparoscopic_hysterectomy' %}">Kapalı Rahim Alma Ameliyatı (Histerektomi)</a></li>
+                </ul>
+            </nav>
+        </article>
 
 
             <aside class="article-sidebar">

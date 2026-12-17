@@ -99,11 +99,8 @@ def robots_txt(request):
 Allow: /
 Disallow: /admin/
 
-Sitemap: {scheme}://{host}/sitemap.xml
-""".format(
-        scheme=request.scheme,
-        host=request.get_host()
-    )
+Sitemap: https://enginkorkmazer.com/sitemap.xml
+"""
 
     return HttpResponse(content, content_type="text/plain")
 
