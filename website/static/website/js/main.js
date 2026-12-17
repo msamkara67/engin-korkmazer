@@ -17,6 +17,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         {
             id: "ActFl2yGE38",
+            thumbnail: "sddefault",
             category: "JİNEKOLOJİ",
             title: "Çikolata Kisti ve Kapalı Ameliyat"
         },
@@ -35,12 +36,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
         {
             id: "7Yti_V0w7M4",
+            thumbnail: "sddefault",
             category: "JİNEKOLOJİ",
             title: "Jinekolojik hastalıklarda değerlendirme"
         },
 
         {
             id: "1kChxDgmKq8",
+            thumbnail: "sddefault",
             category: "GEBELİK",
             title: "Gebelik sürecinde dikkat edilmesi gerekenler"
         },
@@ -59,12 +62,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
         {
             id: "QzGgZeii0C4",
+            thumbnail: "sddefault",
             category: "GEBELİK",
             title: "Gebelik ve doğum süreci"
         },
 
         {
             id: "tUhGeE_vPz8",
+            thumbnail: "sddefault",
             category: "CERRAHİ",
             title: "Cerrahi tedavi seçenekleri"
         },
@@ -127,6 +132,22 @@ document.addEventListener("DOMContentLoaded", function () {
         );
 
 
+    function loadCover(image, video) {
+        const sizes = video.thumbnail === "sddefault"
+            ? ["sddefault", "hqdefault"]
+            : ["maxresdefault", "sddefault", "hqdefault"];
+        function nextSize() {
+            const size = sizes.shift();
+            image.onerror = sizes.length ? nextSize : null;
+            image.onload = sizes.length ? () => {
+                // YouTube sometimes returns a tiny placeholder for missing covers.
+                if (image.naturalWidth < 480) nextSize();
+            } : null;
+            image.src = `https://img.youtube.com/vi/${video.id}/${size}.jpg`;
+        }
+        nextSize();
+    }
+
     function showMainVideo(video) {
 
         activeVideo = video;
@@ -141,7 +162,7 @@ document.addEventListener("DOMContentLoaded", function () {
             >
 
                 <img
-                    src="https://img.youtube.com/vi/${video.id}/hqdefault.jpg"
+                    decoding="async"
                     alt="Doç. Dr. Engin Korkmazer video"
                 >
 
@@ -171,6 +192,7 @@ document.addEventListener("DOMContentLoaded", function () {
             );
 
 
+        loadCover(cover.querySelector("img"), video);
         cover.addEventListener(
             "click",
             function () {
@@ -254,7 +276,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 button.innerHTML = `
 
                     <img
-                        src="https://img.youtube.com/vi/${video.id}/hqdefault.jpg"
+                        decoding="async"
                         alt=""
                     >
 
@@ -274,6 +296,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 `;
 
 
+                loadCover(button.querySelector("img"), video);
                 button.addEventListener(
                     "click",
                     function () {
