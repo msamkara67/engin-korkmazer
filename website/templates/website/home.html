@@ -242,6 +242,56 @@
 
 </section>
 
+<section class="clinic-guide" aria-labelledby="clinic-title">
+    <div class="container clinic-grid">
+        <div>
+            <span class="section-kicker">Nilüfer · Bursa</span>
+            <h2 id="clinic-title">{% if english %}Obstetrics and gynecology in Bursa{% else %}Bursa’da kadın hastalıkları ve doğum{% endif %}</h2>
+            {% if english %}
+            <p>Dr. Engin Korkmazer provides gynecologic consultations and prenatal care at his practice in Nilüfer. His work includes gynecologic oncology, advanced laparoscopy and urogynecology.</p>
+            <p>He studied medicine at Ankara University and completed his residency in obstetrics and gynecology at Eskişehir Osmangazi University.</p>
+            {% else %}
+            <p>Doç. Dr. Engin Korkmazer, Nilüfer’deki muayenehanesinde jinekolojik değerlendirme ve gebelik takibi yapıyor. Çalışma alanları arasında jinekolojik onkoloji, ileri laparoskopik cerrahi ve ürojinekoloji bulunuyor.</p>
+            <p>Tıp eğitimini Ankara Üniversitesi’nde, kadın hastalıkları ve doğum uzmanlığını Eskişehir Osmangazi Üniversitesi’nde tamamladı.</p>
+            {% endif %}
+            <div class="clinic-links">
+                <a href="{% url 'website:about' %}#profile">{% if english %}Education and clinical experience{% else %}Eğitim ve mesleki deneyim{% endif %}</a>
+                <a href="{% url 'website:about' %}#conferences">{% localize_text "Kongre ve Sempozyum Konuşmaları" %}</a>
+            </div>
+        </div>
+        <div class="clinic-questions">
+            <h2>{% if english %}Before your visit{% else %}Muayene öncesi sık sorulan sorular{% endif %}</h2>
+            <details open>
+                <summary>{% if english %}Where is the clinic?{% else %}Muayenehane nerede?{% endif %}</summary>
+                {% include "website/appointment_address.html" %}
+                <a href="{% url 'website:contact' %}">{% if english %}Map and directions{% else %}Harita ve ulaşım bilgileri{% endif %}</a>
+            </details>
+            <details>
+                <summary>{% if english %}How do I book an appointment?{% else %}Nasıl randevu alabilirim?{% endif %}</summary>
+                <p>{% if english %}Call or message our secretary on WhatsApp to arrange an appointment.{% else %}Randevu için sekreterimize telefonla veya WhatsApp üzerinden ulaşabilirsiniz.{% endif %}</p>
+                <div class="clinic-links">
+                    <a href="tel:+905449128662">{% localize_text "0544 912 86 62" %}</a>
+                    <a href="https://wa.me/905449128662" target="_blank" rel="noopener noreferrer">{% localize_text "WhatsApp’tan yaz" %}</a>
+                </div>
+            </details>
+            <details>
+                <summary>{% if english %}Where can I learn about pregnancy care?{% else %}Gebelik takibi hakkında nereden bilgi alabilirim?{% endif %}</summary>
+                <div class="clinic-links">
+                    <a href="{% url 'website:high_risk_pregnancy' %}">{% localize_text "Yüksek Riskli Gebelik Takibi" %}</a>
+                    <a href="{% url 'website:cerclage' %}">{% localize_text "Serklaj (Rahim Ağzı Dikişi)" %}</a>
+                </div>
+            </details>
+            <details>
+                <summary>{% if english %}Where can I read about keyhole surgery?{% else %}Kapalı ameliyatlarla ilgili hangi yazıları okuyabilirim?{% endif %}</summary>
+                <div class="clinic-links">
+                    <a href="{% url 'website:laparoscopic_myomectomy' %}">{% localize_text "Rahim Koruyucu Kapalı Miyom Ameliyatı" %}</a>
+                    <a href="{% url 'website:laparoscopic_hysterectomy' %}">{% localize_text "Kapalı Rahim Alma Ameliyatı (Histerektomi)" %}</a>
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
 <section class="videos-section">
 
     <div class="container">
