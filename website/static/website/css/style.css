@@ -5610,3 +5610,116 @@ html[lang="ar"] .language-options {
         min-width: 140px;
     }
 }
+
+
+/* ARTICLE PHOTO CARDS */
+
+.library-group ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+.library-group .article-card {
+    min-width: 0;
+}
+
+.library-group[hidden],
+.library-group .article-card[hidden] {
+    display: none !important;
+}
+
+.library-group .article-card__link {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+    height: 100%;
+    padding: 0;
+    gap: 0;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid var(--lang-color-cfe2f1, #cfe2f1);
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    transition:
+        transform 180ms ease,
+        box-shadow 180ms ease,
+        border-color 180ms ease;
+}
+
+.library-group .article-card__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #e8eef2;
+}
+
+.library-group .article-card__body {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 18px 20px;
+    min-height: 90px;
+    box-sizing: border-box;
+}
+
+.library-group .article-card__title {
+    font-size: clamp(16px, 1.3vw, 19px);
+    font-weight: 600;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.library-group .article-card__arrow {
+    flex-shrink: 0;
+    font-size: 22px;
+    color: var(--lang-color-176ec2, #176ec2);
+}
+
+.library-group .article-card__link:focus-visible {
+    outline: 3px solid var(--lang-color-176ec2, #176ec2);
+    outline-offset: 4px;
+}
+
+@media (hover: hover) {
+    .library-group .article-card__link:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+        border-color: var(--lang-color-176ec2, #176ec2);
+    }
+}
+
+@media (max-width: 1000px) {
+    .library-group ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .library-group ul {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+
+    .library-group .article-card__body {
+        min-height: 76px;
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .library-group .article-card__link {
+        transition: none;
+    }
+
+    .library-group .article-card__link:hover {
+        transform: none;
+    }
+}

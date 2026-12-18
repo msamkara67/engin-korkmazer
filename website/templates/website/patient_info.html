@@ -25,7 +25,23 @@
             <h2>{{ category }}</h2>
             <ul>
                 {% for name, title, terms in articles %}
-                <li data-terms="{{ terms }}"><a href="{% url name %}">{{ title }}<span aria-hidden="true">→</span></a></li>
+                <li data-terms="{{ terms }}" class="article-card">
+                    <a href="{% url name %}" class="article-card__link">
+                        {% with image_name="website/images/articles/"|add:name|cut:"website:"|add:".webp" %}
+                        <img class="article-card__image"
+                             src="{% static image_name %}"
+                             alt=""
+                             width="800"
+                             height="600"
+                             loading="lazy"
+                             decoding="async">
+                        {% endwith %}
+                        <div class="article-card__body">
+                            <strong class="article-card__title">{{ title }}</strong>
+                            <span class="article-card__arrow" aria-hidden="true">{% if arabic %}←{% else %}→{% endif %}</span>
+                        </div>
+                    </a>
+                </li>
                 {% endfor %}
             </ul>
         </section>
