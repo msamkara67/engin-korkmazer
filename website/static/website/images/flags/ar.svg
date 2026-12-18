@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 80">
+<rect width="120" height="80" fill="#006C35"/>
+<text x="60" y="36" text-anchor="middle"
+fill="#fff" font-size="11"
+font-family="Tahoma,Arial,sans-serif"
+direction="rtl">لا إله إلا الله محمد رسول الله</text>
+<path d="M29 52H91L87 55H29Z" fill="#fff"/>
+<path d="M88 49V58" stroke="#fff" stroke-width="2"/>
+</svg>

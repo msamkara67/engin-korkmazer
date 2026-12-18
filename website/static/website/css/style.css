@@ -5487,3 +5487,126 @@ html[lang="ar"] .callback-form {
         margin-right: auto;
     }
 }
+
+
+/* LANGUAGE DROPDOWN - FLAG SELECTOR */
+
+.language-switch.language-dropdown {
+    display: block;
+    position: relative;
+    flex: none;
+    direction: ltr;
+    z-index: 50;
+}
+
+.language-current {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 9px 11px;
+    min-height: 38px;
+    border-radius: 7px;
+    background: var(--lang-color-123f6d, #123f6d);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1;
+    cursor: pointer;
+    list-style: none;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.language-current::-webkit-details-marker {
+    display: none;
+}
+
+.language-current::marker {
+    content: "";
+}
+
+.language-flag {
+    display: block;
+    width: 23px;
+    height: 16px;
+    object-fit: cover;
+    flex: 0 0 23px;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px rgb(0 0 0 / 8%);
+}
+
+.language-chevron {
+    flex-shrink: 0;
+    transition: transform 160ms ease;
+}
+
+.language-dropdown[open] .language-chevron {
+    transform: rotate(180deg);
+}
+
+.language-options {
+    position: absolute;
+    top: calc(100% + 7px);
+    right: 0;
+    min-width: 150px;
+    padding: 5px;
+    background: #fff;
+    border: 1px solid rgb(0 0 0 / 9%);
+    border-radius: 9px;
+    box-shadow: 0 8px 24px rgb(0 0 0 / 14%);
+}
+
+.language-dropdown:not([open]) .language-options {
+    display: none;
+}
+
+.language-switch .language-options a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+    color: var(--lang-color-123f6d, #123f6d);
+}
+
+.language-switch .language-options a:hover,
+.language-switch .language-options a[aria-current] {
+    background: var(--lang-color-123f6d, #123f6d);
+    color: #fff;
+}
+
+.language-current:focus-visible,
+.language-options a:focus-visible {
+    outline: 2px solid var(--lang-color-123f6d, #123f6d);
+    outline-offset: 3px;
+}
+
+html[lang="ar"] .language-options {
+    right: auto;
+    left: 0;
+}
+
+@media (max-width: 900px) {
+    .language-current {
+        padding: 8px;
+        gap: 5px;
+        min-height: 34px;
+        font-size: 12px;
+    }
+
+    .language-flag {
+        width: 21px;
+        height: 14px;
+        flex-basis: 21px;
+    }
+
+    .language-options {
+        min-width: 140px;
+    }
+}

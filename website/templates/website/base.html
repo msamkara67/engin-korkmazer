@@ -141,11 +141,57 @@
 
         </a>
 
-        <div class="language-switch">
-            <a href="{{ tr_path }}?lang=tr" lang="tr" aria-label="Türkçe"{% if site_language == "tr" %} aria-current="true"{% endif %}>TR</a>
-            <a href="{{ en_path }}?lang=en" lang="en" aria-label="English"{% if english %} aria-current="true"{% endif %}>EN</a>
-            <a href="{{ ar_path }}?lang=ar" lang="ar" aria-label="العربية"{% if arabic %} aria-current="true"{% endif %}>AR</a>
-        </div>
+        <details class="language-switch language-dropdown">
+            <summary class="language-current"
+                     aria-label="{% if arabic %}اختيار اللغة{% elif english %}Select language{% else %}Dil seçimi{% endif %}">
+
+                {% if arabic %}
+                    <img src="{% static 'website/images/flags/ar.svg' %}" alt="" class="language-flag">
+                    <span>AR</span>
+                {% elif english %}
+                    <img src="{% static 'website/images/flags/en.svg' %}" alt="" class="language-flag">
+                    <span>EN</span>
+                {% else %}
+                    <img src="{% static 'website/images/flags/tr.svg' %}" alt="" class="language-flag">
+                    <span>TR</span>
+                {% endif %}
+
+                <svg class="language-chevron"
+                     width="12" height="12"
+                     viewBox="0 0 12 12"
+                     aria-hidden="true">
+                    <path d="M2 4 L6 8 L10 4"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="1.6"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                </svg>
+            </summary>
+
+            <div class="language-options">
+                <a href="{{ tr_path }}?lang=tr"
+                   lang="tr"
+                   {% if site_language == "tr" %}aria-current="true"{% endif %}>
+                    <img src="{% static 'website/images/flags/tr.svg' %}" alt="" class="language-flag">
+                    <span>Türkçe</span>
+                </a>
+
+                <a href="{{ en_path }}?lang=en"
+                   lang="en"
+                   {% if english %}aria-current="true"{% endif %}>
+                    <img src="{% static 'website/images/flags/en.svg' %}" alt="" class="language-flag">
+                    <span>English</span>
+                </a>
+
+                <a href="{{ ar_path }}?lang=ar"
+                   lang="ar"
+                   {% if arabic %}aria-current="true"{% endif %}>
+                    <img src="{% static 'website/images/flags/ar.svg' %}" alt="" class="language-flag">
+                    <span dir="rtl">العربية</span>
+                </a>
+            </div>
+        </details>
         <button class="mobile-menu-toggle"
                 type="button"
                 aria-label="{% localize_text "Menüyü aç/kapat" %}"
