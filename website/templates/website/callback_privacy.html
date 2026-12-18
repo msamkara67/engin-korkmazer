@@ -1,0 +1,124 @@
+{% extends "website/base.html" %}
+{% load language %}
+
+{% block title %}
+{% if english %}Callback Privacy Notice{% else %}KVKK Aydınlatma Metni{% endif %}
+{% endblock %}
+
+{% block content %}
+
+<section class="contact-hero">
+    <div class="container">
+        <h1>
+        {% if english %}
+            Privacy Notice
+        {% else %}
+            KVKK Aydınlatma Metni
+        {% endif %}
+        </h1>
+    </div>
+</section>
+
+<section class="contact-page">
+<div class="container">
+<div class="contact-details"
+     style="max-width:900px;margin:0 auto;line-height:1.8;">
+
+{% if english %}
+
+<p><strong>Draft - pending legal approval.</strong></p>
+
+<h2>1. Data Controller</h2>
+<p>Assoc. Prof. Dr. Engin Korkmazer.</p>
+<p>Baris Mahallesi, Sumer Sokak No:2,
+Sinanoglu Apartmani, Floor 1, Unit 3,
+Nilufer, Bursa, Turkey.</p>
+
+<h2>2. Personal Data and Processing Purpose</h2>
+<p>Your full name, telephone number, submission time
+and language preference are recorded to manage and
+respond to your callback request.</p>
+<p>The form does not request medical information.
+Please do not submit information about your diagnosis,
+symptoms or treatment.</p>
+
+<h2>3. Collection Method and Legal Basis</h2>
+<p>Personal data is collected electronically through
+the callback form. The applicable legal basis under
+Law No. 6698 must be confirmed before publication.</p>
+
+<h2>4. Data Transfers</h2>
+<p>Website hosting and database services are provided
+through Render and Neon, with infrastructure in
+Frankfurt, Germany. The applicable international
+transfer safeguards must be confirmed before
+the callback service is activated.</p>
+
+<h2>5. Retention and Security</h2>
+<p>Access is restricted to authorized persons.
+The proposed retention period is 30 days,
+subject to approval and applicable legal obligations.</p>
+
+<h2>6. Your Rights</h2>
+<p>You may exercise your rights under Article 11
+of Law No. 6698, including requesting information,
+correction, deletion and information about
+third-party transfers.</p>
+<p>For contact details, please visit our
+<a href="{% url 'website:contact' %}">Contact page</a>.</p>
+
+{% else %}
+
+<p><strong>Taslak - hukuki onay beklenmektedir.</strong></p>
+
+<h2>1. Veri Sorumlusu</h2>
+<p>Doç. Dr. Engin Korkmazer.</p>
+<p>Barış Mahallesi, Sümer Sokak No:2,
+Sinanoğlu Apartmanı, Kat 1,
+Bağımsız Bölüm No:3,
+Nilüfer / Bursa.</p>
+
+<h2>2. Kişisel Veriler ve İşleme Amacı</h2>
+<p>Adınız, soyadınız, telefon numaranız,
+talep zamanı ve dil tercihiniz,
+aranma talebinizin yönetilmesi ve
+karşılanması amacıyla kaydedilir.</p>
+<p>Bu formda tıbbi bilgi talep edilmez.
+Lütfen teşhis, şikayet veya tedavi
+bilgilerinizi paylaşmayınız.</p>
+
+<h2>3. Veri Toplama Yöntemi ve Hukuki Sebep</h2>
+<p>Kişisel veriler, web sitesindeki aranma talebi
+formu aracılığıyla elektronik ortamda toplanır.
+6698 sayılı Kanun kapsamındaki hukuki sebep
+yayın öncesinde kesinleştirilecektir.</p>
+
+<h2>4. Kişisel Verilerin Aktarılması</h2>
+<p>Web sitesi ve veritabanı altyapısı,
+Almanya'nın Frankfurt şehrindeki Render ve Neon
+hizmetleri üzerinden sağlanmaktadır.
+Yurt dışına veri aktarımına ilişkin
+hukuki güvenceler hizmet açılmadan
+önce kesinleştirilecektir.</p>
+
+<h2>5. Saklama Süresi ve Veri Güvenliği</h2>
+<p>Verilere yalnızca yetkili kişiler erişebilir.
+Önerilen saklama süresi, onay ve yasal
+yükümlülüklere tabi olmak üzere 30 gündür.</p>
+
+<h2>6. İlgili Kişinin Hakları</h2>
+<p>6698 sayılı Kanun'un 11. maddesi kapsamında
+bilgi alma, düzeltme, silme ve verilerin
+aktarıldığı üçüncü kişileri öğrenme
+dahil olmak üzere haklarınızı kullanabilirsiniz.</p>
+<p>İletişim bilgileri için
+<a href="{% url 'website:contact' %}">İletişim sayfamızı</a>
+ziyaret edebilirsiniz.</p>
+
+{% endif %}
+
+</div>
+</div>
+</section>
+
+{% endblock %}

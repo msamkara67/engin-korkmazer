@@ -26,7 +26,15 @@ SECRET_KEY = os.environ.get(
     "django-insecure-local-development-only"
 )
 
-DEBUG = os.environ.get("DEBUG", "True").lower() == "true"
+IS_RENDER = os.environ.get("RENDER", "").lower() == "true"
+
+DEBUG = (
+    not IS_RENDER
+    and os.environ.get("DEBUG", "True").lower() == "true"
+)
+
+if IS_RENDER and not os.environ.get("DJANGO_SECRET_KEY", "").strip():
+    raise RuntimeError("DJANGO_SECRET_KEY is required on Render.")
 
 ALLOWED_HOSTS = [
     "127.0.0.1",
@@ -43,6 +51,15 @@ CSRF_TRUSTED_ORIGINS = [
 ]
 
 SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
+if IS_RENDER:
+    SECURE_SSL_REDIRECT = True
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    SECURE_CONTENT_TYPE_NOSNIFF = True
+
+    # Email delivery is intentionally disabled in production.
+    SILENCED_SYSTEM_CHECKS = ["mail.E001"]
 
 
 # Application definition
@@ -94,12 +111,28 @@ WSGI_APPLICATION = 'config.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.1/ref/settings/#databases
 
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+import dj_database_url
+
+DATABASE_URL = os.environ.get("DATABASE_URL")
+
+if IS_RENDER and not DATABASE_URL:
+    raise RuntimeError("DATABASE_URL is required on Render.")
+
+if DATABASE_URL:
+    DATABASES = {
+        "default": dj_database_url.parse(
+            DATABASE_URL,
+            conn_max_age=0,
+            ssl_require=True,
+        )
     }
-}
+else:
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.sqlite3",
+            "NAME": BASE_DIR / "db.sqlite3",
+        }
+    }
 
 
 # Password validation
@@ -153,6 +186,29 @@ STORAGES = {
 
 MAILERS = {
     'default': {
-        'BACKEND': 'django.core.mail.backends.console.EmailBackend',
+        'BACKEND': (
+            'django.core.mail.backends.dummy.EmailBackend'
+            if IS_RENDER
+            else 'django.core.mail.backends.console.EmailBackend'
+        ),
     },
 }
+
+
+# Callback request data retention
+CALLBACK_RETENTION_DAYS = 30
+
+
+# Callback request rate limiting
+CALLBACK_RATE_LIMIT = 5
+CALLBACK_RATE_WINDOW = 600
+
+
+# Callback form activation
+# Enabled locally, disabled on Render unless explicitly enabled.
+CALLBACK_ENABLED = (
+    os.environ.get(
+        "CALLBACK_ENABLED",
+        "false" if IS_RENDER else "true",
+    ).strip().lower() == "true"
+)

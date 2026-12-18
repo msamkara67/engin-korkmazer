@@ -4,6 +4,8 @@ from . import views
 app_name = "website"
 
 urlpatterns = [
+    path("kvkk-aydinlatma-metni/", views.callback_privacy, name="callback_privacy"),
+    path("callback/submit/", views.callback_submit, name="callback_submit"),
     path("endometrial-biyopsi/", views.endometrial_biopsy, name="endometrial_biopsy"),
     path("brca-gen-mutasyonu/", views.brca, name="brca"),
     path("histerosalpingografi-hsg-rahim-filmi/", views.hsg, name="hsg"),

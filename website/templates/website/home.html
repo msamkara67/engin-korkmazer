@@ -531,4 +531,84 @@
 
 </section>
 
+
+{% if callback_enabled %}
+<section class="callback-section" id="callback-section"
+         aria-labelledby="callback-title">
+
+    <div class="callback-visual">
+        <img src="{% static 'website/images/callback-baby.webp' %}"
+             alt="" loading="lazy" decoding="async">
+    </div>
+
+    <div class="callback-content">
+
+        <form class="callback-form"
+      method="post"
+      action="{% url 'website:callback_submit' %}">
+
+    {% csrf_token %}
+
+    <h2 id="callback-title">
+        {% localize_text "Sizi Arayalım" %}
+    </h2>
+
+    {% if callback_success %}
+    <p class="callback-success" role="status">
+        {% localize_text "Talebiniz alındı. En kısa sürede sizinle iletişime geçeceğiz." %}
+    </p>
+    {% endif %}
+
+    {% if callback_error %}
+    <p class="callback-error" role="alert">
+        {% localize_text "Lütfen adınızı ve geçerli bir telefon numarası giriniz." %}
+    </p>
+    {% endif %}
+
+    <input type="text"
+           name="full_name"
+           autocomplete="name"
+           minlength="3"
+           maxlength="120"
+           required
+           aria-label="{% localize_text "Adınız Soyadınız" %}"
+           placeholder="{% localize_text "Adınız Soyadınız" %}">
+
+    <input type="tel"
+           name="phone_number"
+           autocomplete="tel"
+           maxlength="25"
+           required
+           aria-label="{% localize_text "Telefon Numaranız" %}"
+           placeholder="{% localize_text "Telefon Numaranız" %}">
+
+    <div class="callback-honeypot" aria-hidden="true">
+        <input type="text"
+               name="website_url"
+               tabindex="-1"
+               autocomplete="off">
+    </div>
+
+    <p class="callback-privacy">
+        <a href="{% url 'website:callback_privacy' %}"
+           target="_blank"
+           rel="noopener"
+           style="color:inherit;text-decoration:underline;">
+            {% localize_text "KVKK Aydınlatma Metni" %}
+        </a>
+        <span aria-hidden="true"> | </span>
+        {% localize_text "Bilgileriniz aranma talebinizin karşılanması amacıyla kaydedilir." %}
+    </p>
+
+    <button type="submit">
+        {% localize_text "Gönder" %}
+    </button>
+
+</form>
+
+    </div>
+
+</section>
+{% endif %}
+
 {% endblock %}

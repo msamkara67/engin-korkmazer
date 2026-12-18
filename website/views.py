@@ -1,4 +1,6 @@
 from django.shortcuts import render
+from django.conf import settings
+from django.http import Http404
 
 
 def endometrial_biopsy(request):
@@ -12,7 +14,15 @@ from django.http import HttpResponse
 
 
 def home(request):
-    return render(request, "website/home.html")
+    return render(
+        request,
+        "website/home.html",
+        {
+            "callback_enabled": settings.CALLBACK_ENABLED,
+            "callback_success":
+                request.GET.get("callback") == "success",
+        },
+    )
 
 
 def about(request):
@@ -192,3 +202,118 @@ def pcos(request):
 
 def hsg(request):
     return render(request, "website/hsg.html")
+
+# CALLBACK REQUEST
+import re
+from datetime import timedelta
+
+from django.http import HttpResponseRedirect, HttpResponseBadRequest
+from django.utils import timezone
+from django.views.decorators.http import require_POST
+
+from .models import CallbackRequest
+from .callback_rate_limit import callback_rate_allowed
+from .callback_retention import purge_expired_callback_requests
+
+
+@require_POST
+def callback_submit(request):
+
+    if not settings.CALLBACK_ENABLED:
+        raise Http404()
+
+
+    if not callback_rate_allowed(request):
+        language = getattr(request, "LANGUAGE_CODE", "tr")
+
+        message = (
+            "Too many requests. Please try again later."
+            if language.startswith("en")
+            else "Cok fazla istek gonderdiniz. Lutfen daha sonra tekrar deneyiniz."
+        )
+
+        response = HttpResponse(message, status=429)
+        response["Retry-After"] = "600"
+        response["Cache-Control"] = "no-store"
+        return response
+
+
+    language = (
+        "en" if getattr(request, "LANGUAGE_CODE", "tr")
+        .startswith("en") else "tr"
+    )
+
+    full_name = " ".join(
+        request.POST.get("full_name", "").split()
+    )
+
+    raw_phone = request.POST.get("phone_number", "").strip()
+
+    phone = re.sub(r"[\s().-]", "", raw_phone)
+
+    def form_error():
+        return render(
+            request,
+            "website/home.html",
+            {
+                "callback_enabled": settings.CALLBACK_ENABLED,
+                "callback_error": True,
+            },
+            status=400,
+        )
+
+    # Honeypot spam protection
+    if request.POST.get("website_url"):
+        return HttpResponseBadRequest("Invalid request.")
+
+    if not 3 <= len(full_name) <= 120:
+        return form_error()
+
+    if sum(ch.isalpha() for ch in full_name) < 2:
+        return form_error()
+
+    if not re.fullmatch(r"\+?[0-9]{10,15}", phone):
+        return form_error()
+
+    if phone.startswith("00"):
+        phone = "+" + phone[2:]
+    elif phone.startswith("0") and len(phone) == 11:
+        phone = "+90" + phone[1:]
+    elif phone.startswith("5") and len(phone) == 10:
+        phone = "+90" + phone
+    elif phone.startswith("90") and len(phone) == 12:
+        phone = "+" + phone
+
+    # Remove expired callback requests
+    purge_expired_callback_requests()
+
+    # Prevent repeated records within five minutes
+    recent = CallbackRequest.objects.filter(
+        phone_number=phone,
+        created_at__gte=timezone.now() - timedelta(minutes=5),
+    ).exists()
+
+    if not recent:
+        CallbackRequest.objects.create(
+            full_name=full_name,
+            phone_number=phone,
+            language=language,
+            whatsapp_redirected=False,
+        )
+
+    from django.urls import reverse
+
+    response = HttpResponseRedirect(
+        reverse("website:home")
+        + "?callback=success#callback-section"
+    )
+    response["Cache-Control"] = "no-store"
+
+    return response
+
+
+def callback_privacy(request):
+    if not settings.CALLBACK_ENABLED:
+        raise Http404()
+
+    return render(request, "website/callback_privacy.html")
