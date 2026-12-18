@@ -5197,3 +5197,112 @@ html[lang="en"] {
     line-height: 1.5;
     margin: 0;
 }
+
+/* TURKISH VERSION - MUTED BLUE PALETTE */
+
+html[lang="tr"] {
+    --primary: #345e80;
+    --primary-dark: #274963;
+    --background: #f3f7fa;
+    --text: #263d50;
+    --text-soft: #60788a;
+    --border: #dce8f1;
+
+    --inner-hero-bg: #f3f7fa;
+    --inner-content-bg: #dce8f1;
+    --inner-primary: #345e80;
+    --inner-accent: #527b9b;
+    --inner-text: #496477;
+    --inner-border: #cbdce8;
+
+    --lang-color-0f2f3d: #274963;
+    --lang-color-0f4c81: #345e80;
+    --lang-color-102d38: #274963;
+    --lang-color-102f3d: #274963;
+    --lang-color-105b99: #345e80;
+    --lang-color-105fae: #345e80;
+    --lang-color-1167b8: #527b9b;
+    --lang-color-123f6d: #345e80;
+    --lang-color-124878: #345e80;
+    --lang-color-125da5: #274963;
+    --lang-color-133847: #345e80;
+    --lang-color-143846: #345e80;
+    --lang-color-153b4c: #345e80;
+    --lang-color-1670c8: #527b9b;
+    --lang-color-173b4b: #345e80;
+    --lang-color-176ec2: #527b9b;
+    --lang-color-183846: #345e80;
+    --lang-color-1976d2: #527b9b;
+    --lang-color-1d2a31: #263d50;
+    --lang-color-204c5c: #345e80;
+    --lang-color-276ca6: #527b9b;
+    --lang-color-284f5f: #345e80;
+    --lang-color-345e80: #345e80;
+    --lang-color-357bb5: #527b9b;
+    --lang-color-3e515a: #496477;
+    --lang-color-3f525a: #496477;
+    --lang-color-425f79: #496477;
+    --lang-color-49677d: #496477;
+    --lang-color-4f8dc5: #527b9b;
+    --lang-color-536d84: #60788a;
+    --lang-color-5388b8: #527b9b;
+    --lang-color-577086: #60788a;
+    --lang-color-5f7487: #60788a;
+    --lang-color-60788c: #60788a;
+    --lang-color-647b8d: #60788a;
+    --lang-color-667f91: #60788a;
+    --lang-color-6a8295: #60788a;
+    --lang-color-8caecb: #9bb6ca;
+    --lang-color-8dbde3: #9bb6ca;
+    --lang-color-8fc8f3: #b5cddd;
+    --lang-color-9fc8e7: #b5cddd;
+    --lang-color-cfe2f1: #cbdce8;
+    --lang-color-dceaf5: #dce8f1;
+    --lang-color-dcecf8: #dce8f1;
+    --lang-color-f4f9fd: #f3f7fa;
+    --lang-color-f3f9fd: #f3f7fa;
+}
+
+
+/* TURKISH VERSION - ENHANCED BLUE BACKGROUNDS */
+
+html[lang="tr"] {
+    --background: #e4edf4;
+    --inner-hero-bg: #dce8f1;
+    --inner-content-bg: #e4edf4;
+}
+
+html[lang="tr"] .medical-hero {
+    background: linear-gradient(
+        90deg,
+        #dce8f1 0%,
+        #dce8f1 48%,
+        #e4edf4 75%,
+        #eaf1f6 100%
+    ) !important;
+}
+
+html[lang="tr"] .medical-hero__photo::before {
+    background: linear-gradient(
+        90deg,
+        #dce8f1 0%,
+        rgba(220,232,241,.68) 8%,
+        rgba(220,232,241,0) 28%
+    ) !important;
+}
+
+html[lang="tr"] .clinic-guide {
+    background: linear-gradient(
+        180deg,
+        #edf3f8 0%,
+        #dce8f1 100%
+    ) !important;
+}
+
+html[lang="tr"] .videos-section {
+    background: linear-gradient(
+        180deg,
+        #eaf1f6 0%,
+        #dce8f1 100%
+    ) !important;
+}
