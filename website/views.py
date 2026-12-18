@@ -248,6 +248,7 @@ def callback_submit(request):
     )
 
     raw_phone = request.POST.get("phone_number", "").strip()
+    note = request.POST.get("note", "").strip()
 
     phone = re.sub(r"[\s().-]", "", raw_phone)
 
@@ -284,6 +285,9 @@ def callback_submit(request):
     elif phone.startswith("90") and len(phone) == 12:
         phone = "+" + phone
 
+    if len(note) > 500 or chr(0) in note:
+        return form_error()
+
     # Remove expired callback requests
     purge_expired_callback_requests()
 
@@ -297,6 +301,7 @@ def callback_submit(request):
         CallbackRequest.objects.create(
             full_name=full_name,
             phone_number=phone,
+            note=note,
             language=language,
             whatsapp_redirected=False,
         )

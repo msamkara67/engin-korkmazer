@@ -7,6 +7,12 @@ class CallbackRequest(models.Model):
     full_name = models.CharField(max_length=120)
     phone_number = models.CharField(max_length=25)
 
+    note = models.TextField(
+        max_length=500,
+        blank=True,
+        default="",
+    )
+
     language = models.CharField(
         max_length=2,
         choices=[

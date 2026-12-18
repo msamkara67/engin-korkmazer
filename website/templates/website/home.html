@@ -561,7 +561,7 @@
 
     {% if callback_error %}
     <p class="callback-error" role="alert">
-        {% localize_text "Lütfen adınızı ve geçerli bir telefon numarası giriniz." %}
+        {% localize_text "Lütfen bilgilerinizi kontrol ediniz. Not alanı en fazla 500 karakter olabilir." %}
     </p>
     {% endif %}
 
@@ -581,6 +581,18 @@
            required
            aria-label="{% localize_text "Telefon Numaranız" %}"
            placeholder="{% localize_text "Telefon Numaranız" %}">
+
+
+    <textarea name="note"
+              rows="3"
+              maxlength="500"
+              aria-describedby="callback-note-warning"
+              aria-label="{% localize_text "Not (İsteğe bağlı)" %}"
+              placeholder="{% localize_text "Not (İsteğe bağlı)" %}"></textarea>
+
+    <p class="callback-note-warning" id="callback-note-warning">
+        {% localize_text "Lütfen sağlık, teşhis veya tedavi bilgilerinizi paylaşmayınız." %}
+    </p>
 
     <div class="callback-honeypot" aria-hidden="true">
         <input type="text"

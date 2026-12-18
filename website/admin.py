@@ -16,6 +16,7 @@ class CallbackRequestAdmin(admin.ModelAdmin):
         "id",
         "full_name",
         "phone_number",
+        "note",
         "created_at",
         "language",
     )
@@ -33,6 +34,7 @@ class CallbackRequestAdmin(admin.ModelAdmin):
     readonly_fields = (
         "full_name",
         "phone_number",
+        "note",
         "language",
         "created_at",
     )

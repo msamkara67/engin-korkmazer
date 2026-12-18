@@ -2008,5 +2008,8 @@
   "Bilgileriniz aranma talebinizin karşılanması amacıyla kaydedilir. WhatsApp açıldığında mesajınızı gönderiniz.": "Your details are recorded to process your callback request. Please send your message when WhatsApp opens.",
   "Talebiniz alındı. En kısa sürede sizinle iletişime geçeceğiz.": "Your request has been received. We will contact you as soon as possible.",
   "Bilgileriniz aranma talebinizin karşılanması amacıyla kaydedilir.": "Your details are recorded to process your callback request.",
-  "KVKK Aydınlatma Metni": "Privacy Notice"
+  "KVKK Aydınlatma Metni": "Privacy Notice",
+  "Not (İsteğe bağlı)": "Note (Optional)",
+  "Lütfen sağlık, teşhis veya tedavi bilgilerinizi paylaşmayınız.": "Please do not include health, diagnosis or treatment information.",
+  "Lütfen bilgilerinizi kontrol ediniz. Not alanı en fazla 500 karakter olabilir.": "Please check your details. The note must not exceed 500 characters."
 }
