@@ -67,6 +67,15 @@ def navigation(request):
         (localize_text(group), [(name, localize_text(title), terms) for name, title, terms in articles])
         for group, articles in ARTICLE_GROUPS
     ]
-    english = getattr(request, "LANGUAGE_CODE", "tr") == "en"
-    path = request.path[3:] if english else request.path
-    return {"navigation_groups": groups, "english": english, "tr_path": path, "en_path": "/en" + path}
+    language = getattr(request, "LANGUAGE_CODE", "tr")
+    path = request.path[3:] if language in ("en", "ar") else request.path
+
+    return {
+        "navigation_groups": groups,
+        "english": language == "en",
+        "arabic": language == "ar",
+        "site_language": language,
+        "tr_path": path,
+        "en_path": "/en" + path,
+        "ar_path": "/ar" + path,
+    }

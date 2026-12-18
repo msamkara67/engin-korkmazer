@@ -18,6 +18,7 @@ class CallbackRequest(models.Model):
         choices=[
             ("tr", "Turkish"),
             ("en", "English"),
+            ("ar", "Arabic"),
         ],
         default="tr",
     )

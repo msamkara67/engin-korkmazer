@@ -224,13 +224,17 @@ def callback_submit(request):
 
 
     if not callback_rate_allowed(request):
-        language = getattr(request, "LANGUAGE_CODE", "tr")
+        language = getattr(
+            request, "LANGUAGE_CODE", "tr"
+        ).lower().split("-")[0]
 
-        message = (
-            "Too many requests. Please try again later."
-            if language.startswith("en")
-            else "Cok fazla istek gonderdiniz. Lutfen daha sonra tekrar deneyiniz."
-        )
+        messages = {
+            "en": "Too many requests. Please try again later.",
+            "ar": "لقد أرسلت عددًا كبيرًا من الطلبات. يرجى المحاولة مرة أخرى لاحقًا.",
+            "tr": "Cok fazla istek gonderdiniz. Lutfen daha sonra tekrar deneyiniz.",
+        }
+
+        message = messages.get(language, messages["tr"])
 
         response = HttpResponse(message, status=429)
         response["Retry-After"] = "600"
@@ -238,16 +242,27 @@ def callback_submit(request):
         return response
 
 
-    language = (
-        "en" if getattr(request, "LANGUAGE_CODE", "tr")
-        .startswith("en") else "tr"
-    )
+    language = getattr(
+        request, "LANGUAGE_CODE", "tr"
+    ).lower().split("-")[0]
+
+    if language not in {"tr", "en", "ar"}:
+        language = "tr"
 
     full_name = " ".join(
         request.POST.get("full_name", "").split()
     )
 
     raw_phone = request.POST.get("phone_number", "").strip()
+
+    raw_phone = raw_phone.translate(
+        str.maketrans(
+            "\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669"
+            "\u06f0\u06f1\u06f2\u06f3\u06f4\u06f5\u06f6\u06f7\u06f8\u06f9",
+            "01234567890123456789",
+        )
+    )
+
     note = request.POST.get("note", "").strip()
 
     phone = re.sub(r"[\s().-]", "", raw_phone)

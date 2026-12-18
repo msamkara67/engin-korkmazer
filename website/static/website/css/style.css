@@ -5329,3 +5329,161 @@ html[lang="tr"] .videos-section {
         #dce8f1 100%
     ) !important;
 }
+
+
+/* ARABIC VERSION - SAGE GREEN PALETTE */
+
+html[lang="ar"] {
+    --primary: #35654b;
+    --primary-dark: #274d39;
+    --background: #f1f6f2;
+    --text: #293e31;
+    --text-soft: #536f5d;
+    --border: #ddeadf;
+
+    --inner-hero-bg: #f1f6f2;
+    --inner-content-bg: #ddeadf;
+    --inner-primary: #35654b;
+    --inner-accent: #648b70;
+    --inner-text: #496553;
+    --inner-border: #c8ddcd;
+
+    --lang-color-0f2f3d: #274d39;
+    --lang-color-0f4c81: #35654b;
+    --lang-color-102d38: #274d39;
+    --lang-color-102f3d: #274d39;
+    --lang-color-105b99: #35654b;
+    --lang-color-105fae: #35654b;
+    --lang-color-1167b8: #648b70;
+    --lang-color-123f6d: #35654b;
+    --lang-color-124878: #35654b;
+    --lang-color-125da5: #274d39;
+    --lang-color-133847: #35654b;
+    --lang-color-143846: #35654b;
+    --lang-color-153b4c: #35654b;
+    --lang-color-1670c8: #648b70;
+    --lang-color-173b4b: #35654b;
+    --lang-color-176ec2: #648b70;
+    --lang-color-183846: #35654b;
+    --lang-color-1976d2: #648b70;
+    --lang-color-1d2a31: #293e31;
+    --lang-color-204c5c: #35654b;
+    --lang-color-276ca6: #648b70;
+    --lang-color-284f5f: #35654b;
+    --lang-color-345e80: #35654b;
+    --lang-color-357bb5: #648b70;
+    --lang-color-3e515a: #496553;
+    --lang-color-3f525a: #496553;
+    --lang-color-425f79: #496553;
+    --lang-color-49677d: #496553;
+    --lang-color-4f8dc5: #648b70;
+    --lang-color-536d84: #536f5d;
+    --lang-color-5388b8: #648b70;
+    --lang-color-577086: #536f5d;
+    --lang-color-5f7487: #536f5d;
+    --lang-color-60788c: #536f5d;
+    --lang-color-647b8d: #536f5d;
+    --lang-color-667f91: #536f5d;
+    --lang-color-6a8295: #536f5d;
+    --lang-color-8caecb: #9ebca6;
+    --lang-color-8dbde3: #9ebca6;
+    --lang-color-8fc8f3: #bdd3c2;
+    --lang-color-9fc8e7: #bdd3c2;
+    --lang-color-cfe2f1: #c8ddcd;
+    --lang-color-dceaf5: #ddeadf;
+    --lang-color-dcecf8: #ddeadf;
+    --lang-color-f4f9fd: #f1f6f2;
+    --lang-color-f3f9fd: #f1f6f2;
+}
+
+
+/* ARABIC VERSION - ENHANCED GREEN BACKGROUNDS */
+
+html[lang="ar"] {
+    --background: #e4eee6;
+    --inner-hero-bg: #ddeadf;
+    --inner-content-bg: #e4eee6;
+}
+
+html[lang="ar"] .medical-hero {
+    background: linear-gradient(
+        270deg,
+        #ddeadf 0%,
+        #ddeadf 48%,
+        #e4eee6 75%,
+        #eaf2eb 100%
+    ) !important;
+}
+
+html[lang="ar"] .medical-hero__photo::before {
+    background: linear-gradient(
+        270deg,
+        #ddeadf 0%,
+        rgba(221,234,223,.68) 8%,
+        rgba(221,234,223,0) 28%
+    ) !important;
+}
+
+html[lang="ar"] .clinic-guide {
+    background: linear-gradient(
+        180deg,
+        #f1f6f2 0%,
+        #ddeadf 100%
+    ) !important;
+}
+
+html[lang="ar"] .videos-section {
+    background: linear-gradient(
+        180deg,
+        #eaf2eb 0%,
+        #ddeadf 100%
+    ) !important;
+}
+
+
+/* ARABIC VERSION - RTL LAYOUT */
+
+html[lang="ar"] {
+    direction: rtl;
+}
+
+html[lang="ar"] body {
+    font-family: Tahoma, Arial, sans-serif;
+}
+
+html[lang="ar"] .language-switch {
+    direction: ltr;
+}
+
+html[lang="ar"] .article-comparison-table th,
+html[lang="ar"] .article-comparison-table td {
+    text-align: right;
+}
+
+html[lang="ar"] input[type="tel"] {
+    direction: ltr;
+    text-align: right;
+}
+
+html[lang="ar"] .callback-form textarea {
+    direction: rtl;
+    text-align: right;
+}
+
+html[lang="ar"] .callback-form {
+    text-align: right;
+}
+
+@media (min-width: 901px) {
+    html[lang="ar"] .site-header .main-nav {
+        margin-left: 0;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 900px) {
+    html[lang="ar"] .language-switch {
+        margin-left: 0;
+        margin-right: auto;
+    }
+}

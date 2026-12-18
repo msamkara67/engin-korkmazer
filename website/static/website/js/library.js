@@ -4,8 +4,20 @@
     const reset = tools.querySelector(".library-reset");
     const filters = tools.querySelectorAll("[data-group]");
     const groups = document.querySelectorAll(".library-group");
-    const normalize = value => value.toLocaleLowerCase("tr").replaceAll("ı", "i")
-        .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const arabic = document.documentElement.lang === "ar";
+
+    const normalize = value => {
+        const normalized = value.toLocaleLowerCase("tr").replaceAll("ı", "i")
+            .normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+        if (!arabic) return normalized;
+
+        return normalized
+            .replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed]/g, "")
+            .replace(/\u0640/g, "")
+            .replace(/[أإآٱ]/g, "ا")
+            .replace(/ى/g, "ي");
+    };
     let category = "";
 
     function update() {
@@ -22,9 +34,11 @@
             });
             group.hidden = before === count;
         });
-        tools.querySelector("[role=status]").textContent = document.documentElement.lang === "en"
-            ? (count ? count + (count === 1 ? " article" : " articles") : "No matching articles.")
-            : count ? count + " yazı" : "Eşleşen yazı bulunamadı.";
+        tools.querySelector("[role=status]").textContent = arabic
+            ? (count ? "عدد المقالات: " + count : "لم يتم العثور على مقالات مطابقة.")
+            : document.documentElement.lang === "en"
+                ? (count ? count + (count === 1 ? " article" : " articles") : "No matching articles.")
+                : count ? count + " yazı" : "Eşleşen yazı bulunamadı.";
         reset.hidden = count > 0;
     }
     search.addEventListener("input", update);

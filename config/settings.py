@@ -158,7 +158,7 @@ AUTH_PASSWORD_VALIDATORS = [
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
 
 LANGUAGE_CODE = 'tr'
-LANGUAGES = [('tr', 'Türkçe'), ('en', 'English')]
+LANGUAGES = [('tr', 'Türkçe'), ('en', 'English'), ('ar', 'العربية')]
 
 TIME_ZONE = "Europe/Istanbul"
 

@@ -1,7 +1,7 @@
 {% load static language %}
 
 <!DOCTYPE html>
-<html lang="{% if english %}en{% else %}tr{% endif %}">
+<html lang="{{ site_language }}" dir="{% if arabic %}rtl{% else %}ltr{% endif %}">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,15 +22,15 @@
 
     <title>{% block title %}{% localize_text "Doç. Dr. Engin Korkmazer" %}{% endblock %}</title>
 
-    <meta name="description" content="{% block meta_description %}{% if english %}Dr. Engin Korkmazer - Obstetrician and Gynecologist{% else %}Doç. Dr. Engin Korkmazer - Kadın Hastalıkları ve Doğum Uzmanı{% endif %}{% endblock %}">
+    <meta name="description" content="{% block meta_description %}{% if arabic %}الأستاذ المشارك الدكتور إنجين كوركمازر - اختصاصي أمراض النساء والتوليد{% elif english %}Dr. Engin Korkmazer - Obstetrician and Gynecologist{% else %}Doç. Dr. Engin Korkmazer - Kadın Hastalıkları ve Doğum Uzmanı{% endif %}{% endblock %}">
 
     <meta property="og:type" content="website">
-    <meta property="og:locale" content="{% if english %}en_US{% else %}tr_TR{% endif %}">
+    <meta property="og:locale" content="{% if arabic %}ar_AR{% elif english %}en_US{% else %}tr_TR{% endif %}">
     <meta property="og:site_name" content="{% localize_text 'Doç. Dr. Engin Korkmazer' %}">
 
-    <meta property="og:title" content="{% block og_title %}{% if english %}Dr. Engin Korkmazer | Obstetrician and Gynecologist in Bursa{% else %}Doç. Dr. Engin Korkmazer | Kadın Doğum Uzmanı Bursa{% endif %}{% endblock %}">
+    <meta property="og:title" content="{% block og_title %}{% if arabic %}الأستاذ المشارك الدكتور إنجين كوركمازر | اختصاصي أمراض النساء والتوليد في بورصة{% elif english %}Dr. Engin Korkmazer | Obstetrician and Gynecologist in Bursa{% else %}Doç. Dr. Engin Korkmazer | Kadın Doğum Uzmanı Bursa{% endif %}{% endblock %}">
 
-    <meta property="og:description" content="{% block og_description %}{% if english %}Learn about obstetrics, gynecology, gynecologic oncology, advanced laparoscopy, urogynecology, placental conditions and high-risk pregnancy.{% else %}Kadın hastalıkları ve doğum, jinekolojik onkoloji, ileri laparoskopik cerrahi, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik alanlarında bilgilendirme.{% endif %}{% endblock %}">
+    <meta property="og:description" content="{% block og_description %}{% if arabic %}معلومات حول أمراض النساء والتوليد وأورام الجهاز التناسلي الأنثوي وجراحة المناظير المتقدمة وطب النساء والمسالك البولية واضطرابات المشيمة والحمل عالي الخطورة.{% elif english %}Learn about obstetrics, gynecology, gynecologic oncology, advanced laparoscopy, urogynecology, placental conditions and high-risk pregnancy.{% else %}Kadın hastalıkları ve doğum, jinekolojik onkoloji, ileri laparoskopik cerrahi, ürojinekoloji, plasental yapışıklıklar ve yüksek riskli gebelik alanlarında bilgilendirme.{% endif %}{% endblock %}">
 
     <meta property="og:url" content="https://enginkorkmazer.com{{ request.path }}">
 
@@ -38,6 +38,7 @@
 
     <link rel="alternate" hreflang="tr" href="https://enginkorkmazer.com{{ tr_path }}">
     <link rel="alternate" hreflang="en" href="https://enginkorkmazer.com{{ en_path }}">
+    <link rel="alternate" hreflang="ar" href="https://enginkorkmazer.com{{ ar_path }}">
     <link rel="canonical" href="https://enginkorkmazer.com{{ request.path }}">
 
     <link rel="icon"
@@ -55,14 +56,32 @@
 
         "name": "Doç. Dr. Engin Korkmazer",
 
-        "url": "https://enginkorkmazer.com{% if english %}/en{% endif %}/",
+        "url": "https://enginkorkmazer.com{% if arabic %}/ar{% elif english %}/en{% endif %}/",
         "telephone": "+905449128662",
         "image": "https://enginkorkmazer.com{% static 'website/images/engin-korkmazer.jpg' %}",
 
         "medicalSpecialty": "ObstetricsAndGynecology",
 
         "knowsAbout": [
-            {% if english %}
+            {% if arabic %}
+            "جراحة المناظير المتقدمة",
+            "أورام الجهاز التناسلي الأنثوي",
+            "طب النساء والمسالك البولية",
+            "الحمل عالي الخطورة",
+            "طيف التصاق المشيمة",
+            "المشيمة المنزاحة",
+            "المشيمة المخترقة",
+            "الانتباذ البطاني الرحمي",
+            "أكياس الشوكولاتة",
+            "الأورام الليفية الرحمية",
+            "HPV",
+            "سرطان عنق الرحم",
+            "سرطان المبيض",
+            "أكياس المبيض",
+            "استئصال الرحم بالمنظار",
+            "سلس البول",
+            "هبوط الرحم"
+            {% elif english %}
             "Advanced laparoscopy", "Gynecologic oncology", "Urogynecology", "High-risk pregnancy", "Placenta accreta spectrum", "Placenta previa", "Placenta percreta", "Endometriosis", "Endometriomas", "Uterine fibroids", "HPV", "Cervical cancer", "Ovarian cancer", "Ovarian cysts", "Laparoscopic hysterectomy", "Urinary incontinence", "Uterine prolapse"
             {% else %}
             "İleri Laparoskopik Cerrahi",
@@ -123,8 +142,9 @@
         </a>
 
         <div class="language-switch">
-            <a href="{{ tr_path }}?lang=tr" lang="tr" aria-label="Türkçe"{% if not english %} aria-current="true"{% endif %}>TR</a>
+            <a href="{{ tr_path }}?lang=tr" lang="tr" aria-label="Türkçe"{% if site_language == "tr" %} aria-current="true"{% endif %}>TR</a>
             <a href="{{ en_path }}?lang=en" lang="en" aria-label="English"{% if english %} aria-current="true"{% endif %}>EN</a>
+            <a href="{{ ar_path }}?lang=ar" lang="ar" aria-label="العربية"{% if arabic %} aria-current="true"{% endif %}>AR</a>
         </div>
         <button class="mobile-menu-toggle"
                 type="button"

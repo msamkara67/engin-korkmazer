@@ -12,10 +12,17 @@ from django.utils.translation import get_language, get_language_from_request
 
 ROOT = Path(__file__).parent
 ENGLISH = json.loads((ROOT / "en.json").read_text(encoding="utf-8"))
+ARABIC = json.loads((ROOT / "ar.json").read_text(encoding="utf-8"))
+
+TRANSLATIONS = {
+    "en": ENGLISH,
+    "ar": ARABIC,
+}
 
 
 def localize_text(text):
-    return ENGLISH.get(text, text) if get_language() == "en" else text
+    language = get_language()
+    return TRANSLATIONS.get(language, {}).get(text, text)
 
 
 @lru_cache(maxsize=1)
@@ -55,18 +62,22 @@ class SiteLanguageMiddleware(LocaleMiddleware):
             return None
         query = request.GET.copy()
         choice = query.pop("lang", [""])[-1]
-        if choice in ("tr", "en"):
-            path = request.path[3:] if request.LANGUAGE_CODE == "en" else request.path
-            target = ("/en" if choice == "en" else "") + path
+        if choice in ("tr", "en", "ar"):
+            path = request.path[3:] if request.LANGUAGE_CODE in ("en", "ar") else request.path
+            target = ("/" + choice if choice != "tr" else "") + path
             response = HttpResponseRedirect(target + ("?" + query.urlencode() if query else ""))
             response.set_cookie("site_language", choice, max_age=31536000, httponly=True,
                                 secure=request.is_secure(), samesite="Lax")
             patch_cache_control(response, private=True, no_store=True)
             return response
-        if request.LANGUAGE_CODE == "en":
+        if request.LANGUAGE_CODE in ("en", "ar"):
             return None
         request.language_negotiated = True
         saved = request.COOKIES.get("site_language")
+        if saved == "ar":
+            response = HttpResponseRedirect("/ar" + request.get_full_path())
+            patch_cache_control(response, private=True, no_store=True)
+            return response
         if saved == "en" or (not saved and "Accept-Language" in request.headers and prefers_english(request)):
             response = HttpResponseRedirect("/en" + request.get_full_path())
             patch_cache_control(response, private=True, no_store=True)
