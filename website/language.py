@@ -4,6 +4,7 @@ from functools import lru_cache
 from ipaddress import ip_address, ip_network
 import json
 from pathlib import Path
+import re
 
 from django.http import HttpResponseRedirect
 from django.middleware.locale import LocaleMiddleware
@@ -34,6 +35,19 @@ def turkey_ranges():
         network = ip_network(line)
         ranges[network.version].append((int(network.network_address), int(network.broadcast_address)))
     return ranges
+
+
+# Search engine crawlers must see each URL's own language. Google advises against
+# redirecting crawlers by IP or Accept-Language; hreflang links handle language.
+CRAWLER_AGENT = re.compile(
+    r"googlebot|google-inspectiontool|storebot-google|adsbot-google|mediapartners-google|"
+    r"bingbot|yandex|duckduckbot|baiduspider|applebot|petalbot",
+    re.IGNORECASE,
+)
+
+
+def is_crawler(request):
+    return bool(CRAWLER_AGENT.search(request.headers.get("User-Agent", "")))
 
 
 def prefers_english(request):
@@ -70,7 +84,7 @@ class SiteLanguageMiddleware(LocaleMiddleware):
                                 secure=request.is_secure(), samesite="Lax")
             patch_cache_control(response, private=True, no_store=True)
             return response
-        if request.LANGUAGE_CODE in ("en", "ar"):
+        if request.LANGUAGE_CODE in ("en", "ar") or is_crawler(request):
             return None
         request.language_negotiated = True
         saved = request.COOKIES.get("site_language")
