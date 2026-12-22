@@ -5023,8 +5023,12 @@ html[lang="en"] {
 
 /* CALLBACK SECTION */
 
+.site-header,
 .callback-section {
     --callback-bg: var(--lang-color-345e80, #345e80);
+}
+
+.callback-section {
     display: grid;
     grid-template-columns: 53% 47%;
     min-height: 380px;
@@ -5733,4 +5737,43 @@ html[lang="ar"] .site-header .brand-logo {
     -webkit-mask: url("../images/ek-logo.png") center / contain no-repeat;
     mask: url("../images/ek-logo.png") center / contain no-repeat;
     object-position: -9999px -9999px;
+}
+
+/* Keep the angled band anchored to the menu in both reading directions. */
+@media (min-width: 1151px) {
+    .site-header { overflow-x: clip; }
+    .site-header .header-inner { gap: 24px; }
+    .site-header .main-nav {
+        position: relative;
+        align-self: stretch;
+        align-content: center;
+        padding-inline-start: 34px;
+    }
+    .site-header .main-nav::before {
+        content: "";
+        position: absolute;
+        inset-block: 0;
+        inset-inline-start: -20px;
+        width: 100vw;
+        background: var(--callback-bg);
+        clip-path: polygon(40px 0, 100% 0, 100% 100%, 0 100%);
+        pointer-events: none;
+        z-index: -1;
+    }
+    html[dir="rtl"] .site-header .main-nav::before { transform: scaleX(-1); }
+    .site-header .main-nav > a:not(.appointment-button),
+    .site-header .health-topics > summary { color: #fff !important; }
+    .site-header .main-nav > a:not(.appointment-button)::after { background: currentColor; }
+    .site-header .health-topics > summary:hover,
+    .site-header .health-topics[open] > summary { text-decoration: underline; text-underline-offset: 5px; }
+    .site-header .language-current { background: rgb(0 0 0 / 20%); }
+    .site-header .language-current:focus-visible { outline-color: white; }
+    .site-header .language-dropdown::before {
+        content: "";
+        position: absolute;
+        inset-block: 0;
+        left: -12px;
+        border-left: 1px solid rgb(255 255 255 / 60%);
+    }
+    html[dir="rtl"] .site-header .language-dropdown::before { left: auto; right: -12px; }
 }
