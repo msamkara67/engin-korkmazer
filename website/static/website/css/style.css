@@ -4643,9 +4643,9 @@ a {
 @media (min-width: 901px) {
     .site-header .main-nav {
         flex-wrap: wrap;
-        min-width: 0;
-        gap: 6px clamp(10px, 2vw - 20px, 18px);
-        justify-content: right;
+        width: min-content;
+        gap: 12px clamp(10px, 2vw - 20px, 18px);
+        justify-content: left;
         white-space: nowrap;
     }
 }
@@ -4710,9 +4710,8 @@ a {
 @media (min-width: 901px) {
     .site-header .container { width: min(1820px, calc(100% - 40px)); }
     .site-header .main-nav > a + a { margin-inline-start: 14px; }
-    /* Break after the general links so all specialties share the second row. */
-    .site-header .main-nav::after { content: ""; flex-basis: 100%; order: 1; }
-    .health-topics { flex: none; order: 2; }
+    /* The specialties set the width of both rows. */
+    .nav-specialties { display: flex; column-gap: inherit; flex: none; }
     .health-topics:nth-of-type(-n+2) .health-panel,
     html[dir="rtl"] .health-topics:nth-of-type(3) .health-panel { inset-inline: 0 auto; }
     .health-topics[open] { z-index: 15; }
@@ -4730,6 +4729,7 @@ a {
     background: #edf6fd; border-radius: 8px;
 }
 @media (max-width: 900px) {
+    .nav-specialties { display: contents; }
     .site-header .main-nav { flex-wrap: nowrap; max-height: calc(100dvh - 160px - env(safe-area-inset-bottom)); overflow-y: auto; }
     .health-topics { flex-shrink: 0; font-size: 14px; border-bottom: 1px solid rgb(18 63 109 / 10%); }
     .site-header .main-nav > a, .site-header .health-topics > summary { font-size: 17px !important; }
@@ -4747,7 +4747,8 @@ a {
 }
 @media (min-width: 901px) and (max-width: 1150px) {
     .site-header .header-inner { flex-wrap: wrap; gap: 6px; }
-    .site-header .main-nav { order: 3; flex-basis: 100%; }
+    .site-header .header-inner::after { content: ""; flex-basis: 100%; order: 3; }
+    .site-header .main-nav { order: 4; }
 }
 @media (max-width: 900px) {
     .language-switch { order: 0; margin-left: auto; }

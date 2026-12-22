@@ -206,6 +206,7 @@
             <a href="{% url 'website:about' %}">{% localize_text "Hakkımda" %}</a>
             <a href="{% url 'website:patient_info' %}">{% localize_text "Makaleler" %}</a>
             <a href="{% url 'website:contact' %}">{% localize_text "İletişim" %}</a>
+            <div class="nav-specialties">
             {% for category, articles in menu_groups %}
             <details class="health-topics" name="health-category">
                 <summary>{{ category }}</summary>
@@ -216,6 +217,7 @@
                 </div>
             </details>
             {% endfor %}
+            </div>
         </nav>
 
     </div>
