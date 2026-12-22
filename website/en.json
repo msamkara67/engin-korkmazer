@@ -2011,5 +2011,8 @@
   "KVKK Aydınlatma Metni": "Privacy Notice",
   "Not (İsteğe bağlı)": "Note (Optional)",
   "Lütfen sağlık, teşhis veya tedavi bilgilerinizi paylaşmayınız.": "Please do not include health, diagnosis or treatment information.",
-  "Lütfen bilgilerinizi kontrol ediniz. Not alanı en fazla 500 karakter olabilir.": "Please check your details. The note must not exceed 500 characters."
+  "Lütfen bilgilerinizi kontrol ediniz. Not alanı en fazla 500 karakter olabilir.": "Please check your details. The note must not exceed 500 characters.",
+  "ÇALIŞMA YERİ": "WHERE HE WORKS",
+  "Hangi hastanede çalışıyor?": "Which hospital does he work at?",
+  "Doç. Dr. Engin Korkmazer şu anda herhangi bir hastaneye bağlı olarak çalışmamaktadır. Muayeneler, Nilüfer'deki kendi muayenehanesinde yapılmaktadır.": "Assoc. Prof. Dr. Engin Korkmazer is not currently affiliated with any hospital. Consultations take place at his own private clinic in Nilüfer, Bursa."
 }
