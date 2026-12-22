@@ -70,7 +70,10 @@ def navigation(request):
     language = getattr(request, "LANGUAGE_CODE", "tr")
     path = request.path[3:] if language in ("en", "ar") else request.path
 
+    menu_order = ("Onkoloji", "Jinekoloji", "Plasental Yapışıklıklar", "Ürojinekoloji", "Yüksek Riskli Gebelik")
+    by_category = dict(zip((category for category, _ in ARTICLE_GROUPS), groups))
     return {
+        "menu_groups": [by_category[category] for category in menu_order],
         "navigation_groups": groups,
         "english": language == "en",
         "arabic": language == "ar",

@@ -589,11 +589,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
     const header = document.querySelector(".site-header");
     const menuToggle = document.querySelector(".mobile-menu-toggle");
-    const topics = header?.querySelector(".health-topics");
-    if (!topics || !menuToggle) return;
+    if (!header || !menuToggle) return;
+    const menus = header.querySelectorAll(".health-topics, .language-dropdown");
+
+    function closeOthers(target) {
+        menus.forEach(menu => {
+            if (!menu.contains(target)) menu.open = false;
+        });
+    }
 
     function closeMenu() {
-        topics.open = false;
+        closeOthers(null);
         header.classList.remove("menu-open");
         menuToggle.setAttribute("aria-expanded", "false");
     }
@@ -601,24 +607,25 @@ document.addEventListener("DOMContentLoaded", function () {
     menuToggle.addEventListener("click", () => {
         const open = header.classList.toggle("menu-open");
         menuToggle.setAttribute("aria-expanded", String(open));
-        topics.open = false;
+        closeOthers(null);
     });
 
     document.addEventListener("click", event => {
         if (!header.contains(event.target) || event.target.closest(".main-nav a")) closeMenu();
-        else if (!topics.contains(event.target)) topics.open = false;
+        else closeOthers(event.target);
     });
 
     document.addEventListener("focusin", event => {
         if (!header.contains(event.target)) closeMenu();
-        else if (!topics.contains(event.target)) topics.open = false;
+        else closeOthers(event.target);
     });
 
     document.addEventListener("keydown", event => {
         if (event.key !== "Escape") return;
-        if (topics.open) {
-            topics.open = false;
-            topics.querySelector("summary").focus();
+        const openMenu = header.querySelector("details[open]");
+        if (openMenu) {
+            openMenu.open = false;
+            openMenu.querySelector("summary").focus();
         } else if (header.classList.contains("menu-open")) {
             closeMenu();
             menuToggle.focus();

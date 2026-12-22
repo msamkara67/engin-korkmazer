@@ -4644,13 +4644,15 @@ a {
     .site-header .main-nav {
         flex-wrap: wrap;
         min-width: 0;
-        gap: 10px clamp(16px, 5vw - 30px, 38px);
+        gap: 6px clamp(10px, 2vw - 20px, 18px);
+        justify-content: right;
+        white-space: nowrap;
     }
 }
 .site-header .main-nav > a,
 .site-header .health-topics > summary {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(15px, 1vw + 5px, 18px);
+    font-size: clamp(14px, 1.25vw - 7px, 15px);
     font-weight: 700;
     letter-spacing: .015em;
     line-height: 1.4;
@@ -4694,25 +4696,40 @@ a {
     content: ""; width: 6px; height: 6px; margin: 0 3px 3px 0;
     border: solid currentColor; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
 }
-.health-topics[open] > summary, .health-panel details[open] > summary,
+.health-topics[open] > summary,
 .health-topics summary:hover { color: var(--lang-color-1167b8, #1167b8); }
-.health-topics[open] > summary::after, .health-panel details[open] > summary::after {
+.health-topics[open] > summary::after {
     transform: rotate(225deg); margin-bottom: -3px;
 }
 .health-panel {
-    position: absolute; top: calc(100% + 16px); right: 0; z-index: 10;
+    position: absolute; top: calc(100% + 10px); inset-inline-end: 0; z-index: 10;
     width: 350px; max-height: calc(100dvh - 140px); overflow-y: auto;
     padding: 6px; background: white; border: 1px solid #c7ddeb;
     border-radius: 14px; box-shadow: 0 12px 30px rgb(18 63 109 / 14%);
 }
-.health-panel details + details { border-top: 1px solid #e1edf6; }
-.health-panel summary { padding: 15px 12px; font-weight: 700; font-size: 14px; }
-.health-panel a { display: block; padding: 10px 14px 10px 22px; line-height: 1.5; }
-.health-panel a:hover, .health-panel a:focus-visible, .health-panel details[open] > summary {
+@media (min-width: 901px) {
+    .site-header .container { width: min(1820px, calc(100% - 40px)); }
+    /* Break after the general links so all specialties share the second row. */
+    .site-header .main-nav::after { content: ""; flex-basis: 100%; order: 1; }
+    .health-topics { flex: none; order: 2; }
+    .health-topics:nth-of-type(-n+2) .health-panel,
+    html[dir="rtl"] .health-topics:nth-of-type(3) .health-panel { inset-inline: 0 auto; }
+    .health-topics[open] { z-index: 15; }
+}
+@media (min-width: 1151px) and (max-width: 1340px) {
+    .site-header .brand { max-width: 250px; }
+    .site-header .brand-text span { white-space: normal; }
+}
+@media (min-width: 1151px) and (max-width: 1420px) {
+    .site-header .health-topics > summary { font-size: 13px; letter-spacing: normal; gap: 6px; }
+    .site-header .main-nav { column-gap: 8px; }
+}
+.health-panel a { display: block; padding: 10px 14px; line-height: 1.5; white-space: normal; }
+.health-panel a:hover, .health-panel a:focus-visible {
     background: #edf6fd; border-radius: 8px;
 }
 @media (max-width: 900px) {
-    .site-header .main-nav { max-height: calc(100dvh - 160px - env(safe-area-inset-bottom)); overflow-y: auto; }
+    .site-header .main-nav { flex-wrap: nowrap; max-height: calc(100dvh - 160px - env(safe-area-inset-bottom)); overflow-y: auto; }
     .health-topics { flex-shrink: 0; font-size: 14px; border-bottom: 1px solid rgb(18 63 109 / 10%); }
     .site-header .main-nav > a, .site-header .health-topics > summary { font-size: 17px !important; }
     .health-topics > summary { padding: 12px 4px; }
@@ -4729,7 +4746,7 @@ a {
 }
 @media (min-width: 901px) and (max-width: 1150px) {
     .site-header .header-inner { flex-wrap: wrap; gap: 6px; }
-    .site-header .main-nav { order: 3; flex-basis: 100%; justify-content: center; }
+    .site-header .main-nav { order: 3; flex-basis: 100%; }
 }
 @media (max-width: 900px) {
     .language-switch { order: 0; margin-left: auto; }
@@ -5742,7 +5759,7 @@ html[lang="ar"] .site-header .brand-logo {
 /* Fade across the available space between the brand and the first link. */
 @media (min-width: 1151px) {
     .site-header {
-        overflow-x: clip;
+        overflow: visible;
         --header-light: color-mix(in srgb, var(--lang-color-dcecf8, #dcecf8) 55%, white);
         background: var(--header-light) !important;
     }
@@ -5750,9 +5767,12 @@ html[lang="ar"] .site-header .brand-logo {
     .site-header .brand { order: -1; }
     .site-header .header-inner::before {
         content: "";
-        flex: 1 1 0;
+        flex: 1 0 clamp(62px, 100vw - 1120px, 110px);
         align-self: stretch;
         margin-inline: -24px -48px;
+        /* Extend only the paint, without clipping dropdowns in the header. */
+        box-shadow: 100vw 0 0 100vw var(--callback-bg);
+        clip-path: inset(0 -100vw 0 0);
         background: linear-gradient(90deg,
             var(--header-light),
             color-mix(in srgb, var(--header-light) 88%, var(--callback-bg)) 20%,
@@ -5765,16 +5785,6 @@ html[lang="ar"] .site-header .brand-logo {
         align-self: stretch;
         align-content: center;
         padding-inline-start: 34px;
-    }
-    .site-header .main-nav::before {
-        content: "";
-        position: absolute;
-        inset-block: 0;
-        inset-inline-start: 22px; /* Overlap the fade to avoid a subpixel seam. */
-        width: 100vw;
-        background: var(--callback-bg);
-        pointer-events: none;
-        z-index: -1;
     }
     .site-header .main-nav > a:not(.appointment-button),
     .site-header .health-topics > summary { color: #fff !important; }

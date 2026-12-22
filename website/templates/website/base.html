@@ -205,20 +205,17 @@
             <a href="{% url 'website:home' %}">{% localize_text "Ana Sayfa" %}</a>
             <a href="{% url 'website:about' %}">{% localize_text "Hakkımda" %}</a>
             <a href="{% url 'website:patient_info' %}">{% localize_text "Makaleler" %}</a>
-            <details class="health-topics">
-                <summary>{% localize_text "Sağlık Konuları" %}</summary>
+            <a href="{% url 'website:contact' %}">{% localize_text "İletişim" %}</a>
+            {% for category, articles in menu_groups %}
+            <details class="health-topics" name="health-category">
+                <summary>{{ category }}</summary>
                 <div class="health-panel">
-                    {% for category, articles in navigation_groups %}
-                    <details name="health-category">
-                        <summary>{{ category }}</summary>
-                        {% for route, title, aliases in articles %}
-                        <a href="{% url route %}">{{ title }}</a>
-                        {% endfor %}
-                    </details>
+                    {% for route, title, aliases in articles %}
+                    <a href="{% url route %}">{{ title }}</a>
                     {% endfor %}
                 </div>
             </details>
-            <a href="{% url 'website:contact' %}">{% localize_text "İletişim" %}</a>
+            {% endfor %}
         </nav>
 
     </div>
