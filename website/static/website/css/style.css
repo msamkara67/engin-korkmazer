@@ -5739,10 +5739,27 @@ html[lang="ar"] .site-header .brand-logo {
     object-position: -9999px -9999px;
 }
 
-/* Keep the angled band anchored to the menu in both reading directions. */
+/* Fade across the available space between the brand and the first link. */
 @media (min-width: 1151px) {
-    .site-header { overflow-x: clip; }
+    .site-header {
+        overflow-x: clip;
+        --header-light: color-mix(in srgb, var(--lang-color-dcecf8, #dcecf8) 55%, white);
+        background: var(--header-light) !important;
+    }
     .site-header .header-inner { gap: 24px; }
+    .site-header .brand { order: -1; }
+    .site-header .header-inner::before {
+        content: "";
+        flex: 1 1 0;
+        align-self: stretch;
+        margin-inline: -24px -48px;
+        background: linear-gradient(90deg,
+            var(--header-light),
+            color-mix(in srgb, var(--header-light) 88%, var(--callback-bg)) 20%,
+            color-mix(in srgb, var(--header-light) 12%, var(--callback-bg)) 80%,
+            var(--callback-bg));
+    }
+    html[dir="rtl"] .site-header .header-inner::before { transform: scaleX(-1); }
     .site-header .main-nav {
         position: relative;
         align-self: stretch;
@@ -5753,14 +5770,12 @@ html[lang="ar"] .site-header .brand-logo {
         content: "";
         position: absolute;
         inset-block: 0;
-        inset-inline-start: -20px;
+        inset-inline-start: 22px; /* Overlap the fade to avoid a subpixel seam. */
         width: 100vw;
         background: var(--callback-bg);
-        clip-path: polygon(40px 0, 100% 0, 100% 100%, 0 100%);
         pointer-events: none;
         z-index: -1;
     }
-    html[dir="rtl"] .site-header .main-nav::before { transform: scaleX(-1); }
     .site-header .main-nav > a:not(.appointment-button),
     .site-header .health-topics > summary { color: #fff !important; }
     .site-header .main-nav > a:not(.appointment-button)::after { background: currentColor; }
