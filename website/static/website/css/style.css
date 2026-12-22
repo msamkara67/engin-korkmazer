@@ -4709,6 +4709,7 @@ a {
 }
 @media (min-width: 901px) {
     .site-header .container { width: min(1820px, calc(100% - 40px)); }
+    .site-header .main-nav > a + a { margin-inline-start: 14px; }
     /* Break after the general links so all specialties share the second row. */
     .site-header .main-nav::after { content: ""; flex-basis: 100%; order: 1; }
     .health-topics { flex: none; order: 2; }
