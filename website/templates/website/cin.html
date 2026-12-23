@@ -2,7 +2,7 @@
 {% load language %}
 
 {% block title %}{% localize_text "CIN 1, CIN 2 ve CIN 3 Nedir? | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
-{% block meta_description %}{% localize_text "CIN – Servikal İntraepitelyal Neoplazi hakkında bilgilendirme. CIN 1, CIN 2, CIN 3 ve tedavi sonrası takip hakkında Doç. Dr. Engin Korkmazer'in açıklamaları." %}{% endblock %}
+{% block meta_description %}{% localize_text "CIN nedir? Servikal intraepitelyal neoplazi (CIN 1, CIN 2, CIN 3) ne anlama gelir, ne zaman takip, ne zaman LEEP gerekir? Bursa'da değerlendirme." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
@@ -37,6 +37,7 @@
                 <ul>
                     <li><a href="{% url 'website:colposcopy' %}">{% localize_text "Kolposkopi ve Rahim Ağzı Biyopsisi" %}</a></li>
                     <li><a href="{% url 'website:leep_conization' %}">{% localize_text "LEEP ve Konizasyon" %}</a></li>
+                    <li><a href="{% url 'website:cervical_cancer' %}">{% localize_text "Rahim Ağzı Kanseri Belirtileri ve Tedavisi" %}</a></li>
                 </ul>
             </nav>
         </article>

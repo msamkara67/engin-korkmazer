@@ -1,7 +1,7 @@
 {% extends "website/base.html" %}
 {% load language %}
 {% block title %}{% localize_text "Endometrial Biyopsi (Rahimden Parça Alınması) | Doç. Dr. Engin Korkmazer" %}{% endblock %}
-{% block meta_description %}{% localize_text "Endometrial biyopsinin neden ve nasıl yapıldığı, işlem sonrası dikkat edilmesi gerekenler ve patoloji sonuçları hakkında bilgilendirme." %}{% endblock %}
+{% block meta_description %}{% localize_text "Endometrial biyopsi (rahimden parça alma) neden yapılır, ağrılı mı, sonrasında kanama ne kadar sürer? İşlem süreci ve patoloji sonuçları." %}{% endblock %}
 {% block content %}
 <section class="article-hero"><div class="container"><span class="section-kicker">{% localize_text "HASTA BİLGİLENDİRME · ONKOLOJİ" %}</span><h1>{% localize_text "Endometrial Biyopsi (Rahim İçinden Parça Alınması)" %}</h1>
         {% include "website/medical_information_note.html" %}<p>{% localize_text "Rahim içi dokusunun değerlendirilmesi, biyopsi işlemi ve patoloji sonuçları." %}</p></div></section>
@@ -77,6 +77,7 @@
                 <ul>
                     <li><a href="{% url 'website:endometrial_hyperplasia' %}">{% localize_text "Rahim Duvarı Kalınlaşması (Endometrial Hiperplazi)" %}</a></li>
                     <li><a href="{% url 'website:hysteroscopy' %}">{% localize_text "Histeroskopi ile Tanı ve Tedavi" %}</a></li>
+                    <li><a href="{% url 'website:endometrium_cancer' %}">{% localize_text "Rahim Kanseri (Endometrium Kanseri)" %}</a></li>
                 </ul>
             </nav>
         </article>

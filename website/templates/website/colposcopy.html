@@ -2,7 +2,7 @@
 {% load language %}
 
 {% block title %}{% localize_text "Kolposkopi ve Rahim Ağzı Biyopsisi | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
-{% block meta_description %}{% localize_text "Kolposkopi nedir, hangi durumlarda yapılır? Kolposkopik inceleme, biyopsi ve sonuç süresi hakkında Doç. Dr. Engin Korkmazer'in bilgilendirmesi." %}{% endblock %}
+{% block meta_description %}{% localize_text "Kolposkopi nedir, hangi durumlarda yapılır? Anormal smear ve HPV pozitifliğinde kolposkopi ve biyopsi süreci. Bursa Nilüfer muayenehanede." %}{% endblock %}
 
 {% block content %}
 <section class="article-hero">
@@ -38,6 +38,7 @@
                     <li><a href="{% url 'website:smear_hpv_test' %}">{% localize_text "Smear ve HPV Testi" %}</a></li>
                     <li><a href="{% url 'website:cin' %}">{% localize_text "CIN 1, CIN 2 ve CIN 3 Nedir?" %}</a></li>
                     <li><a href="{% url 'website:leep_conization' %}">{% localize_text "LEEP ve Konizasyon" %}</a></li>
+                    <li><a href="{% url 'website:cervical_cancer' %}">{% localize_text "Rahim Ağzı Kanseri Belirtileri ve Tedavisi" %}</a></li>
                 </ul>
             </nav>
         </article>
