@@ -152,6 +152,10 @@ def hysteroscopy(request):
     return render(request, "website/hysteroscopy.html")
 
 
+def tubal_reanastomosis(request):
+    return render(request, "website/tubal_reanastomosis.html")
+
+
 def hpv_vaccine(request):
     return render(request, "website/hpv_vaccine.html")
 

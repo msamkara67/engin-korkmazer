@@ -1,0 +1,82 @@
+{% extends "website/base.html" %}
+{% load language %}
+{% block title %}{% localize_text "Tüp Açma Ameliyatı (Laparoskopik Tubal Reanastomoz) | Bursa · Doç. Dr. Engin Korkmazer" %}{% endblock %}
+{% block meta_description %}{% localize_text "Bağlanan tüplerin yeniden açılması (tubal reanastomoz) nedir, kimlere uygundur, nasıl yapılır? Ameliyat sonrası gebelik, riskler ve tüp bebekle karşılaştırma." %}{% endblock %}
+{% block content %}
+<section class="article-hero">
+    <div class="container">
+        <span class="section-label">{% localize_text "JİNEKOLOJİ" %}</span>
+        <h1>{% localize_text "Laparoskopik Tubal Reanastomoz (Bağlanan Tüplerin Yeniden Açılması)" %}</h1>
+        {% include "website/medical_information_note.html" %}
+        <p>{% localize_text "Çeşitli nedenlerle tüplerini bağlatmış olan kadınlar, ilerleyen yıllarda yeniden çocuk sahibi olmak isteyebilirler. Bu durumda, daha önce bağlanmış olan tüplerin cerrahi olarak yeniden birleştirilmesi ile doğal yollardan gebelik elde edilmesi mümkün olabilir. Bu ameliyata tubal reanastomoz adı verilmektedir." %}</p>
+    </div>
+</section>
+<section class="article-page">
+    <div class="container">
+        <div class="article-layout">
+            <article class="article-content">
+                <h2>{% localize_text "Tubal reanastomoz nedir?" %}</h2>
+                <p>{% localize_text "Fallop tüpleri, yumurtalıklar ile rahim arasında yer alan ve üreme açısından önemli görevleri bulunan yapılardır. Yumurtanın sperm ile karşılaşması ve döllenmesi genellikle bu tüpler içerisinde gerçekleşir." %}</p>
+                <p>{% localize_text "Tüplerin bağlanması, yumurta ile spermin karşılaşmasını engelleyen kalıcı bir doğum kontrol yöntemidir. Tubal reanastomoz ameliyatında ise tüplerin daha önce bağlanmış veya hasar görmüş bölümleri çıkarılarak sağlıklı uçları yeniden birleştirilir. Böylece tüplerin doğal işlevlerini yeniden kazanması ve doğal yollardan gebelik oluşması amaçlanır." %}</p>
+                <h2>{% localize_text "Laparoskopik tubal reanastomoz ameliyatı nasıl yapılır?" %}</h2>
+                <p>{% localize_text "Laparoskopik tubal reanastomoz, halk arasında kapalı ameliyat olarak bilinen laparoskopik cerrahi yöntemiyle gerçekleştirilir." %}</p>
+                <p>{% localize_text "Genel anestezi altında, karın bölgesine açılan birkaç küçük kesiden kamera ve özel cerrahi aletler yardımıyla ameliyat yapılır. Tüplerin bağlanmış bölümleri belirlenir, hasarlı dokular çıkarılır ve sağlıklı tüp uçları çok ince dikişler kullanılarak hassas bir şekilde birbirine birleştirilir." %}</p>
+                <p>{% localize_text "Ameliyat sırasında özel bir sıvı yardımıyla tüplerin açıklığı kontrol edilebilir." %}</p>
+                <p>{% localize_text "Fallop tüplerinin oldukça ince ve hassas yapılar olması nedeniyle bu ameliyat ileri laparoskopik cerrahi deneyimi ve mikrocerrahi prensiplerine uygun bir yaklaşım gerektirir." %}</p>
+                <h2>{% localize_text "Kimler bu ameliyat için uygundur?" %}</h2>
+                <p>{% localize_text "Daha önce tüplerini bağlatmış ve yeniden çocuk sahibi olmak isteyen kadınlar bu ameliyat açısından değerlendirilebilir. Ancak her hastanın ameliyata uygun olması mümkün değildir." %}</p>
+                <p>{% localize_text "Ameliyatın uygunluğunu ve başarı ihtimalini belirleyen başlıca faktörler şunlardır:" %}</p>
+                <ul>
+                    <li>{% localize_text "Kadının yaşı ve yumurtalık rezervi" %}</li>
+                    <li>{% localize_text "Tüplerin daha önce hangi yöntemle bağlandığı" %}</li>
+                    <li>{% localize_text "Sağlıklı kalan tüplerin uzunluğu" %}</li>
+                    <li>{% localize_text "Tüplerdeki hasarın derecesi" %}</li>
+                    <li>{% localize_text "Karın içerisinde yapışıklık bulunup bulunmadığı" %}</li>
+                    <li>{% localize_text "Eşin sperm değerleri" %}</li>
+                    <li>{% localize_text "Gebeliği engelleyebilecek başka bir sağlık sorununun varlığı" %}</li>
+                </ul>
+                <p>{% localize_text "Tüplerin tamamen çıkarılmış olduğu durumlarda tubal reanastomoz ameliyatı yapılamaz." %}</p>
+                <h2>{% localize_text "Laparoskopik tubal reanastomoz ameliyatının avantajları nelerdir?" %}</h2>
+                <ul>
+                    <li>{% localize_text "Doğal yollardan gebe kalma imkânı sağlaması" %}</li>
+                    <li>{% localize_text "Birden fazla gebelik elde etme olanağı sunması" %}</li>
+                    <li>{% localize_text "Karın bölgesinde küçük ameliyat izlerinin bulunması" %}</li>
+                    <li>{% localize_text "Açık ameliyata kıyasla genellikle daha az ameliyat sonrası ağrı" %}</li>
+                    <li>{% localize_text "Hastanede kalış süresinin kısa olması" %}</li>
+                    <li>{% localize_text "Günlük yaşama daha hızlı dönüş" %}</li>
+                </ul>
+                <h2>{% localize_text "Ameliyat sonrası gebe kalma ihtimali nedir?" %}</h2>
+                <p>{% localize_text "Uygun seçilmiş hastalarda ameliyat sonrası gebelik oranları yaklaşık %40-80 arasında değişebilmektedir. Ancak bu oran hastanın yaşına, tüplerin durumuna, yumurtalık rezervine ve diğer doğurganlık faktörlerine bağlı olarak önemli ölçüde farklılık gösterebilir." %}</p>
+                <p>{% localize_text "Tüplerin ameliyat sonrasında açık olması, kesin olarak gebelik oluşacağı anlamına gelmez." %}</p>
+                <h2>{% localize_text "Ameliyatın riskleri nelerdir?" %}</h2>
+                <p>{% localize_text "Her cerrahi işlemde olduğu gibi tubal reanastomoz ameliyatında da kanama, enfeksiyon, çevre organların yaralanması ve anesteziye bağlı komplikasyonlar görülebilir." %}</p>
+                <p>{% localize_text "Bunun yanı sıra tüplerin yeniden tıkanması veya dış gebelik oluşması bu ameliyata özgü önemli riskler arasındadır." %}</p>
+                <p>{% localize_text "Ameliyat sonrasında gebelik elde edildiğinde, dış gebelik riskinin artmış olması nedeniyle erken dönemde ultrasonografi ile gebeliğin rahim içerisinde yerleştiğinin doğrulanması oldukça önemlidir." %}</p>
+                <h2>{% localize_text "Tubal reanastomoz mu, tüp bebek tedavisi mi?" %}</h2>
+                <p>{% localize_text "Tüpleri bağlanmış kadınların yeniden çocuk sahibi olabilmeleri için iki temel seçenek bulunmaktadır: tubal reanastomoz ameliyatı ve tüp bebek tedavisi." %}</p>
+                <p>{% localize_text "Tubal reanastomoz, doğal yollardan ve birden fazla kez gebe kalmak isteyen, tüpleri cerrahi açıdan uygun olan kadınlar için bir seçenek olabilir. İleri yaş, düşük yumurtalık rezervi, ciddi sperm problemleri veya tüplerde ileri derecede hasar bulunması durumunda ise tüp bebek tedavisi daha uygun olabilir." %}</p>
+                <p>{% localize_text "Hangi yöntemin tercih edileceğine hastanın kişisel özellikleri, gebelik beklentileri ve ayrıntılı tıbbi değerlendirmesi doğrultusunda karar verilmelidir." %}</p>
+            <nav class="related-articles" aria-label="{% localize_text "İlgili yazılar" %}">
+                <h2>{% localize_text "İlgili yazılar" %}</h2>
+                <ul>
+                    <li><a href="{% url 'website:hsg' %}">{% localize_text "Rahim Filmi (HSG) Nasıl Çekilir?" %}</a></li>
+                    <li><a href="{% url 'website:ectopic_pregnancy' %}">{% localize_text "Dış Gebelik Belirtileri ve Tedavisi" %}</a></li>
+                    <li><a href="{% url 'website:advanced_laparoscopic_surgery' %}">{% localize_text "İleri Laparoskopik Cerrahi" %}</a></li>
+                    <li><a href="{% url 'website:laparoscopic_myomectomy' %}">{% localize_text "Rahim Koruyucu Kapalı Miyom Ameliyatı" %}</a></li>
+                </ul>
+            </nav>
+        </article>
+            <aside class="article-sidebar">
+                <div class="article-side-card">
+                    <span class="section-label">{% localize_text "İLETİŞİM" %}</span>
+                    <h3>{% localize_text "Randevu ve İletişim" %}</h3>
+                    <p>{% localize_text "Randevu ve iletişim bilgilerine ulaşın." %}</p>
+                    <a href="{% url 'website:contact' %}" class="btn">{% localize_text "İletişim" %}</a>
+                    {% include "website/appointment_address.html" %}
+                </div>
+                <a href="{% url 'website:patient_info' %}" class="article-back-link">{% localize_text "← Makaleler" %}</a>
+            </aside>
+        </div>
+    </div>
+</section>
+{% endblock %}

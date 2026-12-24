@@ -34,6 +34,7 @@ urlpatterns = [
     path("vulva-kanseri/", views.vulvar_cancer, name="vulvar_cancer"),
     path("rahim-koruyucu-laparoskopik-miyom-cerrahisi/", views.laparoscopic_myomectomy, name="laparoscopic_myomectomy"),
     path("histeroskopi/", views.hysteroscopy, name="hysteroscopy"),
+    path("tup-acma-ameliyati-tubal-reanastomoz/", views.tubal_reanastomosis, name="tubal_reanastomosis"),
     path("robots.txt", views.robots_txt, name="robots_txt"),
     path("", views.home, name="home"),
     path("hakkimda/", views.about, name="about"),

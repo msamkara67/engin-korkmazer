@@ -20,6 +20,7 @@ ARTICLE_GROUPS = (
         ("website:isthmocele", "İstmosel (Sezaryen Skar Defekti)", "sezaryen skar defekti"),
         ("website:pcos", "Polikistik Over Sendromu (PKOS)", "polikistik over sendromu"),
         ("website:hsg", "Rahim Filmi (HSG) Nasıl Çekilir?", ""),
+        ("website:tubal_reanastomosis", "Tüp Açma Ameliyatı (Tubal Reanastomoz)", "tüplerin açılması, tüp bağlama geri alma"),
         ("website:ovarian_cysts", "Yumurtalık Kistleri ve Tedavi Seçenekleri", ""),
         ("website:laparoscopic_hysterectomy", "Kapalı Rahim Alma Ameliyatı (Histerektomi)", "histerektomi"),
         ("website:advanced_laparoscopic_surgery", "İleri Laparoskopik Cerrahi", ""),
